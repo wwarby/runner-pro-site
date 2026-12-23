@@ -79,9 +79,9 @@ export function drawWatch(setup, index, state, options = {}) {
       const left = c.first ? 0 : 1.5, right = c.last ? 0 : 1.5;
       boxes.push(rect('f', c.left + left, row.top + top, c.right - c.left - left - right, row.bottom - row.top - top - bottom, box, ` clip-path="url(#${id})"`));
     }
-    if (c.before && c.hasWord) middle.push(text('w', c.label, x, c.baseline, L.label, box ? own : labelInk));
+    if (c.before && c.hasWord) middle.push(text('w', c.label, x, c.baseline, row.size, box ? own : labelInk));
     else if (c.hasIcon) middle.push(icon(c.item.icon, c.before ? x : c.iconX, c.iconY, c.iconSize, box, own));
-    if (!c.before && c.hasWord) middle.push(text('w', c.label, c.labelX, c.labelBaseline, L.label, box ? own : labelInk));
+    if (!c.before && c.hasWord) middle.push(text('w', c.label, c.labelX, c.labelBaseline, row.size, box ? own : labelInk));
     x += c.before;
     for (const p of pieces) { x += p.space; middle.push(text('v', p.text, x, c.baseline - (p.text === '°' ? row.digits - p.digits : 0), p.digits, own)); x += p.width; }
     if (c.hasGauge) drawGauge(c);
@@ -160,21 +160,18 @@ export function drawWatch(setup, index, state, options = {}) {
 
   // Its icon, name and latest reading on top, then the graph down to the next line or the rim
   function drawGraph(row, c) {
-    const { label } = L, key = c.slot.f, plain = (c.slot.auto ?? look.auto) === 'off', zones = key === 'GRAPH_ZONES';
+    const label = row.size, key = c.slot.f, plain = (c.slot.auto ?? look.auto) === 'off', zones = key === 'GRAPH_ZONES';
     // Bars and dots stand on a level floor. Only a filled line follows the rim down.
     const level = key !== 'GRAPH_ELEVATION' && key !== 'GRAPH_HEART';
-    const beside = { GRAPH_ELEVATION: 'ELEVATION', GRAPH_HEART: 'HEART_RATE', GRAPH_PACE: 'PACE', GRAPH_SPLITS: 'LAST_LAP_PACE', GRAPH_CADENCE: 'CADENCE' }[key];
-    const value = beside ? state.fields[beside].text : '', size = c.hasIcon ? L.small : 0, word = c.hasWord ? textWidth(c.label, label) : 0, wide = value ? textWidth(value, label) : 0;
+    const value = c.now.text, size = c.hasIcon ? label * 1.3 : 0, word = c.hasWord ? textWidth(c.label, label) : 0, wide = value ? textWidth(value, label) : 0;
     const parts = [size, word, wide].filter(Boolean), tall = parts.length ? Math.max(size, label) : 0, y = row.top + L.besideLine(row.barAbove), base = y + (tall + label) / 2;
     let x = MIDDLE - (parts.reduce((a, b) => a + b, 0) + clear * (parts.length - 1)) / 2;
     if (size) { middle.push(icon(c.item.icon, x, y, size)); x += size + clear; }
     if (word) { middle.push(text('w', c.label, x, base, label, labelInk)); x += word + clear; }
     if (wide) middle.push(text('v', value, x, base, label, ink));
 
-    const top = y + tall + clear * 1.6, lowest = MIDDLE + inner - L.perMm;
-    // The minutes over the zones need room, even over a thick ring on a small watch
-    const bottom = row.last ? (level ? Math.min(lowest, Math.max(lowest - L.perMm * 2, top + label * 1.4 + L.perMm)) : lowest - L.perMm * 0.4) : row.bottom - L.besideLine(row.barBelow);
-    const half = L.acrossRight(top, row.last && !level ? (row.top + row.bottom) / 2 : bottom) - clear, left = MIDDLE - half, width = half * 2, floor = row.last && !level ? WIDTH : bottom;
+    const top = y + tall + clear * 1.6, follows = row.last && !level, [bottom, half] = L.floorOf(row, level, top);
+    const left = MIDDLE - half, width = half * 2, floor = follows ? WIDTH : bottom;
     const body = [], N = 90, kmAt = i => state.km * i / (N - 1), xAt = i => left + width * i / (N - 1);
     // Room above and below the readings, so small wobbles don't look like mountains
     const scale = (values, least) => {
@@ -206,12 +203,13 @@ export function drawWatch(setup, index, state, options = {}) {
       bars.forEach((v, i) => body.push(`<rect x="${f(from + i * step)}" y="${f(bottom - (bottom - top) * (0.4 + 0.6 * (high - v) / (high - low)))}" width="${f(step - gap)}" height="${f(WIDTH)}" fill="${plain ? colours.blue : colours[RULES.pace.colours[bandOf(edges, v - state.target)]]}"/>`));
     }
     if (zones) {
-      const most = Math.max(...state.zones), step = width / 5;
+      // The minutes stand in their bar, or on it when it's too short
+      const most = Math.max(...state.zones), step = width / 5, digits = Math.min(label, 2 * L.perMm, step * 0.55), room = digits + clear * 1.6, tallest = bottom - top;
       state.zones.forEach((time, i) => {
-        const height = Math.max(3, (bottom - top - label * 1.4) * time / most), x0 = left + i * step;
-        body.push(`<rect x="${f(x0 + 3)}" y="${f(bottom - height)}" width="${f(step - 6)}" height="${f(height)}" fill="${colours[RULES.heart.colours[i]]}"/>`);
-        const minutes = Math.round(time / 60);
-        if (time >= 30 && textWidth(String(minutes), label) < step - L.perMm * 0.3 && bottom - height - label * 1.3 >= top) body.push(text('z', minutes, x0 + step / 2, bottom - height - label * 0.3, label, ink, ' text-anchor="middle"'));
+        const share = tallest * time / most, inside = share >= room, height = Math.max(3, inside ? share : Math.min(share, tallest - room)), x0 = left + i * step;
+        const colour = colours[RULES.heart.colours[i]], minutes = String(Math.round(time / 60)), base = inside ? bottom - height + clear * 0.8 + digits : bottom - height - clear * 0.8;
+        body.push(`<rect x="${f(x0 + 3)}" y="${f(bottom - height)}" width="${f(step - 6)}" height="${f(height)}" fill="${colour}"/>`);
+        if (time >= 30 && textWidth(minutes, digits) < step - 6 && tallest >= room) body.push(text('z', minutes, x0 + step / 2, base, digits, inside ? (brightness(colour) > 0.5 ? '#000000' : '#ffffff') : ink, ' text-anchor="middle"'));
       });
     }
     const clip = `<clipPath id="${id}g"><rect x="0" y="${f(top - 8)}" width="${WIDTH}" height="${f(floor - top + 8)}"/></clipPath>`;
@@ -225,6 +223,6 @@ export function drawWatch(setup, index, state, options = {}) {
 
   const smallest = Math.min(...rows.filter(row => row.kind === 'n').map(row => row.digits)) / L.perMm;
   const label = options.label ?? screen.places.map(p => itemOf(p.f).name).join(', ');
-  return { smallest, squeezed: L.squeezed, dropped: rows.some(row => row.dropped), inner, perMm: L.perMm,
+  return { smallest, rows, squeezed: L.squeezed, dropped: rows.some(row => row.dropped), inner, perMm: L.perMm,
     svg: `<svg class="face" viewBox="0 0 ${WIDTH} ${WIDTH}" role="${options.interactive ? 'group' : 'img'}" aria-label="${escape(label)}"><defs><clipPath id="${id}"><circle cx="${MIDDLE}" cy="${MIDDLE}" r="${f(screen.ring === NOTHING ? MIDDLE : inner)}"/></clipPath></defs><circle cx="${MIDDLE}" cy="${MIDDLE}" r="${MIDDLE}" fill="${back}"/>${boxes.join('')}${middle.join('')}${front.join('')}${hits.join('')}</svg>` };
 }

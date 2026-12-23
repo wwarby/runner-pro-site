@@ -1,6 +1,6 @@
 // A made-up run. Every number on every screen is worked out from it, so the screens agree with each other, and it can be
 // moved to any moment. The text is written the way the watch writes it (FieldFormatter in the app).
-import { FIELDS, RULES, edgesOf } from './setup.js';
+import { RULES, edgesOf, itemOf } from './setup.js';
 
 // base: seconds a km on the flat. hill: how hilly, in metres. start: how far in the pictures are, in seconds.
 export const RUNS = {
@@ -132,10 +132,14 @@ export function sample(name, setup, seconds = RUNS[name].start) {
     progress: Object.fromEntries(Object.entries(progress).map(([key, value]) => [key, Math.min(1, value)])) };
 }
 
-// What the watch writes beside a field, which for a few depends on the units or the target
-export function labelOf(key, state) {
+// What the watch writes beside a field, which for a few depends on the units or the target: the long word and the short one
+export function labelsOf(key, state) {
+  const long = labelOf(key, state);
+  return [long, long === itemOf(key).label ? itemOf(key).short : long];
+}
+function labelOf(key, state) {
   if (state.behind && key.startsWith('AHEAD_')) return 'BEHIND';
   if (state.miles && key === 'ROLLING_PACE') return 'LAST MI';
   if (state.miles && key === 'BEATS_PER_UNIT') return 'BEATS/MI';
-  return FIELDS[key].label;
+  return itemOf(key).label;
 }

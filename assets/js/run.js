@@ -114,7 +114,7 @@ export function sample(name, setup, seconds = RUNS[name].start) {
     DIST_TO_DEST: distance(left), DIST_TO_NEXT: distance(0.18 + (100 - km * 0.5) % 1.2), TIME_TO_DEST: duration(left / unit * average), ETA_DEST: clock(minutes + left / unit * average / 60),
     OFF_COURSE: distance(0.01), HEADING: { text: `NW ${312 + Math.round(8 * Math.sin(km * 3))}` }, DIST_FROM_START: distance(1.2 + Math.abs(Math.sin(km))), DIR_TO_START: { text: 'SE 138' },
     WEATHER_TEMP: { ...whole(miles ? 57 : 14), unit: '°', reading: 14 }, CONDITIONS: { text: 'Cloudy' }, WIND: { text: miles ? '7 SW' : '12 SW' },
-    RAIN_CHANCE: { ...percent(35), reading: 35 }, RAIN_AHEAD: { text: '2h 60%' }, SUN_NEXT: clock(sunset), DAYLIGHT_LEFT: light > 0 ? { ...duration(light * 60), reading: light } : none,
+    RAIN_CHANCE: { ...percent(35), reading: 35 }, RAIN_AHEAD: { text: '2h 60%' }, SUN_NEXT: clock(sunset), DAYLIGHT_LEFT: light > 0 ? { ...clock(light), reading: light } : none,
     WORKOUT_STEP: { text: `${step % 2 ? 'Easy' : 'Hard'} ${Math.floor(step / 2) % 8 + 1}` }, STEP_LEFT: duration(STEP_SECONDS - stepAt),
     BATTERY: { ...percent(battery), reading: battery }, GPS: { text: 'Good' },
   };

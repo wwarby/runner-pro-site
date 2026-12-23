@@ -83,7 +83,7 @@ export function drawWatch(setup, index, state, options = {}) {
     else if (c.hasIcon) middle.push(icon(c.item.icon, c.before ? x : c.iconX, c.iconY, c.iconSize, box, own));
     if (!c.before && c.hasWord) middle.push(text('w', c.label, c.labelX, c.labelBaseline, L.label, box ? own : labelInk));
     x += c.before;
-    for (const p of pieces) { x += p.space; middle.push(text('v', p.text, x, c.baseline, p.digits, own)); x += p.width; }
+    for (const p of pieces) { x += p.space; middle.push(text('v', p.text, x, c.baseline - (p.text === '°' ? row.digits - p.digits : 0), p.digits, own)); x += p.width; }
     if (c.hasGauge) drawGauge(c);
   }
 
@@ -161,6 +161,8 @@ export function drawWatch(setup, index, state, options = {}) {
   // Its icon, name and latest reading on top, then the graph down to the next line or the rim
   function drawGraph(row, c) {
     const { label } = L, key = c.slot.f, plain = (c.slot.auto ?? look.auto) === 'off', zones = key === 'GRAPH_ZONES';
+    // Bars and dots stand on a level floor. Only a filled line follows the rim down.
+    const level = key !== 'GRAPH_ELEVATION' && key !== 'GRAPH_HEART';
     const beside = { GRAPH_ELEVATION: 'ELEVATION', GRAPH_HEART: 'HEART_RATE', GRAPH_PACE: 'PACE', GRAPH_SPLITS: 'LAST_LAP_PACE', GRAPH_CADENCE: 'CADENCE' }[key];
     const value = beside ? state.fields[beside].text : '', size = c.hasIcon ? L.small : 0, word = c.hasWord ? textWidth(c.label, label) : 0, wide = value ? textWidth(value, label) : 0;
     const parts = [size, word, wide].filter(Boolean), tall = parts.length ? Math.max(size, label) : 0, y = row.top + L.besideLine(row.barAbove), base = y + (tall + label) / 2;
@@ -170,9 +172,9 @@ export function drawWatch(setup, index, state, options = {}) {
     if (wide) middle.push(text('v', value, x, base, label, ink));
 
     const top = y + tall + clear * 1.6, lowest = MIDDLE + inner - L.perMm;
-    // The zones need room for their minutes, even over a thick ring on a small watch
-    const bottom = row.last ? (zones ? Math.min(lowest, Math.max(lowest - L.perMm * 2, top + label * 1.4 + L.perMm)) : lowest - L.perMm * 0.4) : row.bottom - L.besideLine(row.barBelow);
-    const half = L.acrossRight(top, row.last && !zones ? (row.top + row.bottom) / 2 : bottom) - clear, left = MIDDLE - half, width = half * 2, floor = row.last ? WIDTH : bottom;
+    // The minutes over the zones need room, even over a thick ring on a small watch
+    const bottom = row.last ? (level ? Math.min(lowest, Math.max(lowest - L.perMm * 2, top + label * 1.4 + L.perMm)) : lowest - L.perMm * 0.4) : row.bottom - L.besideLine(row.barBelow);
+    const half = L.acrossRight(top, row.last && !level ? (row.top + row.bottom) / 2 : bottom) - clear, left = MIDDLE - half, width = half * 2, floor = row.last && !level ? WIDTH : bottom;
     const body = [], N = 90, kmAt = i => state.km * i / (N - 1), xAt = i => left + width * i / (N - 1);
     // Room above and below the readings, so small wobbles don't look like mountains
     const scale = (values, least) => {
@@ -207,7 +209,7 @@ export function drawWatch(setup, index, state, options = {}) {
       const most = Math.max(...state.zones), step = width / 5;
       state.zones.forEach((time, i) => {
         const height = Math.max(3, (bottom - top - label * 1.4) * time / most), x0 = left + i * step;
-        body.push(`<rect x="${f(x0 + 3)}" y="${f(bottom - height)}" width="${f(step - 6)}" height="${f(row.last ? WIDTH : height)}" fill="${colours[RULES.heart.colours[i]]}"/>`);
+        body.push(`<rect x="${f(x0 + 3)}" y="${f(bottom - height)}" width="${f(step - 6)}" height="${f(height)}" fill="${colours[RULES.heart.colours[i]]}"/>`);
         const minutes = Math.round(time / 60);
         if (time >= 30 && textWidth(String(minutes), label) < step - L.perMm * 0.3 && bottom - height - label * 1.3 >= top) body.push(text('z', minutes, x0 + step / 2, bottom - height - label * 0.3, label, ink, ' text-anchor="middle"'));
       });

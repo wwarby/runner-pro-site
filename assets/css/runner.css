@@ -199,3 +199,8 @@ input[type="range"]::-moz-range-thumb { width: 28px; height: 28px; border: 0; bo
 /* Until the app is out */
 .soon-note { margin: 10px 0 0; text-align: center; color: var(--muted); font-size: 0.9rem; }
 .notice { padding: 14px 18px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line)); background: color-mix(in srgb, var(--accent) 8%, transparent); color: var(--text); }
+
+/* Room for what the script draws, so nothing jumps */
+#watch { aspect-ratio: 1; }
+.screen-tabs:empty { width: 260px; min-height: 46px; }
+#read { min-height: 1.6em; }

@@ -45,7 +45,6 @@ home:
     eyebrow: Templates
     h2: What are you running today?
     text: "{templates} finished setups, from two huge numbers to give me everything. Use one as it is, or open it and change anything."
-  template_open: "Open in the designer: {name}"
   more:
     eyebrow: More than numbers
     h2: See how it’s going without reading a thing.

@@ -43,10 +43,10 @@ function drawHero() {
 }
 
 function drawShelf() {
-  $('#kinds').innerHTML = GROUPS.map(id => `<button type="button" class="field-tab" data-kind="${id}" aria-selected="${id === group}" aria-pressed="${id === group}">${escape(names.groups[id])}</button>`).join('');
+  $('#kinds').innerHTML = GROUPS.map(id => `<button type="button" class="field-tab" data-kind="${id}" aria-pressed="${id === group}">${escape(names.groups[id])}</button>`).join('');
   $('#shelf').innerHTML = TEMPLATES.filter(t => t.group === group).map(t => {
     const name = names.templates[t.id], { length } = t.setup.screens, count = fill(names.screens[length === 1 ? 'one' : 'other'], { count: length });
-    return `<a href="setup/#${t.id}" aria-label="${escape(fill(text.template_open, { name }))}"><span class="watch">${face(t.setup, t.run, undefined, { label: '' })}</span><b>${escape(name)}</b><small>${escape(count)}</small></a>`;
+    return `<a href="setup/#${t.id}"><span class="watch">${face(t.setup, t.run, undefined, { label: '' })}</span><b>${escape(name)}</b><small>${escape(count)}</small></a>`;
   }).join('');
 }
 
@@ -91,7 +91,7 @@ mountWatchCase($('#hero-case'));
 $('#kinds').onclick = event => { const kind = event.target.closest('button')?.dataset.kind; if (kind) { group = kind; drawShelf(); $(`[data-kind="${kind}"]`).focus(); $('#shelf').scrollLeft = 0; } };
 $('#field-tabs').onclick = event => {
   const tab = event.target.closest('button');
-  if (tab) for (const other of all('#field-tabs button')) { other.setAttribute('aria-selected', other === tab); document.getElementById(other.getAttribute('aria-controls')).hidden = other !== tab; }
+  if (tab) for (const other of all('#field-tabs button')) { other.setAttribute(other.hasAttribute('aria-selected') ? 'aria-selected' : 'aria-pressed', other === tab); document.getElementById(other.getAttribute('aria-controls')).hidden = other !== tab; }
 };
 $('#moment').oninput = drawScrub;
 $('#beats').oninput = drawWays;

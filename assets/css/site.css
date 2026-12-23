@@ -310,8 +310,8 @@ section .eyebrow::before, .page-head .eyebrow::before { content: ""; width: 6px;
   transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease; white-space: nowrap; }
 .field-tab:hover { border-color: var(--line-2); color: #fff; }
 .field-tab .count { font-size: 0.78rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-.field-tab[aria-selected="true"] { color: var(--accent-ink); background: linear-gradient(135deg, var(--accent-2), var(--accent)); border-color: transparent; }
-.field-tab[aria-selected="true"] .count { color: color-mix(in srgb, var(--accent-ink) 70%, transparent); }
+.field-tab:is([aria-selected="true"], [aria-pressed="true"]) { color: var(--accent-ink); background: linear-gradient(135deg, var(--accent-2), var(--accent)); border-color: transparent; }
+.field-tab:is([aria-selected="true"], [aria-pressed="true"]) .count { color: color-mix(in srgb, var(--accent-ink) 70%, transparent); }
 .field-tab-panel { border-radius: var(--radius); padding: 18px; }
 .field-tab-panel[hidden] { display: none; }
 @media (max-width: 760px) {

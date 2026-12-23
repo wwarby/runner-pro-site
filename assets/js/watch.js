@@ -224,5 +224,5 @@ export function drawWatch(setup, index, state, options = {}) {
   const smallest = Math.min(...rows.filter(row => row.kind === 'n').map(row => row.digits)) / L.perMm;
   const label = options.label ?? screen.places.map(p => itemOf(p.f).name).join(', ');
   return { smallest, rows, squeezed: L.squeezed, dropped: rows.some(row => row.dropped), inner, perMm: L.perMm,
-    svg: `<svg class="face" viewBox="0 0 ${WIDTH} ${WIDTH}" role="${options.interactive ? 'group' : 'img'}" aria-label="${escape(label)}"><defs><clipPath id="${id}"><circle cx="${MIDDLE}" cy="${MIDDLE}" r="${f(screen.ring === NOTHING ? MIDDLE : inner)}"/></clipPath></defs><circle cx="${MIDDLE}" cy="${MIDDLE}" r="${MIDDLE}" fill="${back}"/>${boxes.join('')}${middle.join('')}${front.join('')}${hits.join('')}</svg>` };
+    svg: `<svg class="face" viewBox="0 0 ${WIDTH} ${WIDTH}" ${label ? `role="${options.interactive ? 'group' : 'img'}" aria-label="${escape(label)}"` : 'aria-hidden="true"'}><defs><clipPath id="${id}"><circle cx="${MIDDLE}" cy="${MIDDLE}" r="${f(screen.ring === NOTHING ? MIDDLE : inner)}"/></clipPath></defs><circle cx="${MIDDLE}" cy="${MIDDLE}" r="${MIDDLE}" fill="${back}"/>${boxes.join('')}${middle.join('')}${front.join('')}${hits.join('')}</svg>` };
 }

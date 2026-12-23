@@ -1,0 +1,422 @@
+# Every word on the site. {names} are filled in by the pages.
+common:
+  app: Runner Pro
+  skip: Skip to the content
+  menu_label: Main
+  menu_open: Menu
+  brand: Runner
+  brand_pro: Pro
+  nav:
+    more: Features
+    fields: Fields
+    layouts: Layouts
+    help: Help
+    setup: Design your screens
+    setup_short: Design
+  coming: Coming to the Connect IQ Store
+  footer_label: Footer
+  footer_by: by
+  footer_walker: Walker Pro, for walkers
+  footer_garmin: Runner Pro isn’t made or endorsed by Garmin. Garmin, Connect IQ, fēnix, Forerunner, epix, Venu and Body Battery are trademarks of Garmin Ltd. or its subsidiaries.
+
+home:
+  title: "Runner Pro: every running screen you can think of, on your Garmin"
+  description: A data field for Garmin watches with 94 fields, 16 layouts, live graphs, rings and automatic colours. Design your screens in the browser, then copy them to your watch.
+  eyebrow: Garmin data field · Every kind of run
+  h1: Your run.
+  h1_glow: Your screens.
+  intro: Runner Pro turns one Garmin data field into any running screen you can think of. Big, clear numbers that colour themselves, graphs that grow as you go, and up to six screens that change by themselves.
+  start: Design your screens
+  picture: A runner with a head torch on a ridge at first light, with misty blue hills beyond
+  facts: { fields: fields, layouts: layouts, screens: screens in one, watches: Garmin watches }
+  pitch:
+    eyebrow: No fiddly watch menus
+    h2: Design your screens in the browser.
+    text: Garmin’s settings screens weren’t built for this. Here you tap the number you want to change and see it straight away, on a drawing of your own watch.
+    cta: Open the designer
+  steps:
+    - title: Start from a template
+      text: Pick the kind of run, then the one that looks most like you.
+    - title: Tap a number to change it
+      text: Any field, in any place, on up to six screens.
+    - title: Paste your code on your phone
+      text: The whole design is one short piece of text. Runner Pro reads it and the screens are on your watch.
+  templates:
+    eyebrow: Templates
+    h2: What are you running today?
+    text: "{templates} finished setups, from two huge numbers to give me everything. Use one as it is, or open it and change anything."
+  template_open: "Open in the designer: {name}"
+  more:
+    eyebrow: More than numbers
+    h2: See how it’s going without reading a thing.
+    text: Rings, bars and colour do the work out of the corner of your eye.
+    cards:
+      - { show: rings, hue: "#2fd665", title: Rings round the edge, text: "Heart rate zones, pace, cadence, distance or workout steps around the rim. Or split it in two, one on each side." }
+      - { show: boxes, hue: "#ff3b3b", title: Whole boxes that light up, text: "The box behind a number turns the colour of your zone, so you know from the corner of your eye." }
+      - { show: screens, hue: "#7cc4ff", title: Screens that change themselves, text: "On a timer, at the end of a lap or when the road tilts up. No buttons to press mid-run." }
+      - { show: sun, hue: "#ffdd33", title: Dark or daylight, text: "Black on white for bright sun, white on black for the rest, and colours that stay apart if you’re colour-blind." }
+  colour:
+    h2: Colour that means something.
+    text: Heart rate, pace, cadence, power, slope and more colour themselves. Move the slider, and choose how loud it should be.
+    label: Heart rate
+    ways: { gauge: Small gauge, number: Coloured number, box: Whole box, "off": No colour }
+  graphs:
+    eyebrow: Graphs
+    h2: Six graphs, drawn while you run.
+    text: Each one starts at the start line and grows with your run, coloured by effort.
+    names: { GRAPH_ELEVATION: Elevation, GRAPH_HEART: Heart rate, GRAPH_SPLITS: Splits, GRAPH_PACE: Pace, GRAPH_CADENCE: Cadence, GRAPH_ZONES: Time in zones }
+    each:
+      GRAPH_ELEVATION: The hills so far, coloured by how steep they were
+      GRAPH_HEART: Your heart rate, coloured by zone
+      GRAPH_SPLITS: A bar for every km or mile, taller when quicker
+      GRAPH_PACE: Pace in short stretches, for intervals and surges
+      GRAPH_CADENCE: Every reading as a dot, in Garmin’s cadence colours
+      GRAPH_ZONES: Minutes in each heart rate zone
+  scrub:
+    eyebrow: Try it
+    h2: Drag through a run.
+    text: This is a made-up run, worked out the way your watch would. Graphs grow, rings fill and numbers change colour when they matter.
+    label: Moment in the run
+    value: "{distance} in {time}"
+  fields:
+    eyebrow: Fields
+    h2: Every number a runner could want.
+    text: Each has its own icon, and any of them can go in any place.
+  layouts:
+    eyebrow: Layouts
+    h2: From two huge numbers to nine.
+    text: Sizes are worked out in millimetres for your own watch, so numbers are as big as they can be. Tap one to start from it.
+  details:
+    eyebrow: Details
+    h2: Small things, done properly.
+    cards:
+      - { hue: "#7cc4ff", icon: "M4 7h16M4 12h10M4 17h6", title: Nothing ever touches, text: "Text, icons and rings keep their distance in every layout. When a number gets long, the word or gauge makes way." }
+      - { hue: "#2f86ff", icon: "M3 12h4l3-8 4 16 3-8h4", title: Steady pace, text: "Average pace, heart rate and cadence over as many seconds as you like, so the numbers stop jumping about." }
+      - { hue: "#ff3b3b", icon: "M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z", title: Your own zones, text: "Heart rate colours use the zones already on your watch. Change any limit if you’d rather." }
+      - { hue: "#2fd665", icon: "M5 21V4M5 4h13l-3 4 3 4H5", title: Laps that line up, text: "Press lap at a marker and Runner Pro can move the distance to the nearest km or mile." }
+      - { hue: "#ffdd33", icon: "M4 12h16M4 8v8M20 8v8M9 10v4M15 10v4", title: Finish times, text: "See when you’d finish 5K, 10K, a half and more at the pace you’re running." }
+      - { hue: "#c77dff", icon: "M8 6 3 12l5 6M16 6l5 6-5 6", title: Codes that keep working, text: "A setup code opens in every version of Runner Pro, older or newer, so you can save and share them." }
+  faq:
+    eyebrow: Questions
+    h2: Good to know.
+    items:
+      - { q: "Can I use it now?", a: "The designer, yes. Runner Pro itself is on its way to the Connect IQ Store. The codes you make now will work when it’s there." }
+      - { q: "How does one data field show a whole screen?", a: "You add a screen with Garmin’s one-field layout and put Runner Pro in it. It draws everything inside that space." }
+      - { q: "Kilometres or miles?", a: "Either. Runner Pro follows your watch’s units, or you can choose for yourself." }
+      - { q: "Is there an account?", a: "No, and no ads. Your designs stay in your browser and in the codes you copy." }
+  watches_q: Which watches does it work on?
+  watches_a: 86 Garmin watches, from the fēnix 6 Pro and Forerunner 255 to the latest models.
+  end:
+    h2: Make it yours before it’s out.
+    text: The designer already works. Build your screens now and keep the code.
+
+help:
+  title: "Runner Pro help: adding it to your watch and using setup codes"
+  description: How to add Runner Pro to a run on your Garmin watch, paste a setup code, change between screens, and answers to common questions.
+  h1: Help
+  intro: Getting Runner Pro onto your watch, and getting it to look the way you want.
+  code_h2: Put your design on the watch
+  code_steps:
+    - Design your screens and press Copy code.
+    - On your phone, open the Connect IQ Store app and choose My Device, then Runner Pro, then Settings.
+    - Paste the code into the Setup code box, in place of the old one, and save.
+    - Your new screens are there the next time you open a run. If you designed on a computer, use Send to phone to get the same page there.
+  add_h2: Add it to your run
+  add_steps:
+    - On the watch, open the Run activity’s settings and choose Data Screens.
+    - Add a new screen, or edit one, and pick the layout with one field.
+    - For that field choose Connect IQ, then Runner Pro.
+    - Press start and run. Use the one-field layout so that Runner Pro gets the whole screen.
+  add_note: The names of these menus vary a little between watches.
+  faq_h2: Questions
+  faq:
+    - q: How do I see my other screens?
+      a: They change by themselves, every 10 seconds unless you choose another time. You can also pick a screen to show when a lap ends or while you climb. On some touchscreen watches a tap shows the next one.
+    - q: Will my code keep working?
+      a: Yes. A code opens in every version of Runner Pro and of this site, older or newer. If an older app meets something it doesn’t know, it shows everything else and tells you there’s an update.
+    - q: Where do the heart rate zones come from?
+      a: From your watch. The preview here uses made-up zones. If you set your own limits in the designer, those are used instead.
+    - q: What is pace compared with?
+      a: With your average so far, or with a target pace if you set one. Power works the same way.
+    - q: Why does a field show two dashes?
+      a: The watch has no reading for it. Power needs a watch or sensor that measures it, weather comes from your phone, and course fields need a course.
+    - q: Why did a word or gauge disappear?
+      a: Numbers come first. When a screen is too full, Runner Pro drops the small gauge, then swaps the word for an icon, so that the numbers stay readable.
+    - q: My watch has a square screen. Does it work?
+      a: Yes, on the Venu Sq 2 and Venu X1. The preview here only draws round watches, and on yours the ring becomes a strip along the top.
+    - q: What do you know about me?
+      a: Nothing. The designer runs in your browser and your setups are saved only there.
+
+notfound:
+  title: Page not found
+  h1: Off course
+  text: There’s nothing at this address.
+  back: Back to the start
+
+setup:
+  title: "Runner Pro designer: build your Garmin running screens"
+  description: Design running screens for your Garmin watch in the browser. Start from a template, tap any part of the watch to change it, and copy a setup code to your watch.
+  h1: Design your screens
+  intro: Tap any number on the watch to change it. When it looks right, paste your code into Runner Pro’s settings on your phone.
+  noscript: The designer needs JavaScript.
+  groups_label: Kind of run
+  templates_label: Templates
+  screens_label: Your screens
+  panel_label: Settings
+  groups:
+    everyday: Everyday
+    easy: Easy run
+    long: Long run
+    progression: Progression
+    tempo: Tempo
+    intervals: Intervals
+    hills: Hills and trails
+    treadmill: Treadmill
+    form: Form and power
+  templates:
+    everyday: Everyday
+    everyday-simple: Keep it simple
+    everyday-seven: Seven at a glance
+    everyday-sun: Bright sun
+    everyday-weather: Eye on the weather
+    everyday-everything: Give me everything
+    easy-simple: Keep it simple
+    easy-zone: Stay in zone
+    easy-time: Just the time
+    long-simple: Keep it simple
+    long-pace: Pace focused
+    long-heart: Heart focused
+    long-finish: When will I finish?
+    long-dark: Home before dark
+    long-everything: Give me everything
+    progression-simple: Keep it simple
+    progression-splits: Faster every time
+    tempo-hold: Hold the pace
+    tempo-power: Pace and power
+    tempo-rings: Heart and pace rings
+    intervals-workout: Follow the workout
+    intervals-simple: Keep it simple
+    intervals-track: Track laps
+    intervals-walk: Run and walk
+    hills-climb: Climb screen
+    hills-route: Follow a route
+    hills-everything: Give me everything
+    treadmill-simple: Keep it simple
+    treadmill-pass: Pass the time
+    form-cadence: Cadence
+    form-power: Run by power
+  runs:
+    easy: Easy run
+    steady: Steady run
+    fast: Fast run
+    treadmill: Treadmill
+    hills: Hilly run
+  steps:
+    template: Start from a template
+    watch: Your watch
+    layout: Layout
+    fields: Fields
+    look: Look
+    look_sub: The defaults for every field
+    ring: Ring and bar
+    ring_sub: See how your run is going at a glance
+    change: Several screens
+    change_sub: When to change, and their order
+    fine: Fine-tune
+    fine_sub: Units, smoothing, white background
+  device_note: The screen is {mm} mm across.
+  places: { top: Top, bottom: Bottom, middle: Middle, row: "Row {number}", graph: Graph, left: left, centre: centre, right: right, both: "{down}, {across}" }
+  one_screen: One screen
+  own_short: Has its own style
+  field_of: "{number} of {count} · {where}"
+  tab_field: Field
+  tab_style: Style
+  popular: Popular
+  previous: Previous field
+  next: Next field
+  use_code: Use this code
+  default_is: "The default is {value}."
+  screen: Screen {number}
+  screens:
+    one: "{count} screen"
+    other: "{count} screens"
+  add_screen: Add a screen
+  play: Play
+  stop: Stop
+  shake: Shake
+  still: Hold still
+  actual: Actual size
+  enlarged: Large size
+  undo: Undo
+  size_help: Hold your watch against the screen and drag until the two displays match. This one is {mm} mm across.
+  sample: Sample run
+  read: Smallest main number is {mm} mm tall on this watch, {verdict}.
+  verdicts:
+    any: easy to read at any pace
+    most: fine for most runs
+    easy: better for easy running
+    hard: hard to read on the move
+  dropped: Some words or gauges are left out to keep the numbers big.
+  change_place: Change {name}
+  change_own: Change {name}, which has its own style
+  graph_shows: This graph shows
+  numbers_only: Numbers only
+  with_graph: With a graph
+  graph_hint: Elevation, heart rate, pace, splits, cadence or time in zones.
+  defaults_all:
+    one: What you choose here is used by every field on your screen. To make one field different, tap it on the watch.
+    other: What you choose here is used by every field on all {count} screens. To make one field different, tap it on the watch.
+  own_fields:
+    one: 1 field has its own style and won’t change
+    other: "{count} fields have their own style and won’t change"
+  on_screen: "{name}, screen {number}"
+  match:
+    one: Set it back to the defaults
+    other: Set them all back to the defaults
+  looks:
+    colour: Colour
+    words: Words
+    bold: Bold
+    icons: Icons
+    daylight: Daylight
+    plain: Plain
+  look_notes:
+    colour: Icons, words and gauges
+    words: No icons
+    bold: Whole boxes change colour
+    icons: Bigger numbers
+    daylight: Dark on white
+    plain: White lines, no colour
+  beside_each: Beside each number
+  shows:
+    both: Both
+    icon: Icon
+    word: Word
+    none: Nothing
+  shows_default:
+    both: icon and word
+    icon: icon
+    word: word
+    none: nothing
+  auto_as: Automatic colour shows as
+  autos:
+    gauge: Gauge
+    number: Number
+    box: Whole box
+    "off": "Off"
+  autos_default:
+    gauge: gauge
+    number: number
+    box: whole box
+    "off": "off"
+  lines_h: Lines between sections
+  lines:
+    none: None
+    grey: Grey
+    white: White
+    blue: Blue
+  lines_light:
+    none: None
+    grey: Grey
+    white: Black
+    blue: Blue
+  lines_hint: A line is left out where it would run along a coloured box.
+  fine_tune: Fine-tune
+  width_h: Line thickness
+  widths: { thin: Thin, medium: Medium, thick: Thick }
+  light: White background
+  light_note: For bright sun
+  icon_colours: Coloured icons
+  icon_colours_note: Turn off for icons in one colour
+  show_units: Show units
+  show_units_note: km, m and W after the number
+  safe: Colour-blind safe colours
+  safe_note: Red and green become colours that stay apart
+  units_h: Distance and pace in
+  units: { watch: As the watch, km: Kilometres, miles: Miles }
+  smoothing_h: Smoothing
+  smooth: { pace: Pace, heart: Heart rate, cadence: Cadence }
+  smooth_none: "Off"
+  smooth_seconds: "{count} seconds"
+  correct: Lap button corrects the distance
+  correct_note: Moves it to the nearest km or mile when you press lap at a marker
+  ring_h: Ring round the edge
+  ring_kinds: { none: None, one: One ring, two: Two halves }
+  ring_shows: The ring shows
+  ring_left: Left half shows
+  ring_right: Right half shows
+  thick: Thick ring
+  thick_note: Easier to see, takes a little room
+  thick_no: Stays thin with eight or nine fields, to leave room for them
+  bar_h: Bar across the middle
+  goals_h: Goals
+  goal_distance: Distance, km
+  goal_time: Time, minutes
+  goal_pace: Target pace per km or mile, whichever your watch uses
+  goal_pace_empty: Your average
+  goal_power: Target power in watts
+  every_h: Change to the next screen every
+  never: Never
+  seconds: "{count} s"
+  tap: Tap to change
+  tap_note: On touchscreens that pass taps on to data fields
+  jump_lap: Jump when a lap ends, for 10 seconds
+  jump_climb: Jump while you climb
+  jump_none: Don’t jump
+  stop_averages: Averages when you stop
+  stop_note: Pace, heart rate, cadence and power show their average until you move again
+  earlier: Move earlier
+  later: Move later
+  copy_screen: Copy it
+  remove: Remove it
+  follows: This field follows the defaults for all fields.
+  has_own: This field has its own style.
+  reset: Reset to defaults
+  change_defaults: Change the defaults
+  draw: Graph
+  find: Search all {count} fields
+  find_label: Search fields
+  find_none: No field matches that
+  beside_it: Beside it
+  default: Default
+  colour_h: Colour
+  automatic: Automatic
+  more_colours: More colours
+  colour_name: "Colour {number}"
+  colour_as: Show the colour as
+  graph_colour: Colours
+  colour_limits: Fine-tune the colours
+  colour_from: "{colour} from"
+  limits_note: These apply to every field with this colour rule.
+  limits_reset: Set the limits back
+  colours: { white: White, grey: Grey, blue: Blue, green: Green, yellow: Yellow, orange: Orange, red: Red, deepred: Dark red, purple: Purple }
+  rules:
+    heart: Beats a minute. Until you change these, the watch uses your own heart rate zones.
+    cadence: Steps a minute, in Garmin’s published cadence bands.
+    pace: Seconds slower (+) or quicker (−) than your target pace, or than your average if you haven’t set one.
+    power: Percent above (+) or below (−) your target power, or your average if you haven’t set one.
+    slope: Percent, close to Garmin’s climb colours.
+    effect: Garmin’s scale from 0 to 5.
+    body: Out of 100.
+    charge: Percent.
+    warmth: Degrees Celsius.
+    rain: Percent.
+    daylight: Minutes until sunset.
+  code_h: Your setup code
+  code_length: "{count} of {most} characters"
+  copy: Copy code
+  copied: Copied
+  copy_failed: Couldn’t copy. Select the code and copy it.
+  phone: Send to phone
+  phone_h: Made it on a computer?
+  phone_text: Point your phone’s camera at this. The same design opens there, ready to copy.
+  copy_link: Copy link
+  open_h: Open a setup code
+  open_text: Paste a code or a link to carry on from it. You can undo this.
+  open_label: Setup code or link
+  open_do: Open it
+  open_bad: That isn’t a whole setup code. Copy it again, from RP to the end.
+  open_newer: This code was made by a newer version of this page, and some of it can’t be shown here. Reload the page to get the latest version.
+  open_done: Setup opened.
+  close: Close
+  how_help: All the steps, with help

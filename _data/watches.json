@@ -1,0 +1,604 @@
+[
+ {
+  "id": "approachs50",
+  "name": "Approach S50",
+  "round": true,
+  "mm": 30.4,
+  "touch": true
+ },
+ {
+  "id": "approachs7042mm",
+  "name": "Approach S70 42mm",
+  "round": true,
+  "mm": 32.0,
+  "touch": true
+ },
+ {
+  "id": "approachs7047mm",
+  "name": "Approach S70 47mm",
+  "round": true,
+  "mm": 35.4,
+  "touch": true
+ },
+ {
+  "id": "approachs7243mm",
+  "name": "Approach S72 43mm",
+  "round": true,
+  "mm": 32.4,
+  "touch": true
+ },
+ {
+  "id": "approachs7247mm",
+  "name": "Approach S72 47mm",
+  "round": true,
+  "mm": 35.4,
+  "touch": true
+ },
+ {
+  "id": "d2airx10",
+  "name": "D2 Air X10",
+  "round": true,
+  "mm": 33.0,
+  "touch": true
+ },
+ {
+  "id": "d2mach1",
+  "name": "D2 Mach 1",
+  "round": true,
+  "mm": 33.0,
+  "touch": true
+ },
+ {
+  "id": "d2mach2",
+  "name": "D2 Mach 2",
+  "round": true,
+  "mm": 35.6,
+  "touch": true
+ },
+ {
+  "id": "d2mach2pro",
+  "name": "D2 Mach 2 Pro",
+  "round": true,
+  "mm": 35.6,
+  "touch": true
+ },
+ {
+  "id": "descentg2",
+  "name": "Descent G2",
+  "round": true,
+  "mm": 30.4,
+  "touch": true
+ },
+ {
+  "id": "descentmk2",
+  "name": "Descent Mk2 / Mk2i",
+  "round": true,
+  "mm": 35.6,
+  "touch": false
+ },
+ {
+  "id": "descentmk2s",
+  "name": "Descent Mk2 S",
+  "round": true,
+  "mm": 30.4,
+  "touch": false
+ },
+ {
+  "id": "descentmk343mm",
+  "name": "Descent Mk3 43mm / Mk3i 43mm",
+  "round": true,
+  "mm": 30.4,
+  "touch": true
+ },
+ {
+  "id": "descentmk351mm",
+  "name": "Descent Mk3i 51mm",
+  "round": true,
+  "mm": 35.6,
+  "touch": true
+ },
+ {
+  "id": "enduro3",
+  "name": "Enduro 3",
+  "round": true,
+  "mm": 35.6,
+  "touch": true
+ },
+ {
+  "id": "enduro4",
+  "name": "Enduro 4",
+  "round": true,
+  "mm": 35.6,
+  "touch": true
+ },
+ {
+  "id": "epix2",
+  "name": "epix (Gen 2) / quatix 7 Sapphire",
+  "round": true,
+  "mm": 33.0,
+  "touch": true
+ },
+ {
+  "id": "epix2pro42mm",
+  "name": "epix Pro (Gen 2) 42mm",
+  "round": true,
+  "mm": 30.4,
+  "touch": true
+ },
+ {
+  "id": "epix2pro47mm",
+  "name": "epix Pro (Gen 2) 47mm / quatix 7 Pro",
+  "round": true,
+  "mm": 33.0,
+  "touch": true
+ },
+ {
+  "id": "epix2pro51mm",
+  "name": "epix Pro (Gen 2) 51mm / D2 Mach 1 Pro / tactix 7 – AMOLED Edition",
+  "round": true,
+  "mm": 35.6,
+  "touch": true
+ },
+ {
+  "id": "fr165",
+  "name": "Forerunner 165",
+  "round": true,
+  "mm": 30.4,
+  "touch": true
+ },
+ {
+  "id": "fr165m",
+  "name": "Forerunner 165 Music",
+  "round": true,
+  "mm": 30.4,
+  "touch": true
+ },
+ {
+  "id": "fr170",
+  "name": "Forerunner 170",
+  "round": true,
+  "mm": 30.4,
+  "touch": true
+ },
+ {
+  "id": "fr170m",
+  "name": "Forerunner 170 Music",
+  "round": true,
+  "mm": 30.4,
+  "touch": true
+ },
+ {
+  "id": "fr255",
+  "name": "Forerunner 255",
+  "round": true,
+  "mm": 33.0,
+  "touch": false
+ },
+ {
+  "id": "fr255m",
+  "name": "Forerunner 255 Music",
+  "round": true,
+  "mm": 33.0,
+  "touch": false
+ },
+ {
+  "id": "fr255s",
+  "name": "Forerunner 255s",
+  "round": true,
+  "mm": 27.5,
+  "touch": false
+ },
+ {
+  "id": "fr255sm",
+  "name": "Forerunner 255s Music",
+  "round": true,
+  "mm": 27.5,
+  "touch": false
+ },
+ {
+  "id": "fr265",
+  "name": "Forerunner 265",
+  "round": true,
+  "mm": 32.5,
+  "touch": true
+ },
+ {
+  "id": "fr265s",
+  "name": "Forerunner 265s",
+  "round": true,
+  "mm": 28.1,
+  "touch": true
+ },
+ {
+  "id": "fr57042mm",
+  "name": "Forerunner 570 42mm",
+  "round": true,
+  "mm": 30.4,
+  "touch": true
+ },
+ {
+  "id": "fr57047mm",
+  "name": "Forerunner 570 47mm",
+  "round": true,
+  "mm": 35.3,
+  "touch": true
+ },
+ {
+  "id": "fr70",
+  "name": "Forerunner 70",
+  "round": true,
+  "mm": 30.4,
+  "touch": true
+ },
+ {
+  "id": "fr955",
+  "name": "Forerunner 955 / Solar",
+  "round": true,
+  "mm": 33.0,
+  "touch": true
+ },
+ {
+  "id": "fr965",
+  "name": "Forerunner 965",
+  "round": true,
+  "mm": 35.4,
+  "touch": true
+ },
+ {
+  "id": "fr970",
+  "name": "Forerunner 970",
+  "round": true,
+  "mm": 35.3,
+  "touch": true
+ },
+ {
+  "id": "fenix6pro",
+  "name": "fēnix 6 Pro / 6 Sapphire / 6 Pro Solar / 6 Pro Dual Power / quatix 6",
+  "round": true,
+  "mm": 33.0,
+  "touch": false
+ },
+ {
+  "id": "fenix6spro",
+  "name": "fēnix 6S Pro / 6S Sapphire / 6S Pro Solar / 6S Pro Dual Power",
+  "round": true,
+  "mm": 30.4,
+  "touch": false
+ },
+ {
+  "id": "fenix6xpro",
+  "name": "fēnix 6X Pro / 6X Sapphire / 6X Pro Solar / tactix Delta Sapphire / Delta Solar / Delta Solar - Ballistics Edition / quatix 6X / 6X Solar / 6X Dual Power",
+  "round": true,
+  "mm": 35.6,
+  "touch": false
+ },
+ {
+  "id": "fenix7",
+  "name": "fēnix 7 / quatix 7",
+  "round": true,
+  "mm": 33.0,
+  "touch": true
+ },
+ {
+  "id": "fenix7pro",
+  "name": "fēnix 7 Pro",
+  "round": true,
+  "mm": 33.0,
+  "touch": true
+ },
+ {
+  "id": "fenix7pronowifi",
+  "name": "fēnix 7 Pro - Solar Edition (no Wi-Fi)",
+  "round": true,
+  "mm": 33.0,
+  "touch": true
+ },
+ {
+  "id": "fenix7s",
+  "name": "fēnix 7S",
+  "round": true,
+  "mm": 30.4,
+  "touch": true
+ },
+ {
+  "id": "fenix7spro",
+  "name": "fēnix 7S Pro",
+  "round": true,
+  "mm": 30.4,
+  "touch": true
+ },
+ {
+  "id": "fenix7x",
+  "name": "fēnix 7X / tactix 7 / quatix 7X Solar / Enduro 2",
+  "round": true,
+  "mm": 35.6,
+  "touch": true
+ },
+ {
+  "id": "fenix7xpro",
+  "name": "fēnix 7X Pro",
+  "round": true,
+  "mm": 35.6,
+  "touch": true
+ },
+ {
+  "id": "fenix7xpronowifi",
+  "name": "fēnix 7X Pro - Solar Edition (no Wi-Fi)",
+  "round": true,
+  "mm": 35.6,
+  "touch": true
+ },
+ {
+  "id": "fenix843mm",
+  "name": "fēnix 8 43mm",
+  "round": true,
+  "mm": 33.0,
+  "touch": true
+ },
+ {
+  "id": "fenix847mm",
+  "name": "fēnix 8 47mm / 51mm / tactix 8 47mm / 51mm / quatix 8 47mm / 51mm",
+  "round": true,
+  "mm": 35.6,
+  "touch": true
+ },
+ {
+  "id": "fenix8pro47mm",
+  "name": "fēnix 8 Pro 47mm / 51mm / MicroLED / quatix 8 Pro 47mm / 51mm",
+  "round": true,
+  "mm": 35.6,
+  "touch": true
+ },
+ {
+  "id": "fenix8solar47mm",
+  "name": "fēnix 8 Solar 47mm",
+  "round": true,
+  "mm": 33.0,
+  "touch": true
+ },
+ {
+  "id": "fenix8solar51mm",
+  "name": "fēnix 8 Solar 51mm / tactix 8 Solar 51mm",
+  "round": true,
+  "mm": 35.6,
+  "touch": true
+ },
+ {
+  "id": "fenix943mm",
+  "name": "fēnix 9 43mm",
+  "round": true,
+  "mm": 33.0,
+  "touch": true
+ },
+ {
+  "id": "fenix947mm",
+  "name": "fēnix 9 47mm / 51mm",
+  "round": true,
+  "mm": 35.6,
+  "touch": true
+ },
+ {
+  "id": "fenix9pro43mm",
+  "name": "fēnix 9 Pro 43mm",
+  "round": true,
+  "mm": 33.0,
+  "touch": true
+ },
+ {
+  "id": "fenix9pro47mm",
+  "name": "fēnix 9 Pro 47mm",
+  "round": true,
+  "mm": 35.6,
+  "touch": true
+ },
+ {
+  "id": "fenix9pro51mm",
+  "name": "fēnix 9 Pro 51mm",
+  "round": true,
+  "mm": 38.1,
+  "touch": true
+ },
+ {
+  "id": "fenix9prosolar47mm",
+  "name": "fēnix 9 Pro Solar 47mm",
+  "round": true,
+  "mm": 33.0,
+  "touch": true
+ },
+ {
+  "id": "fenix9prosolar51mm",
+  "name": "fēnix 9 Pro Solar 51mm",
+  "round": true,
+  "mm": 35.6,
+  "touch": true
+ },
+ {
+  "id": "fenixe",
+  "name": "fēnix E",
+  "round": true,
+  "mm": 33.0,
+  "touch": true
+ },
+ {
+  "id": "instinct3amoled45mm",
+  "name": "Instinct 3 AMOLED 45mm",
+  "round": true,
+  "mm": 30.0,
+  "touch": false
+ },
+ {
+  "id": "instinct3amoled50mm",
+  "name": "Instinct 3 AMOLED 50mm",
+  "round": true,
+  "mm": 33.0,
+  "touch": false
+ },
+ {
+  "id": "instinctcrossoveramoled",
+  "name": "Instinct Crossover AMOLED",
+  "round": true,
+  "mm": 30.0,
+  "touch": false
+ },
+ {
+  "id": "marq2",
+  "name": "MARQ (Gen 2) Athlete / Adventurer / Captain / Golfer / Carbon Edition / Commander - Carbon Edition",
+  "round": true,
+  "mm": 30.4,
+  "touch": true
+ },
+ {
+  "id": "marq2aviator",
+  "name": "MARQ (Gen 2) Aviator",
+  "round": true,
+  "mm": 30.4,
+  "touch": true
+ },
+ {
+  "id": "marq3",
+  "name": "MARQ (Gen 3) Athlete / Adventurer / Aviator / Commander / Golfer / Diver",
+  "round": true,
+  "mm": 35.6,
+  "touch": true
+ },
+ {
+  "id": "marqadventurer",
+  "name": "MARQ Adventurer",
+  "round": true,
+  "mm": 30.4,
+  "touch": false
+ },
+ {
+  "id": "marqathlete",
+  "name": "MARQ Athlete",
+  "round": true,
+  "mm": 30.4,
+  "touch": false
+ },
+ {
+  "id": "marqaviator",
+  "name": "MARQ Aviator",
+  "round": true,
+  "mm": 30.4,
+  "touch": false
+ },
+ {
+  "id": "marqcaptain",
+  "name": "MARQ Captain / MARQ Captain: American Magic Edition",
+  "round": true,
+  "mm": 30.4,
+  "touch": false
+ },
+ {
+  "id": "marqcommander",
+  "name": "MARQ Commander",
+  "round": true,
+  "mm": 30.4,
+  "touch": false
+ },
+ {
+  "id": "marqdriver",
+  "name": "MARQ Driver",
+  "round": true,
+  "mm": 30.4,
+  "touch": false
+ },
+ {
+  "id": "marqexpedition",
+  "name": "MARQ Expedition",
+  "round": true,
+  "mm": 30.4,
+  "touch": false
+ },
+ {
+  "id": "marqgolfer",
+  "name": "MARQ Golfer",
+  "round": true,
+  "mm": 30.4,
+  "touch": false
+ },
+ {
+  "id": "venu2",
+  "name": "Venu 2",
+  "round": true,
+  "mm": 33.0,
+  "touch": true
+ },
+ {
+  "id": "venu2plus",
+  "name": "Venu 2 Plus",
+  "round": true,
+  "mm": 33.0,
+  "touch": true
+ },
+ {
+  "id": "venu2s",
+  "name": "Venu 2S",
+  "round": true,
+  "mm": 27.9,
+  "touch": true
+ },
+ {
+  "id": "venu3",
+  "name": "Venu 3",
+  "round": true,
+  "mm": 35.4,
+  "touch": true
+ },
+ {
+  "id": "venu3s",
+  "name": "Venu 3S",
+  "round": true,
+  "mm": 30.4,
+  "touch": true
+ },
+ {
+  "id": "venu441mm",
+  "name": "Venu 4 41mm",
+  "round": true,
+  "mm": 30.4,
+  "touch": true
+ },
+ {
+  "id": "venu445mm",
+  "name": "Venu 4 45mm / D2 Air X15",
+  "round": true,
+  "mm": 35.3,
+  "touch": true
+ },
+ {
+  "id": "venusq2",
+  "name": "Venu Sq 2",
+  "round": false,
+  "mm": 23.8,
+  "touch": true
+ },
+ {
+  "id": "venusq2m",
+  "name": "Venu Sq 2 Music",
+  "round": false,
+  "mm": 23.8,
+  "touch": true
+ },
+ {
+  "id": "venux1",
+  "name": "Venu X1",
+  "round": false,
+  "mm": 34.7,
+  "touch": true
+ },
+ {
+  "id": "vivoactive5",
+  "name": "vívoactive 5",
+  "round": true,
+  "mm": 30.4,
+  "touch": true
+ },
+ {
+  "id": "vivoactive6",
+  "name": "vívoactive 6",
+  "round": true,
+  "mm": 30.4,
+  "touch": true
+ }
+]

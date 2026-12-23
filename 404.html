@@ -1,0 +1,9 @@
+---
+layout: default
+lang: en
+strings: notfound
+root: "/"
+permalink: /404.html
+---
+{%- assign t = site.data.i18n[page.lang].notfound -%}
+<main id="content" class="wrap lost"><h1>{{ t.h1 }}</h1><p class="muted">{{ t.text }}</p><a class="button primary" href="/">{{ t.back }}</a></main>

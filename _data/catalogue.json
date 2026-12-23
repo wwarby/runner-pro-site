@@ -1,0 +1,2486 @@
+{
+ "code": [
+  {
+   "look": [
+    [
+     0,
+     2,
+     0
+    ],
+    [
+     1,
+     4,
+     0
+    ],
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     4,
+     3,
+     0
+    ],
+    [
+     5,
+     4,
+     0
+    ],
+    [
+     6,
+     2,
+     0
+    ],
+    [
+     7,
+     2,
+     0
+    ],
+    [
+     8,
+     8,
+     2
+    ],
+    [
+     9,
+     2,
+     1
+    ],
+    [
+     10,
+     7,
+     0
+    ],
+    [
+     11,
+     7,
+     0
+    ],
+    [
+     12,
+     2,
+     0
+    ]
+   ],
+   "run": [
+    [
+     13,
+     3,
+     0
+    ],
+    [
+     14,
+     8,
+     2
+    ],
+    [
+     15,
+     8,
+     0
+    ],
+    [
+     16,
+     8,
+     0
+    ],
+    [
+     17,
+     2,
+     0
+    ]
+   ],
+   "goals": [
+    [
+     18,
+     327670,
+     10
+    ],
+    [
+     19,
+     163835,
+     5
+    ],
+    [
+     20,
+     1800,
+     1
+    ],
+    [
+     21,
+     1000,
+     1
+    ]
+   ],
+   "rules": [
+    [
+     23,
+     40,
+     240,
+     [
+      114,
+      133,
+      152,
+      171
+     ]
+    ],
+    [
+     27,
+     100,
+     250,
+     [
+      153,
+      164,
+      174,
+      184
+     ]
+    ],
+    [
+     31,
+     -120,
+     120,
+     [
+      -15,
+      15
+     ]
+    ],
+    [
+     33,
+     -60,
+     60,
+     [
+      -10,
+      10
+     ]
+    ],
+    [
+     35,
+     -30,
+     40,
+     [
+      -1,
+      3,
+      6,
+      9,
+      12
+     ]
+    ],
+    [
+     40,
+     0,
+     50,
+     [
+      10,
+      20,
+      30,
+      40
+     ]
+    ],
+    [
+     44,
+     0,
+     100,
+     [
+      25,
+      50,
+      75
+     ]
+    ],
+    [
+     47,
+     0,
+     100,
+     [
+      10,
+      20
+     ]
+    ],
+    [
+     49,
+     -30,
+     50,
+     [
+      5,
+      18,
+      25
+     ]
+    ],
+    [
+     52,
+     0,
+     100,
+     [
+      30,
+      60
+     ]
+    ],
+    [
+     54,
+     0,
+     240,
+     [
+      20,
+      60
+     ]
+    ]
+   ],
+   "countAt": 22,
+   "screens": 6,
+   "first": 56,
+   "stride": 23,
+   "size": 194,
+   "kinds": [
+    "nn",
+    "nnn",
+    "nnn",
+    "nnnn",
+    "nnnn",
+    "nnnnn",
+    "nnnnn",
+    "lnnnnl",
+    "nnnnnn",
+    "lnnnnnl",
+    "nnnnnnn",
+    "lnnnnnnl",
+    "lnnnnnnnl",
+    "nnng",
+    "nngnn",
+    "lnnnngl"
+   ],
+   "rings": 11,
+   "bars": [
+    0,
+    7,
+    5,
+    6,
+    8
+   ],
+   "graphs": 6,
+   "fields": 94
+  }
+ ],
+ "longestCode": 256,
+ "fields": [
+  {
+   "id": 1,
+   "key": "CLOCK",
+   "name": "Time of day",
+   "label": "CLOCK",
+   "group": "Time and laps",
+   "icon": "clock",
+   "rule": null,
+   "template": "88:88",
+   "bare": true
+  },
+  {
+   "id": 2,
+   "key": "TIMER",
+   "name": "Timer",
+   "label": "TIME",
+   "group": "Time and laps",
+   "icon": "stopwatch",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 3,
+   "key": "ELAPSED",
+   "name": "Elapsed time (includes pauses)",
+   "label": "ELAPSED",
+   "group": "Time and laps",
+   "icon": "stopwatch",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 4,
+   "key": "MOVING_TIME",
+   "name": "Moving time",
+   "label": "MOVING",
+   "group": "Time and laps",
+   "icon": "stopwatch_moving",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 5,
+   "key": "STOPPED_TIME",
+   "name": "Stopped time",
+   "label": "STOPPED",
+   "group": "Time and laps",
+   "icon": "hourglass",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 6,
+   "key": "LAP_COUNT",
+   "name": "Lap number",
+   "label": "LAP",
+   "group": "Time and laps",
+   "icon": "flag",
+   "rule": null,
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 7,
+   "key": "LAP_TIME",
+   "name": "Lap time",
+   "label": "LAP TIME",
+   "group": "Time and laps",
+   "icon": "stopwatch_lap",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 8,
+   "key": "LAST_LAP_TIME",
+   "name": "Last lap time",
+   "label": "LAST LAP",
+   "group": "Time and laps",
+   "icon": "stopwatch_lastlap",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 9,
+   "key": "DISTANCE",
+   "name": "Distance",
+   "label": "DIST",
+   "group": "Distance",
+   "icon": "route",
+   "rule": null,
+   "template": "88.88",
+   "bare": false
+  },
+  {
+   "id": 10,
+   "key": "LAP_DISTANCE",
+   "name": "Lap distance",
+   "label": "LAP DIST",
+   "group": "Distance",
+   "icon": "route_lap",
+   "rule": null,
+   "template": "88.88",
+   "bare": false
+  },
+  {
+   "id": 11,
+   "key": "LAST_LAP_DISTANCE",
+   "name": "Last lap distance",
+   "label": "LAST DIST",
+   "group": "Distance",
+   "icon": "route_lap",
+   "rule": null,
+   "template": "88.88",
+   "bare": false
+  },
+  {
+   "id": 12,
+   "key": "PACE",
+   "name": "Pace",
+   "label": "PACE",
+   "group": "Pace and speed",
+   "icon": "pace",
+   "rule": "pace",
+   "template": "8:88",
+   "bare": false
+  },
+  {
+   "id": 13,
+   "key": "AVG_PACE",
+   "name": "Average pace",
+   "label": "AVG PACE",
+   "group": "Pace and speed",
+   "icon": "pace_avg",
+   "rule": null,
+   "template": "8:88",
+   "bare": false
+  },
+  {
+   "id": 14,
+   "key": "LAP_PACE",
+   "name": "Lap pace",
+   "label": "LAP PACE",
+   "group": "Pace and speed",
+   "icon": "pace_lap",
+   "rule": "pace",
+   "template": "8:88",
+   "bare": false
+  },
+  {
+   "id": 15,
+   "key": "LAST_LAP_PACE",
+   "name": "Last lap pace",
+   "label": "LAST PACE",
+   "group": "Pace and speed",
+   "icon": "pace_lastlap",
+   "rule": "pace",
+   "template": "8:88",
+   "bare": false
+  },
+  {
+   "id": 16,
+   "key": "ROLLING_PACE",
+   "name": "Pace over the last km or mile",
+   "label": "LAST KM",
+   "group": "Pace and speed",
+   "icon": "pace_moving",
+   "rule": "pace",
+   "template": "8:88",
+   "bare": false
+  },
+  {
+   "id": 17,
+   "key": "MOVING_PACE",
+   "name": "Average pace while moving",
+   "label": "MOV PACE",
+   "group": "Pace and speed",
+   "icon": "pace_moving",
+   "rule": null,
+   "template": "8:88",
+   "bare": false
+  },
+  {
+   "id": 18,
+   "key": "BEST_PACE",
+   "name": "Best pace",
+   "label": "BEST",
+   "group": "Pace and speed",
+   "icon": "pace_max",
+   "rule": null,
+   "template": "8:88",
+   "bare": false
+  },
+  {
+   "id": 19,
+   "key": "GRADE_PACE",
+   "name": "Grade adjusted pace",
+   "label": "GAP",
+   "group": "Pace and speed",
+   "icon": "pace",
+   "rule": "pace",
+   "template": "8:88",
+   "bare": false
+  },
+  {
+   "id": 20,
+   "key": "LAP_GRADE_PACE",
+   "name": "Lap grade adjusted pace",
+   "label": "LAP GAP",
+   "group": "Pace and speed",
+   "icon": "pace_lap",
+   "rule": "pace",
+   "template": "8:88",
+   "bare": false
+  },
+  {
+   "id": 21,
+   "key": "SPEED",
+   "name": "Speed",
+   "label": "SPEED",
+   "group": "Pace and speed",
+   "icon": "speed",
+   "rule": null,
+   "template": "88.8",
+   "bare": false
+  },
+  {
+   "id": 22,
+   "key": "AVG_SPEED",
+   "name": "Average speed",
+   "label": "AVG SPD",
+   "group": "Pace and speed",
+   "icon": "speed_avg",
+   "rule": null,
+   "template": "88.8",
+   "bare": false
+  },
+  {
+   "id": 23,
+   "key": "LAP_SPEED",
+   "name": "Lap speed",
+   "label": "LAP SPD",
+   "group": "Pace and speed",
+   "icon": "speed",
+   "rule": null,
+   "template": "88.8",
+   "bare": false
+  },
+  {
+   "id": 24,
+   "key": "MAX_SPEED",
+   "name": "Max speed",
+   "label": "MAX SPD",
+   "group": "Pace and speed",
+   "icon": "speed",
+   "rule": null,
+   "template": "88.8",
+   "bare": false
+  },
+  {
+   "id": 25,
+   "key": "TO_GO",
+   "name": "Distance left to your distance goal",
+   "label": "TO GO",
+   "group": "Goals and finish times",
+   "icon": "route_goal",
+   "rule": null,
+   "template": "88.88",
+   "bare": false
+  },
+  {
+   "id": 26,
+   "key": "AHEAD_TIME",
+   "name": "Time ahead or behind your target pace",
+   "label": "AHEAD",
+   "group": "Goals and finish times",
+   "icon": "pace_goal",
+   "rule": "pace",
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 27,
+   "key": "AHEAD_DISTANCE",
+   "name": "Distance ahead or behind your target pace",
+   "label": "AHEAD",
+   "group": "Goals and finish times",
+   "icon": "pace_goal",
+   "rule": "pace",
+   "template": "88.88",
+   "bare": false
+  },
+  {
+   "id": 28,
+   "key": "FINISH_5K",
+   "name": "5K time",
+   "label": "5K",
+   "group": "Goals and finish times",
+   "icon": "hourglass",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 29,
+   "key": "FINISH_5M",
+   "name": "5 mile time",
+   "label": "5 MI",
+   "group": "Goals and finish times",
+   "icon": "hourglass",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 30,
+   "key": "FINISH_10K",
+   "name": "10K time",
+   "label": "10K",
+   "group": "Goals and finish times",
+   "icon": "hourglass",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 31,
+   "key": "FINISH_15K",
+   "name": "15K time",
+   "label": "15K",
+   "group": "Goals and finish times",
+   "icon": "hourglass",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 32,
+   "key": "FINISH_10M",
+   "name": "10 mile time",
+   "label": "10 MI",
+   "group": "Goals and finish times",
+   "icon": "hourglass",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 33,
+   "key": "FINISH_HALF",
+   "name": "Half marathon time",
+   "label": "HALF",
+   "group": "Goals and finish times",
+   "icon": "hourglass",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 34,
+   "key": "FINISH_30K",
+   "name": "30K time",
+   "label": "30K",
+   "group": "Goals and finish times",
+   "icon": "hourglass",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 35,
+   "key": "FINISH_MARATHON",
+   "name": "Marathon time",
+   "label": "42K",
+   "group": "Goals and finish times",
+   "icon": "hourglass",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 36,
+   "key": "FINISH_50K",
+   "name": "50K time",
+   "label": "50K",
+   "group": "Goals and finish times",
+   "icon": "hourglass",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 37,
+   "key": "FINISH_50M",
+   "name": "50 mile time",
+   "label": "50 MI",
+   "group": "Goals and finish times",
+   "icon": "hourglass",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 38,
+   "key": "FINISH_100K",
+   "name": "100K time",
+   "label": "100K",
+   "group": "Goals and finish times",
+   "icon": "hourglass",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 39,
+   "key": "HEART_RATE",
+   "name": "Heart rate",
+   "label": "HEART",
+   "group": "Heart rate",
+   "icon": "heart",
+   "rule": "heart",
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 40,
+   "key": "HR_ZONE",
+   "name": "Heart rate zone (4.3 is a third of the way through zone 4)",
+   "label": "HR ZONE",
+   "group": "Heart rate",
+   "icon": "zones",
+   "rule": "heart",
+   "template": "88.8",
+   "bare": false
+  },
+  {
+   "id": 41,
+   "key": "HR_PERCENT_MAX",
+   "name": "Heart rate, % of maximum",
+   "label": "% MAX HR",
+   "group": "Heart rate",
+   "icon": "heart_percent",
+   "rule": "heart",
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 42,
+   "key": "HR_PERCENT_RESERVE",
+   "name": "Heart rate, % of reserve",
+   "label": "% HRR",
+   "group": "Heart rate",
+   "icon": "heart_percent",
+   "rule": "heart",
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 43,
+   "key": "AVG_HR",
+   "name": "Average heart rate",
+   "label": "AVG HR",
+   "group": "Heart rate",
+   "icon": "heart_avg",
+   "rule": "heart",
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 44,
+   "key": "MAX_HR",
+   "name": "Max heart rate",
+   "label": "MAX HR",
+   "group": "Heart rate",
+   "icon": "heart_max",
+   "rule": null,
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 45,
+   "key": "LAP_HR",
+   "name": "Lap average heart rate",
+   "label": "LAP HR",
+   "group": "Heart rate",
+   "icon": "heart_lap",
+   "rule": "heart",
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 46,
+   "key": "LAST_LAP_HR",
+   "name": "Last lap average heart rate",
+   "label": "LAST HR",
+   "group": "Heart rate",
+   "icon": "heart_lap",
+   "rule": "heart",
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 47,
+   "key": "TIME_IN_ZONE",
+   "name": "Time in this heart rate zone",
+   "label": "IN ZONE",
+   "group": "Heart rate",
+   "icon": "zones_rate",
+   "rule": "heart",
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 48,
+   "key": "BEATS_PER_UNIT",
+   "name": "Heartbeats per km or mile",
+   "label": "BEATS/KM",
+   "group": "Heart rate",
+   "icon": "heart_avg",
+   "rule": null,
+   "template": "8888",
+   "bare": false
+  },
+  {
+   "id": 49,
+   "key": "CADENCE",
+   "name": "Cadence",
+   "label": "CADENCE",
+   "group": "Cadence and stride",
+   "icon": "cadence",
+   "rule": "cadence",
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 50,
+   "key": "AVG_CADENCE",
+   "name": "Average cadence",
+   "label": "AVG CAD",
+   "group": "Cadence and stride",
+   "icon": "cadence_avg",
+   "rule": "cadence",
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 51,
+   "key": "LAP_CADENCE",
+   "name": "Lap average cadence",
+   "label": "LAP CAD",
+   "group": "Cadence and stride",
+   "icon": "cadence",
+   "rule": "cadence",
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 52,
+   "key": "MAX_CADENCE",
+   "name": "Max cadence",
+   "label": "MAX CAD",
+   "group": "Cadence and stride",
+   "icon": "cadence",
+   "rule": null,
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 53,
+   "key": "STRIDE",
+   "name": "Step length",
+   "label": "STRIDE",
+   "group": "Cadence and stride",
+   "icon": "stride",
+   "rule": null,
+   "template": "88.88",
+   "bare": false
+  },
+  {
+   "id": 54,
+   "key": "POWER",
+   "name": "Power",
+   "label": "POWER",
+   "group": "Power",
+   "icon": "bolt",
+   "rule": "power",
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 55,
+   "key": "POWER_3S",
+   "name": "Power, 3 second average",
+   "label": "3s PWR",
+   "group": "Power",
+   "icon": "bolt",
+   "rule": "power",
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 56,
+   "key": "POWER_10S",
+   "name": "Power, 10 second average",
+   "label": "10s PWR",
+   "group": "Power",
+   "icon": "bolt",
+   "rule": "power",
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 57,
+   "key": "POWER_30S",
+   "name": "Power, 30 second average",
+   "label": "30s PWR",
+   "group": "Power",
+   "icon": "bolt",
+   "rule": "power",
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 58,
+   "key": "AVG_POWER",
+   "name": "Average power",
+   "label": "AVG PWR",
+   "group": "Power",
+   "icon": "bolt_avg",
+   "rule": null,
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 59,
+   "key": "LAP_POWER",
+   "name": "Lap average power",
+   "label": "LAP PWR",
+   "group": "Power",
+   "icon": "bolt_lap",
+   "rule": "power",
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 60,
+   "key": "LAST_LAP_POWER",
+   "name": "Last lap average power",
+   "label": "LAST W",
+   "group": "Power",
+   "icon": "bolt_lap",
+   "rule": null,
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 61,
+   "key": "MAX_POWER",
+   "name": "Max power",
+   "label": "MAX PWR",
+   "group": "Power",
+   "icon": "bolt_max",
+   "rule": null,
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 62,
+   "key": "POWER_PER_KG",
+   "name": "Power per kg of your weight",
+   "label": "W/KG",
+   "group": "Power",
+   "icon": "bolt",
+   "rule": null,
+   "template": "88.8",
+   "bare": false
+  },
+  {
+   "id": 63,
+   "key": "CALORIES",
+   "name": "Calories",
+   "label": "CALORIES",
+   "group": "Effort",
+   "icon": "flame",
+   "rule": null,
+   "template": "8888",
+   "bare": false
+  },
+  {
+   "id": 64,
+   "key": "CALORIES_PER_HOUR",
+   "name": "Calories per hour",
+   "label": "KCAL/H",
+   "group": "Effort",
+   "icon": "flame",
+   "rule": null,
+   "template": "8888",
+   "bare": false
+  },
+  {
+   "id": 65,
+   "key": "TRAINING_EFFECT",
+   "name": "Aerobic training effect",
+   "label": "TE",
+   "group": "Effort",
+   "icon": "effect",
+   "rule": "effect",
+   "template": "88.8",
+   "bare": false
+  },
+  {
+   "id": 66,
+   "key": "BODY_BATTERY",
+   "name": "Body Battery",
+   "label": "BODY BAT",
+   "group": "Effort",
+   "icon": "bodybattery",
+   "rule": "body",
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 67,
+   "key": "RESPIRATION",
+   "name": "Breaths per minute",
+   "label": "BREATHS",
+   "group": "Effort",
+   "icon": "lungs",
+   "rule": null,
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 68,
+   "key": "ELEVATION",
+   "name": "Elevation",
+   "label": "ELEV",
+   "group": "Hills",
+   "icon": "mountain",
+   "rule": "slope",
+   "template": "8888",
+   "bare": false
+  },
+  {
+   "id": 69,
+   "key": "ASCENT",
+   "name": "Total ascent",
+   "label": "ASCENT",
+   "group": "Hills",
+   "icon": "ascent",
+   "rule": null,
+   "template": "8888",
+   "bare": false
+  },
+  {
+   "id": 70,
+   "key": "DESCENT",
+   "name": "Total descent",
+   "label": "DESCENT",
+   "group": "Hills",
+   "icon": "descent",
+   "rule": null,
+   "template": "8888",
+   "bare": false
+  },
+  {
+   "id": 71,
+   "key": "LAP_ASCENT",
+   "name": "Lap ascent",
+   "label": "LAP ASC",
+   "group": "Hills",
+   "icon": "ascent",
+   "rule": null,
+   "template": "8888",
+   "bare": false
+  },
+  {
+   "id": 72,
+   "key": "LAP_DESCENT",
+   "name": "Lap descent",
+   "label": "LAP DESC",
+   "group": "Hills",
+   "icon": "descent",
+   "rule": null,
+   "template": "8888",
+   "bare": false
+  },
+  {
+   "id": 73,
+   "key": "GRADE",
+   "name": "Grade (%)",
+   "label": "GRADE %",
+   "group": "Hills",
+   "icon": "grade",
+   "rule": "slope",
+   "template": "-88",
+   "bare": false
+  },
+  {
+   "id": 74,
+   "key": "VERTICAL_SPEED",
+   "name": "Climbing speed, per hour",
+   "label": "CLIMB/H",
+   "group": "Hills",
+   "icon": "vspeed",
+   "rule": null,
+   "template": "8888",
+   "bare": false
+  },
+  {
+   "id": 75,
+   "key": "MAX_ELEVATION",
+   "name": "Highest point",
+   "label": "HIGHEST",
+   "group": "Hills",
+   "icon": "summit",
+   "rule": null,
+   "template": "8888",
+   "bare": false
+  },
+  {
+   "id": 76,
+   "key": "DIST_TO_DEST",
+   "name": "Distance to the end of your course",
+   "label": "TO END",
+   "group": "Navigation",
+   "icon": "flag",
+   "rule": null,
+   "template": "88.88",
+   "bare": false
+  },
+  {
+   "id": 77,
+   "key": "DIST_TO_NEXT",
+   "name": "Distance to the next course point",
+   "label": "TO NEXT",
+   "group": "Navigation",
+   "icon": "pin",
+   "rule": null,
+   "template": "88.88",
+   "bare": false
+  },
+  {
+   "id": 78,
+   "key": "TIME_TO_DEST",
+   "name": "Time to the end of your course",
+   "label": "LEFT",
+   "group": "Navigation",
+   "icon": "flag",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 79,
+   "key": "ETA_DEST",
+   "name": "Time of day you'll reach the end",
+   "label": "ETA",
+   "group": "Navigation",
+   "icon": "flag",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 80,
+   "key": "OFF_COURSE",
+   "name": "Distance off course",
+   "label": "OFF BY",
+   "group": "Navigation",
+   "icon": "pin",
+   "rule": null,
+   "template": "88.88",
+   "bare": false
+  },
+  {
+   "id": 81,
+   "key": "HEADING",
+   "name": "Heading",
+   "label": "HEADING",
+   "group": "Navigation",
+   "icon": "compass",
+   "rule": null,
+   "template": "NNW 359",
+   "bare": true
+  },
+  {
+   "id": 82,
+   "key": "DIST_FROM_START",
+   "name": "Distance back to the start, straight line",
+   "label": "BACK",
+   "group": "Navigation",
+   "icon": "home",
+   "rule": null,
+   "template": "88.88",
+   "bare": false
+  },
+  {
+   "id": 83,
+   "key": "DIR_TO_START",
+   "name": "Direction of the start",
+   "label": "BACK",
+   "group": "Navigation",
+   "icon": "home",
+   "rule": null,
+   "template": "NNW 359",
+   "bare": false
+  },
+  {
+   "id": 84,
+   "key": "WEATHER_TEMP",
+   "name": "Temperature (from your phone)",
+   "label": "TEMP",
+   "group": "Weather",
+   "icon": "thermo_cloud",
+   "rule": "warmth",
+   "template": "-88",
+   "bare": true
+  },
+  {
+   "id": 85,
+   "key": "CONDITIONS",
+   "name": "Weather (from your phone)",
+   "label": "WEATHER",
+   "group": "Weather",
+   "icon": "thermo_cloud",
+   "rule": null,
+   "template": "Cloudy",
+   "bare": true
+  },
+  {
+   "id": 86,
+   "key": "WIND",
+   "name": "Wind speed and direction (from your phone)",
+   "label": "WIND",
+   "group": "Weather",
+   "icon": "wind",
+   "rule": null,
+   "template": "88 NNW",
+   "bare": false
+  },
+  {
+   "id": 87,
+   "key": "RAIN_CHANCE",
+   "name": "Chance of rain (from your phone)",
+   "label": "RAIN",
+   "group": "Weather",
+   "icon": "rain",
+   "rule": "rain",
+   "template": "888",
+   "bare": false
+  },
+  {
+   "id": 88,
+   "key": "RAIN_AHEAD",
+   "name": "Hours until rain is likely (from your phone)",
+   "label": "RAIN",
+   "group": "Weather",
+   "icon": "rain",
+   "rule": null,
+   "template": "Now 88%",
+   "bare": false
+  },
+  {
+   "id": 89,
+   "key": "SUN_NEXT",
+   "name": "Next sunrise or sunset",
+   "label": "SUN",
+   "group": "Weather",
+   "icon": "horizon",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 90,
+   "key": "DAYLIGHT_LEFT",
+   "name": "Daylight left",
+   "label": "LIGHT",
+   "group": "Weather",
+   "icon": "sun",
+   "rule": "daylight",
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 91,
+   "key": "WORKOUT_STEP",
+   "name": "Workout step and round",
+   "label": "WORKOUT",
+   "group": "Workout",
+   "icon": "intervals",
+   "rule": null,
+   "template": "Hard 88",
+   "bare": true
+  },
+  {
+   "id": 92,
+   "key": "STEP_LEFT",
+   "name": "Time or distance left in this step",
+   "label": "STEP",
+   "group": "Workout",
+   "icon": "intervals_rate",
+   "rule": null,
+   "template": "88:88",
+   "bare": false
+  },
+  {
+   "id": 93,
+   "key": "BATTERY",
+   "name": "Battery",
+   "label": "BATTERY",
+   "group": "Watch",
+   "icon": "battery",
+   "rule": "charge",
+   "template": "888",
+   "bare": true
+  },
+  {
+   "id": 94,
+   "key": "GPS",
+   "name": "GPS signal",
+   "label": "GPS",
+   "group": "Watch",
+   "icon": "gps",
+   "rule": null,
+   "template": "Cloudy",
+   "bare": false
+  }
+ ],
+ "graphs": [
+  {
+   "id": 1,
+   "key": "GRAPH_ELEVATION",
+   "name": "Elevation, coloured by slope",
+   "label": "ELEV",
+   "icon": "mountain",
+   "rule": "slope"
+  },
+  {
+   "id": 2,
+   "key": "GRAPH_HEART",
+   "name": "Heart rate, coloured by zone",
+   "label": "HEART",
+   "icon": "heart",
+   "rule": "heart"
+  },
+  {
+   "id": 3,
+   "key": "GRAPH_PACE",
+   "name": "Pace, a bar every 200 m or eighth of a mile",
+   "label": "PACE",
+   "icon": "pace",
+   "rule": "pace"
+  },
+  {
+   "id": 4,
+   "key": "GRAPH_SPLITS",
+   "name": "Pace, a bar every km or mile",
+   "label": "SPLITS",
+   "icon": "flag",
+   "rule": "pace"
+  },
+  {
+   "id": 5,
+   "key": "GRAPH_CADENCE",
+   "name": "Cadence",
+   "label": "CADENCE",
+   "icon": "cadence",
+   "rule": "cadence"
+  },
+  {
+   "id": 6,
+   "key": "GRAPH_ZONES",
+   "name": "Time in each heart rate zone",
+   "label": "ZONES",
+   "icon": "zones",
+   "rule": "heart"
+  }
+ ],
+ "icons": [
+  "ascent",
+  "battery",
+  "bodybattery",
+  "bolt",
+  "bolt_avg",
+  "bolt_lap",
+  "bolt_max",
+  "cadence",
+  "cadence_avg",
+  "clock",
+  "compass",
+  "descent",
+  "effect",
+  "flag",
+  "flame",
+  "gps",
+  "grade",
+  "heart",
+  "heart_avg",
+  "heart_lap",
+  "heart_max",
+  "heart_percent",
+  "home",
+  "horizon",
+  "hourglass",
+  "intervals",
+  "intervals_rate",
+  "lungs",
+  "mountain",
+  "pace",
+  "pace_avg",
+  "pace_goal",
+  "pace_lap",
+  "pace_lastlap",
+  "pace_max",
+  "pace_moving",
+  "pin",
+  "rain",
+  "route",
+  "route_goal",
+  "route_lap",
+  "speed",
+  "speed_avg",
+  "stopwatch",
+  "stopwatch_lap",
+  "stopwatch_lastlap",
+  "stopwatch_moving",
+  "stride",
+  "summit",
+  "sun",
+  "thermo_cloud",
+  "vspeed",
+  "wind",
+  "zones",
+  "zones_rate"
+ ],
+ "layouts": [
+  {
+   "id": 0,
+   "key": "TWO",
+   "name": "Two",
+   "kinds": "nn",
+   "rows": [
+    {
+     "share": 500,
+     "places": 1,
+     "kind": "n"
+    },
+    {
+     "share": 500,
+     "places": 1,
+     "kind": "n"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "key": "THREE",
+   "name": "Three",
+   "kinds": "nnn",
+   "rows": [
+    {
+     "share": 300,
+     "places": 1,
+     "kind": "n"
+    },
+    {
+     "share": 400,
+     "places": 1,
+     "kind": "n"
+    },
+    {
+     "share": 300,
+     "places": 1,
+     "kind": "n"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "key": "HERO",
+   "name": "One big, two small",
+   "kinds": "nnn",
+   "rows": [
+    {
+     "share": 570,
+     "places": 1,
+     "kind": "n"
+    },
+    {
+     "share": 430,
+     "places": 2,
+     "kind": "n"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "key": "FOUR",
+   "name": "Four",
+   "kinds": "nnnn",
+   "rows": [
+    {
+     "share": 290,
+     "places": 1,
+     "kind": "n"
+    },
+    {
+     "share": 420,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 290,
+     "places": 1,
+     "kind": "n"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "key": "SQUARE",
+   "name": "Four square",
+   "kinds": "nnnn",
+   "rows": [
+    {
+     "share": 500,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 500,
+     "places": 2,
+     "kind": "n"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "key": "FIVE",
+   "name": "Five",
+   "kinds": "nnnnn",
+   "rows": [
+    {
+     "share": 310,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 380,
+     "places": 1,
+     "kind": "n"
+    },
+    {
+     "share": 310,
+     "places": 2,
+     "kind": "n"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "key": "FIVE_TOP",
+   "name": "Five, one on top",
+   "kinds": "nnnnn",
+   "rows": [
+    {
+     "share": 290,
+     "places": 1,
+     "kind": "n"
+    },
+    {
+     "share": 360,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 350,
+     "places": 2,
+     "kind": "n"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "key": "SIX",
+   "name": "Six",
+   "kinds": "lnnnnl",
+   "rows": [
+    {
+     "share": 165,
+     "places": 1,
+     "kind": "l"
+    },
+    {
+     "share": 335,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 335,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 165,
+     "places": 1,
+     "kind": "l"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "key": "PAIRS",
+   "name": "Three pairs",
+   "kinds": "nnnnnn",
+   "rows": [
+    {
+     "share": 330,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 340,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 330,
+     "places": 2,
+     "kind": "n"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "key": "SEVEN",
+   "name": "Seven",
+   "kinds": "lnnnnnl",
+   "rows": [
+    {
+     "share": 145,
+     "places": 1,
+     "kind": "l"
+    },
+    {
+     "share": 205,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 290,
+     "places": 1,
+     "kind": "n"
+    },
+    {
+     "share": 205,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 155,
+     "places": 1,
+     "kind": "l"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "key": "SEVEN_ACROSS",
+   "name": "Seven, three across",
+   "kinds": "nnnnnnn",
+   "rows": [
+    {
+     "share": 310,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 380,
+     "places": 3,
+     "kind": "n"
+    },
+    {
+     "share": 310,
+     "places": 2,
+     "kind": "n"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "key": "EIGHT",
+   "name": "Eight",
+   "kinds": "lnnnnnnl",
+   "rows": [
+    {
+     "share": 140,
+     "places": 1,
+     "kind": "l"
+    },
+    {
+     "share": 235,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 235,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 235,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 155,
+     "places": 1,
+     "kind": "l"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "key": "NINE",
+   "name": "Nine",
+   "kinds": "lnnnnnnnl",
+   "rows": [
+    {
+     "share": 140,
+     "places": 1,
+     "kind": "l"
+    },
+    {
+     "share": 230,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 245,
+     "places": 3,
+     "kind": "n"
+    },
+    {
+     "share": 230,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 155,
+     "places": 1,
+     "kind": "l"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "key": "THREE_GRAPH",
+   "name": "Three and a graph",
+   "kinds": "nnng",
+   "rows": [
+    {
+     "share": 290,
+     "places": 1,
+     "kind": "n"
+    },
+    {
+     "share": 360,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 350,
+     "places": 1,
+     "kind": "g"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "key": "FOUR_GRAPH",
+   "name": "Four and a graph",
+   "kinds": "nngnn",
+   "rows": [
+    {
+     "share": 330,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 330,
+     "places": 1,
+     "kind": "g"
+    },
+    {
+     "share": 340,
+     "places": 2,
+     "kind": "n"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "key": "SIX_GRAPH",
+   "name": "Six and a graph",
+   "kinds": "lnnnngl",
+   "rows": [
+    {
+     "share": 140,
+     "places": 1,
+     "kind": "l"
+    },
+    {
+     "share": 235,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 235,
+     "places": 2,
+     "kind": "n"
+    },
+    {
+     "share": 250,
+     "places": 1,
+     "kind": "g"
+    },
+    {
+     "share": 140,
+     "places": 1,
+     "kind": "l"
+    }
+   ]
+  }
+ ],
+ "rings": [
+  {
+   "id": 0,
+   "key": "NOTHING",
+   "name": "Nothing"
+  },
+  {
+   "id": 1,
+   "key": "HEART",
+   "name": "Heart rate zones"
+  },
+  {
+   "id": 2,
+   "key": "CADENCE",
+   "name": "Cadence"
+  },
+  {
+   "id": 3,
+   "key": "PACE",
+   "name": "Pace against your target"
+  },
+  {
+   "id": 4,
+   "key": "SLOPE",
+   "name": "Slope"
+  },
+  {
+   "id": 5,
+   "key": "DISTANCE",
+   "name": "Distance goal"
+  },
+  {
+   "id": 6,
+   "key": "TIME",
+   "name": "Time goal"
+  },
+  {
+   "id": 7,
+   "key": "LAP",
+   "name": "This km or mile"
+  },
+  {
+   "id": 8,
+   "key": "STEP",
+   "name": "Workout step"
+  },
+  {
+   "id": 9,
+   "key": "ZONES",
+   "name": "Time in each heart rate zone"
+  },
+  {
+   "id": 10,
+   "key": "CHARGE",
+   "name": "Watch battery"
+  }
+ ],
+ "bars": [
+  0,
+  7,
+  5,
+  6,
+  8
+ ],
+ "look": [
+  {
+   "key": "LIGHT",
+   "at": 0,
+   "count": 2,
+   "default": 0,
+   "means": "Black numbers on white"
+  },
+  {
+   "key": "SHOW",
+   "at": 1,
+   "count": 4,
+   "default": 0,
+   "means": "Beside each number: 0 icon and word, 1 icon, 2 word, 3 nothing"
+  },
+  {
+   "key": "ICON_COLOURS",
+   "at": 2,
+   "count": 2,
+   "default": 1,
+   "means": "Coloured icons"
+  },
+  {
+   "key": "LINES",
+   "at": 3,
+   "count": 4,
+   "default": 1,
+   "means": "Lines between sections: 0 none, 1 grey, 2 white, 3 blue"
+  },
+  {
+   "key": "LINE_WIDTH",
+   "at": 4,
+   "count": 3,
+   "default": 0,
+   "means": "Line thickness: 0 thin to 2 thick"
+  },
+  {
+   "key": "AUTO_COLOUR",
+   "at": 5,
+   "count": 4,
+   "default": 0,
+   "means": "Automatic colour shows as: 0 gauge, 1 number, 2 the whole box, 3 off"
+  },
+  {
+   "key": "SHOW_UNITS",
+   "at": 6,
+   "count": 2,
+   "default": 0,
+   "means": "Units after the numbers"
+  },
+  {
+   "key": "SAFE_COLOURS",
+   "at": 7,
+   "count": 2,
+   "default": 0,
+   "means": "Colours that stay apart for red-green colour blindness"
+  },
+  {
+   "key": "CYCLE",
+   "at": 8,
+   "count": 8,
+   "default": 2,
+   "means": "Seconds before the next screen, 0 to stay on one",
+   "values": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    30,
+    45,
+    60
+   ]
+  },
+  {
+   "key": "TAP",
+   "at": 9,
+   "count": 2,
+   "default": 1,
+   "means": "A tap shows the next screen"
+  },
+  {
+   "key": "LAP_SCREEN",
+   "at": 10,
+   "count": 7,
+   "default": 0,
+   "means": "Screen shown for 10 seconds when a lap ends, 0 for none"
+  },
+  {
+   "key": "CLIMB_SCREEN",
+   "at": 11,
+   "count": 7,
+   "default": 0,
+   "means": "Screen shown while climbing, 0 for none"
+  },
+  {
+   "key": "STOP_AVERAGES",
+   "at": 12,
+   "count": 2,
+   "default": 0,
+   "means": "Pace, heart rate, cadence and power become averages while stopped"
+  }
+ ],
+ "run": [
+  {
+   "key": "UNITS",
+   "at": 13,
+   "count": 3,
+   "default": 0,
+   "means": "Units: 0 as the watch, 1 km, 2 miles"
+  },
+  {
+   "key": "PACE_SECONDS",
+   "at": 14,
+   "count": 8,
+   "default": 2,
+   "means": "Smooth pace over this many seconds",
+   "values": [
+    1,
+    3,
+    5,
+    10,
+    15,
+    20,
+    30,
+    60
+   ]
+  },
+  {
+   "key": "HEART_SECONDS",
+   "at": 15,
+   "count": 8,
+   "default": 0,
+   "means": "Smooth heart rate over this many seconds",
+   "values": [
+    1,
+    3,
+    5,
+    10,
+    15,
+    20,
+    30,
+    60
+   ]
+  },
+  {
+   "key": "CADENCE_SECONDS",
+   "at": 16,
+   "count": 8,
+   "default": 0,
+   "means": "Smooth cadence over this many seconds",
+   "values": [
+    1,
+    3,
+    5,
+    10,
+    15,
+    20,
+    30,
+    60
+   ]
+  },
+  {
+   "key": "LAP_CORRECTION",
+   "at": 17,
+   "count": 2,
+   "default": 0,
+   "means": "Lap button moves the distance to the nearest km or mile marker"
+  }
+ ],
+ "goals": [
+  {
+   "key": "GOAL_METRES",
+   "at": 18,
+   "max": 327670,
+   "step": 10,
+   "means": "Distance goal in metres"
+  },
+  {
+   "key": "GOAL_SECONDS",
+   "at": 19,
+   "max": 163835,
+   "step": 5,
+   "means": "Time goal in seconds"
+  },
+  {
+   "key": "TARGET_PACE",
+   "at": 20,
+   "max": 1800,
+   "step": 1,
+   "means": "Target pace in seconds a km or mile"
+  },
+  {
+   "key": "TARGET_POWER",
+   "at": 21,
+   "max": 1000,
+   "step": 1,
+   "means": "Target power in watts"
+  }
+ ],
+ "rules": [
+  {
+   "key": "heart",
+   "name": "Heart rate zones",
+   "at": 23,
+   "edges": [
+    114,
+    133,
+    152,
+    171
+   ],
+   "colours": [
+    "grey",
+    "blue",
+    "green",
+    "orange",
+    "red"
+   ],
+   "low": 40,
+   "high": 240
+  },
+  {
+   "key": "cadence",
+   "name": "Cadence",
+   "at": 27,
+   "edges": [
+    153,
+    164,
+    174,
+    184
+   ],
+   "colours": [
+    "red",
+    "orange",
+    "green",
+    "blue",
+    "purple"
+   ],
+   "low": 100,
+   "high": 250
+  },
+  {
+   "key": "pace",
+   "name": "Pace",
+   "at": 31,
+   "edges": [
+    -15,
+    15
+   ],
+   "colours": [
+    "blue",
+    "green",
+    "orange"
+   ],
+   "low": -120,
+   "high": 120
+  },
+  {
+   "key": "power",
+   "name": "Power",
+   "at": 33,
+   "edges": [
+    -10,
+    10
+   ],
+   "colours": [
+    "blue",
+    "green",
+    "orange"
+   ],
+   "low": -60,
+   "high": 60
+  },
+  {
+   "key": "slope",
+   "name": "Slope",
+   "at": 35,
+   "edges": [
+    -1,
+    3,
+    6,
+    9,
+    12
+   ],
+   "colours": [
+    "blue",
+    "green",
+    "yellow",
+    "orange",
+    "red",
+    "deepred"
+   ],
+   "low": -30,
+   "high": 40
+  },
+  {
+   "key": "effect",
+   "name": "Training effect",
+   "at": 40,
+   "edges": [
+    10,
+    20,
+    30,
+    40
+   ],
+   "colours": [
+    "grey",
+    "blue",
+    "green",
+    "orange",
+    "red"
+   ],
+   "low": 0,
+   "high": 50
+  },
+  {
+   "key": "body",
+   "name": "Body Battery",
+   "at": 44,
+   "edges": [
+    25,
+    50,
+    75
+   ],
+   "colours": [
+    "red",
+    "orange",
+    "green",
+    "blue"
+   ],
+   "low": 0,
+   "high": 100
+  },
+  {
+   "key": "charge",
+   "name": "Watch battery",
+   "at": 47,
+   "edges": [
+    10,
+    20
+   ],
+   "colours": [
+    "red",
+    "orange",
+    "green"
+   ],
+   "low": 0,
+   "high": 100
+  },
+  {
+   "key": "warmth",
+   "name": "Temperature",
+   "at": 49,
+   "edges": [
+    5,
+    18,
+    25
+   ],
+   "colours": [
+    "blue",
+    "green",
+    "orange",
+    "red"
+   ],
+   "low": -30,
+   "high": 50
+  },
+  {
+   "key": "rain",
+   "name": "Chance of rain",
+   "at": 52,
+   "edges": [
+    30,
+    60
+   ],
+   "colours": [
+    "white",
+    "blue",
+    "purple"
+   ],
+   "low": 0,
+   "high": 100
+  },
+  {
+   "key": "daylight",
+   "name": "Daylight left",
+   "at": 54,
+   "edges": [
+    20,
+    60
+   ],
+   "colours": [
+    "red",
+    "orange",
+    "white"
+   ],
+   "low": 0,
+   "high": 240
+  }
+ ],
+ "screen": {
+  "screens": 6,
+  "countAt": 22,
+  "base": 56,
+  "stride": 23,
+  "at": {
+   "layout": 0,
+   "ring": 1,
+   "ringRight": 2,
+   "ringThick": 3,
+   "bar": 4,
+   "places": 5,
+   "styles": 14
+  }
+ },
+ "defaults": [
+  0,
+  0,
+  1,
+  1,
+  0,
+  0,
+  0,
+  0,
+  2,
+  1,
+  0,
+  0,
+  0,
+  0,
+  2,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  2,
+  114,
+  133,
+  152,
+  171,
+  153,
+  164,
+  174,
+  184,
+  -15,
+  15,
+  -10,
+  10,
+  -1,
+  3,
+  6,
+  9,
+  12,
+  10,
+  20,
+  30,
+  40,
+  25,
+  50,
+  75,
+  10,
+  20,
+  5,
+  18,
+  25,
+  30,
+  60,
+  20,
+  60,
+  7,
+  1,
+  0,
+  0,
+  0,
+  1,
+  12,
+  39,
+  9,
+  2,
+  93,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  13,
+  0,
+  0,
+  0,
+  0,
+  68,
+  73,
+  69,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ]
+}

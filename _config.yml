@@ -1,0 +1,5 @@
+title: Runner Pro
+url: https://runner-pro.wwarby.com
+baseurl: ""
+permalink: pretty
+exclude: [README.md, scripts, tests, package.json, node_modules, scratch]

@@ -1,0 +1,6 @@
+{
+  "name": "runner-pro-site",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test tests/codes.test.js && node tests/spacing.js" }
+}

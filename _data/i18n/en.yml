@@ -13,7 +13,7 @@ common:
     help: Help
     setup: Design your screens
     setup_short: Design
-  coming: Coming to the Connect IQ Store
+  coming: Coming soon to the Connect IQ Store
   footer_label: Footer
   footer_by: by
   footer_walker: Walker Pro, for walkers
@@ -100,7 +100,7 @@ home:
     eyebrow: Questions
     h2: Good to know.
     items:
-      - { q: "Can I use it now?", a: "The designer, yes. Runner Pro itself is on its way to the Connect IQ Store. The codes you make now will work when it’s there." }
+      - { q: "Can I use it now?", a: "The designer, yes. Runner Pro itself is coming soon to the Connect IQ Store. The codes you make now will work when it’s there." }
       - { q: "How does one data field show a whole screen?", a: "You add a screen with Garmin’s one-field layout and put Runner Pro in it. It draws everything inside that space." }
       - { q: "Kilometres or miles?", a: "Either. Runner Pro follows your watch’s units, or you can choose for yourself." }
       - { q: "Is there an account?", a: "No, and no ads. Your designs stay in your browser and in the codes you copy." }
@@ -115,6 +115,7 @@ help:
   description: How to add Runner Pro to a run on your Garmin watch, paste a setup code, change between screens, and answers to common questions.
   h1: Help
   intro: Getting Runner Pro onto your watch, and getting it to look the way you want.
+  coming: Runner Pro is coming soon to the Connect IQ Store. You can design your screens now, and the steps below are for when it’s there.
   code_h2: Put your design on the watch
   code_steps:
     - Design your screens and press Copy code.
@@ -158,6 +159,7 @@ setup:
   description: Design running screens for your Garmin watch in the browser. Start from a template, tap any part of the watch to change it, and copy a setup code to your watch.
   h1: Design your screens
   intro: Tap any number on the watch to change it. When it looks right, paste your code into Runner Pro’s settings on your phone.
+  coming: The app is coming soon. Keep your code for when it’s here.
   noscript: The designer needs JavaScript.
   groups_label: Kind of run
   templates_label: Templates

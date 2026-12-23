@@ -195,3 +195,7 @@ input[type="range"]::-moz-range-thumb { width: 28px; height: 28px; border: 0; bo
 .prose .steps { padding: 0; }
 .prose .faq { margin-bottom: 96px; }
 .finale p { margin-bottom: 30px; }
+
+/* Until the app is out */
+.soon-note { margin: 10px 0 0; text-align: center; color: var(--muted); font-size: 0.9rem; }
+.notice { padding: 14px 18px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line)); background: color-mix(in srgb, var(--accent) 8%, transparent); color: var(--text); }

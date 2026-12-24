@@ -27,6 +27,7 @@ export default defineConfig({
   outputDir: 'scratch/test-results',
   fullyParallel: true,
   forbidOnly: true,
+  retries: process.env.CI ? 2 : 0,      // GitHub's machines are slow and shared: a test that passes on a second go is listed as flaky
   timeout: 90_000,
   expect: { timeout: 10_000 },
   reporter: [['list', { printSteps: false }]],

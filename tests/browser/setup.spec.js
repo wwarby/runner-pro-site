@@ -196,6 +196,7 @@ test.describe('the look, the ring and the goals', () => {
     await openPlace(page, 0);
     await page.locator('#list [data-v=PACE]').first().click();
     await press(page, '#picker', 'part', 'style');
+    await settled(page);      // on a slow machine, what's still being drawn can fold it away again
     await page.locator('#picker details[data-id=limits] summary').click();
     const target = page.locator('#target-pace');
     for (const [typed, pace] of [['4:50', 290], ['5.10', 310], ['fast', 0], ['99:59', 1800], ['4:75', 0], ['', 0]]) {

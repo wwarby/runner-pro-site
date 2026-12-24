@@ -26,7 +26,8 @@ export async function ready(page) {
 
 // The settings follow a tap a moment later. The QR code is the last of them.
 export async function settled(page) {
-  await page.waitForFunction(async () => {
+  // Not waitForFunction: it takes an async function's promise for a yes and never waits
+  await expect.poll(() => page.evaluate(async () => {
     const [{ codeOf, readCode }, { qrcode }] = await Promise.all(['setup', 'qrcode'].map(name => import(new URL(`../assets/js/${name}.js`, location.href))));
     const code = document.querySelector('#code').textContent;
     if (codeOf(readCode(code).setup) !== code) throw new Error(`The code changes when it's opened: ${code}`);
@@ -36,7 +37,7 @@ export async function settled(page) {
     const box = document.createElement('div');
     box.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 12, scalable: true });
     return document.querySelector('#qr').innerHTML === box.innerHTML;
-  }, null, { polling: 100 });
+  }), { message: 'the settings and the QR code catch up', intervals: [20, 40, 80, 160] }).toBe(true);
 }
 
 export const setupOn = page => page.evaluate(async () => {

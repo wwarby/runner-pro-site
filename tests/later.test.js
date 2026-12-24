@@ -60,3 +60,21 @@ test('draws once when the font is quick, twice when it is slow, and still draws 
   await soon(5);
   assert.equal(draws, 4);
 });
+
+test('waits while something is held down, then carries on', async () => {
+  document.hidden = false;
+  globalThis.requestAnimationFrame = work => setTimeout(work);
+  const queue = makeQueue(), done = [];
+  queue.run([1, 2, 3].map(n => () => done.push(n)));
+  queue.hold();
+  await soon(20);
+  assert.deepEqual(done, []);
+  assert.equal(queue.busy, true);
+  queue.release();
+  await soon(20);
+  assert.deepEqual(done, [1, 2, 3]);
+  queue.run([() => done.push(4)]);
+  queue.hold();
+  queue.finish();
+  assert.deepEqual(done, [1, 2, 3, 4]);
+});

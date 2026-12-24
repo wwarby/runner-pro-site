@@ -41,6 +41,24 @@ test('the watch, its settings and the code can all be reached at every size', as
   }
 });
 
+test('the pinned watch and code leave room for the settings on small phones', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('setup/');
+  await ready(page);
+  for (const [width, height, room] of [[320, 568, 170], [375, 667, 220], [390, 664, 220], [390, 844, 280]]) {
+    await page.setViewportSize({ width, height });
+    await page.locator('#ring').evaluate(e => e.scrollIntoView({ block: 'center', behavior: 'instant' }));
+    const [watch, code] = await Promise.all(['.preview', '.quick-code'].map(id => page.locator(id).boundingBox()));
+    expect.soft(code.y - watch.y - watch.height, `${width} by ${height}`).toBeGreaterThan(room);
+    const button = page.locator('#look [data-do="look.lines"]').first();
+    await button.evaluate(e => { document.activeElement.blur(); e.focus(); });
+    const at = await button.boundingBox();
+    expect.soft(at.y, `${width} by ${height}: focus behind the watch`).toBeGreaterThanOrEqual(watch.y + watch.height);
+    expect.soft(at.y + at.height, `${width} by ${height}: focus behind the code`).toBeLessThanOrEqual(code.y);
+  }
+});
+
 test('turning a phone with the list open keeps the watch and the list in view', async ({ page }) => {
   await page.setViewportSize({ width: 430, height: 932 });
   await page.goto('setup/');

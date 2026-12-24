@@ -384,6 +384,9 @@ function current(target) {
   return now?.disabled ? null : now;
 }
 
+// A finger or a mouse button goes down and up on the same button or it isn't a click, so nothing is redrawn in between
+document.addEventListener('pointerdown', () => panels.hold(), true);
+for (const type of ['pointerup', 'pointercancel']) document.addEventListener(type, () => setTimeout(panels.release, 30), true);
 document.addEventListener('click', event => {
   const target = current(event.target.closest('button[data-do],[data-place]'));
   if (!target) return;
@@ -411,7 +414,7 @@ function choosePlace(i) {
 // On phones the picker comes up from the bottom, as far as the watch pinned at the top
 const onPhone = matchMedia('(max-width:899px)');
 function placePicker() { $('#picker').style.top = onPhone.matches ? `${$('.preview').offsetHeight - 1}px` : ''; }
-addEventListener('resize', placePicker);
+new ResizeObserver(() => { document.documentElement.style.setProperty('--pinned', `${$('.preview').offsetHeight}px`); placePicker(); }).observe($('.preview'));
 document.addEventListener('keydown', event => { if (event.key === 'Escape' && ui.place !== null) actions.done(); });
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 

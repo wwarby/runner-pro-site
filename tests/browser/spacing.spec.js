@@ -29,8 +29,8 @@ for (let part = 0; part < parts; part++) test(`nothing touches anything else, pa
         const kind = e.dataset.k, n = name => Number(e.getAttribute(name));
         let r;
         if ('vwz'.includes(kind)) {
-          const { left, right } = e.getBoundingClientRect();
-          r = { x0: left, x1: right, y0: n('y') - n('font-size') * DIGIT, y1: n('y'), words: e.textContent };
+          // Where the letters are. Firefox's own boxes are a pixel wider all round.
+          r = { x0: e.getStartPositionOfChar(0).x, x1: e.getEndPositionOfChar(e.getNumberOfChars() - 1).x, y0: n('y') - n('font-size') * DIGIT, y1: n('y'), words: e.textContent };
         } else if (kind === 'g') {
           const inside = [...e.querySelectorAll('path,rect,circle')].filter(c => !c.closest('clipPath')).map(c => c.getBBox());
           r = { x0: Math.min(...inside.map(b => b.x)), x1: Math.max(...inside.map(b => b.x + b.width)), y0: Math.max(Number(e.dataset.top) - 8, Math.min(...inside.map(b => b.y))), y1: Math.min(Number(e.dataset.floor), Math.max(...inside.map(b => b.y + b.height))) };

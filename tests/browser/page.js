@@ -36,7 +36,7 @@ export async function settled(page) {
     const box = document.createElement('div');
     box.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 12, scalable: true });
     return document.querySelector('#qr').innerHTML === box.innerHTML;
-  });
+  }, null, { polling: 100 });
 }
 
 export const setupOn = page => page.evaluate(async () => {

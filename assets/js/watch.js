@@ -51,7 +51,8 @@ export function drawWatch(setup, index, state, options = {}) {
   }
 
   const rect = (kind, x, y, w, h, fill, more = '') => `<rect data-k="${kind}" x="${f(x)}" y="${f(y)}" width="${f(w)}" height="${f(h)}" fill="${fill}"${more}/>`;
-  const text = (kind, s, x, y, digits, fill, anchor = '') => `<text data-k="${kind}" x="${f(x)}" y="${f(y)}" font-size="${f(digits / DIGIT)}" fill="${fill}"${anchor}>${escape(s)}</text>`;
+  // Browsers round letter spacing in their own ways, so each text is told how wide the layout took it to be
+  const text = (kind, s, x, y, digits, fill, anchor = '') => `<text data-k="${kind}" x="${f(x)}" y="${f(y)}" textLength="${f(textWidth(s, digits))}" font-size="${f(digits / DIGIT)}" fill="${fill}"${anchor}>${escape(s)}</text>`;
   const icon = (name, x, y, size, box, boxInk) => {
     const coloured = look.iconColours && !box && !light;
     return `<use data-k="i" href="#${coloured ? 'c' : 'p'}-${name}" x="${f(x)}" y="${f(y)}" width="${f(size)}" height="${f(size)}" color="${box ? boxInk : ink}" style="--behind:${box ?? back}"/>`;

@@ -2,16 +2,19 @@
 export const afterPaint = work => { if (document.hidden) setTimeout(work); else requestAnimationFrame(() => setTimeout(work)); };
 
 // Runs a list of jobs one at a time. run() starts a new list in place of what's left of the last one, finish() does the rest at once.
+// hold() keeps what's left waiting until release().
 export function makeQueue() {
-  let jobs = [], turn = 0;
+  let jobs = [], turn = 0, held = false;
   function next(mine) {
-    if (mine !== turn || !jobs.length) return;
+    if (mine !== turn || !jobs.length || held) return;
     jobs.shift()();
     if (jobs.length) setTimeout(next, 0, mine);
   }
   return {
     run(list) { const mine = ++turn; jobs = [...list]; if (jobs.length) afterPaint(() => next(mine)); },
     finish() { turn++; while (jobs.length) jobs.shift()(); },
+    hold() { held = true; },
+    release() { if (held) { held = false; next(turn); } },
     get busy() { return jobs.length > 0; },
   };
 }

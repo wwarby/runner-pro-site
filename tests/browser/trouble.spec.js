@@ -1,5 +1,5 @@
 // The site when something isn't as it should be: no storage, no clipboard, slow or missing files, no scripts, odd links
-import jsQR from 'jsqr';
+import { createRequire } from 'node:module';
 import { expect, ready, settled, setupOn, test } from './page.js';
 
 const codeOn = page => page.locator('#code').textContent();
@@ -55,16 +55,17 @@ test('a refused copy selects the code instead', async ({ page }) => {
 test('the QR code can be scanned and holds the link', async ({ page }) => {
   await page.goto('setup/#long-everything');
   await ready(page);
-  const { data, width } = await page.evaluate(async () => {
+  await page.addScriptTag({ path: createRequire(import.meta.url).resolve('jsqr') });
+  const found = await page.evaluate(async () => {
     const svg = document.querySelector('#qr svg').cloneNode(true), image = new Image(), size = 600;
     svg.setAttribute('width', size); svg.setAttribute('height', size); svg.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
     image.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(new XMLSerializer().serializeToString(svg))}`;
     await image.decode();
     const canvas = Object.assign(document.createElement('canvas'), { width: size, height: size }), pen = canvas.getContext('2d');
     pen.fillStyle = '#fff'; pen.fillRect(0, 0, size, size); pen.drawImage(image, 0, 0, size, size);
-    return { data: [...pen.getImageData(0, 0, size, size).data], width: size };
+    return window.jsQR(pen.getImageData(0, 0, size, size).data, size, size)?.data;
   });
-  expect(jsQR(Uint8ClampedArray.from(data), width, width)?.data).toBe(`https://runner-pro.wwarby.com/setup/#c=${await codeOn(page)}`);
+  expect(found).toBe(`https://runner-pro.wwarby.com/setup/#c=${await codeOn(page)}`);
 });
 
 test.describe('missing files', () => {
@@ -101,7 +102,7 @@ test.describe('without scripts', () => {
     await page.goto('help/');
     await expect(page.locator('.steps li').first()).toBeVisible();
     await page.goto('setup/');
-    await expect(page.locator('noscript p')).toBeVisible();
+    for (const width of [390, 1280]) { await page.setViewportSize({ width, height: 800 }); await expect(page.locator('noscript p')).toBeVisible(); }
   });
 });
 

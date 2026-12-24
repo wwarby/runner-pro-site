@@ -50,7 +50,7 @@ modules: [setup, templates, run, layout, watch, icons, catalogue, setup-code, la
 <div class="code-actions"><button class="button primary small" id="copy" type="button">{{ t.copy }}</button><button class="button ghost small" id="copy-link" type="button">{{ t.copy_link }}</button></div>
 <div class="send-phone" id="send-phone"><div class="qr" id="qr"></div><div><h3>{{ t.phone_h }}</h3><p>{{ t.phone_text }}</p></div></div>
 <ol class="steps apply-steps">{% for step in h.code_steps %}{% unless forloop.first %}<li><div><span>{{ step }}</span></div></li>{% endunless %}{% endfor %}</ol>
-<p class="note"><a href="../help/">{{ t.how_help }}</a></p></section>
+<p class="note">{{ t.coming }} <a href="../help/">{{ t.how_help }}</a></p></section>
 <section class="panel"><h2>{{ t.open_h }}</h2><p class="intro">{{ t.open_text }}</p><form class="import-row" id="open-form"><input type="text" id="open-text" aria-label="{{ t.open_label }}" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="button ghost small">{{ t.open_do }}</button></form></section>
 </div>
 <section class="picker" id="picker" aria-labelledby="picker-title" hidden>

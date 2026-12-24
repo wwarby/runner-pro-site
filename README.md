@@ -25,7 +25,7 @@ A plain Jekyll site: pages, styles and scripts are plain HTML, CSS and JavaScrip
 
 ## Setup codes
 
-Every code ever made must keep working, on every later watch and every later version of this page. The format and its rules are in the app's repo. Never edit the fixtures in `tests/` or loosen `tests/codes.test.js`. The page may only use a new setting once the app that reads it is out.
+Every code ever made must keep working, on every later watch and every later version of this page. The format and its rules are in the app's repo. Never edit the frozen files (`tests/setup-codes-*.json`, `tests/codes.json`, `tests/fixtures/`) or loosen the tests that read them. The page may only use a new setting once the app that reads it is out.
 
 ## Addresses
 
@@ -46,9 +46,21 @@ npm run test:speed        # Lighthouse on every page; fails under 95 out of 100
 `playwright.config.js` lists the browsers and devices. One that isn't installed is left out with a warning. In `tests/browser/`:
 
 - `home`, `setup`, `help`: what people do on each page. `everything` presses every control there is.
+- `agrees`: after random presses and every field and place, the page shows just what the watch would make of its code; setups, links
+  and saved state from earlier versions still open. `tests/watch-reader.js` reads codes as the watch does: it must never import the site's code.
 - `screens`: every page at 23 sizes from 320 to 3840 pixels, phones held sideways included.
 - `access`: WCAG 2.2 AA, and the designer by keyboard alone. `trouble`: no storage, clipboard, fonts or scripts, and odd links.
 - `speed`: Core Web Vitals and the time each tap takes on a slow phone (Chrome only).
 - `spacing`: draws every layout, look and template and thousands of random setups on small to large watches, and fails if anything touches or a number is missing. `SETUPS=20000` tries more.
 
 Any test there also fails on a script error, a missing file or a request to another site.
+
+Among the unit tests, `compatibility` holds that every code ever given out still means what it did and the catalogue only grows
+(`fixtures/` freezes release 1), `claims` that the pages' words, icons and numbers are true, and `app-sync` that the files copied
+from the app are its own (only with the app checked out beside this repo, or `RUNNER_PRO` set to it).
+
+## Deploying only what passes
+
+`.github/workflows/site.yml` builds the site and runs the tests above on that build for every push and pull request. To have it
+deploy too, so nothing untested goes live, set Settings > Pages > Source to "GitHub Actions" and set the repository variable
+`SITE_LIVE` to `true`. It then checks the live site after each deploy and every morning.

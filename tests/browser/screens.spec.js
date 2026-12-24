@@ -25,8 +25,10 @@ test('the watch, its settings and the code can all be reached at every size', as
   for (const [width, height] of SIZES) {
     await page.setViewportSize({ width, height });
     await page.evaluate(() => scrollTo(0, 0));
-    const size = `${width} by ${height}`, face = await page.locator('#watch svg').boundingBox();
-    expect.soft(face.width, size).toBeGreaterThan(100);
+    await expect(page.locator('#watch svg')).toBeVisible();      // it may be being drawn again for the new size
+    const size = `${width} by ${height}`;
+    let face;      // measured again if it's being drawn afresh for the new size just then
+    await expect.poll(async () => (face = await page.locator('#watch svg').boundingBox())?.width ?? 0, size).toBeGreaterThan(100);
     expect.soft(Math.abs(face.width - face.height), size).toBeLessThan(2);
     await page.locator('#watch [data-place="1"]').click();
     const list = page.locator('#picker-body');

@@ -32,10 +32,11 @@ const mm = () => ROUND.find(w => w.id === watch).mm;
 const now = () => sample(ui.run, ui.setup, RUNS[ui.run].start + extra);
 
 function change(edit) {
-  past.push(JSON.stringify(ui));
-  if (past.length > PAST) past.shift();
+  const was = JSON.stringify(ui);
   edit();
   S.fillGoals(ui.setup);
+  // Choosing what's already chosen leaves nothing to undo
+  if (JSON.stringify(ui) !== was && past.push(was) > PAST) past.shift();
   draw();
 }
 
@@ -340,6 +341,7 @@ const actions = {
   preset: id => change(() => Object.assign(ui.setup.look, LOOKS[id])),
   rings: kind => change(() => {
     const s = screen();
+    if (kind === (s.ring === S.NOTHING ? 'none' : S.isSplit(s) ? 'two' : 'one')) return;
     if (kind === 'none') { s.ring = s.right = S.NOTHING; return; }
     if (s.ring === S.NOTHING) s.ring = 'HEART';
     s.right = kind === 'one' ? S.NOTHING : s.ring === 'HEART' ? 'DISTANCE' : 'HEART';
@@ -352,7 +354,7 @@ const actions = {
   reset: () => change(() => { screen().places[ui.place] = { f: place().f }; }),
   defaults: () => { ui.place = null; draw(); panels.finish(); $('#look-panel').scrollIntoView({ block: 'start', behavior: calm() ? 'auto' : 'smooth' }); },
   step: by => { const { length } = screen().places; ui.place = (ui.place + Number(by) + length) % length; search = ''; draw(); },
-  field: key => change(() => { const p = place(); p.f = key; delete p.colour; if (!S.itemOf(key).rule) delete p.auto; }),
+  field: key => change(() => { const p = place(); if (p.f === key) return; p.f = key; delete p.colour; if (!S.itemOf(key).rule) delete p.auto; }),
   show: value => change(() => set(place(), 'show', value)),
   auto: value => change(() => set(place(), 'auto', value)),
   colour: value => change(() => { const p = place(); set(p, 'colour', value === '' ? '' : Number(value)); if (p.auto !== 'box') delete p.auto; }),
@@ -373,7 +375,7 @@ for (const [part, names] of Object.entries({ look: ['show', 'auto', 'lines', 'wi
 }
 
 function paceOf(text) {
-  const [, minutes, seconds] = /^\s*(\d{1,2})[:.](\d{2})\s*$/.exec(text) ?? [];
+  const [, minutes, seconds] = /^\s*(\d{1,2})[:.]([0-5]\d)\s*$/.exec(text) ?? [];
   return minutes ? Math.min(1800, Number(minutes) * 60 + Number(seconds)) : 0;
 }
 
@@ -417,13 +419,15 @@ function choosePlace(i) {
   ui.place = ui.place === i ? null : i;
   search = '';
   draw();
-  if (ui.place === null || !onPhone.matches) { placePicker(); return; }
-  if (scrollY < $('.composer').offsetTop) scrollTo({ top: $('.composer').offsetTop, behavior: 'instant' });
   placePicker();
 }
 // On phones the picker comes up from the bottom, as far as the watch pinned at the top
 const onPhone = matchMedia('(max-width:899px)');
-function placePicker() { $('#picker').style.top = onPhone.matches ? `${$('.preview').offsetHeight - 1}px` : ''; }
+function placePicker() {
+  // The watch is pinned only once the page has scrolled to it, and turning a phone can leave the page short of that
+  if (onPhone.matches && ui.place !== null && scrollY < $('.composer').offsetTop) scrollTo({ top: $('.composer').offsetTop, behavior: 'instant' });
+  $('#picker').style.top = onPhone.matches ? `${$('.preview').offsetHeight - 1}px` : '';
+}
 new ResizeObserver(() => { document.documentElement.style.setProperty('--pinned', `${$('.preview').offsetHeight}px`); placePicker(); }).observe($('.preview'));
 document.addEventListener('keydown', event => { if (event.key === 'Escape' && ui.place !== null) actions.done(); });
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -502,14 +506,17 @@ function restore() {
     ui.setup = found.setup;
     ui.template = templateOf(saved.template) ? saved.template : null;
     if (GROUPS.includes(saved.group)) ui.group = saved.group;
-    if (saved.run in RUNS) ui.run = saved.run;
+    if (Object.hasOwn(RUNS, saved.run)) ui.run = saved.run;
     if (ROUND.some(w => w.id === saved.watch)) watch = saved.watch;
   } catch { /* something else's, or from long ago */ }
 }
 
 // #<template>, #layout-<layout> from the home page, or #c=<code> or #<code> from a link
 function openAddress() {
-  const address = location.hash.slice(1) || location.search.slice(1), template = templateOf(address), layout = /^layout-([a-z-]+)$/.exec(address)?.[1].toUpperCase().replaceAll('-', '_');
+  let address = location.hash.slice(1) || location.search.slice(1);
+  // Links passed round by hand pick up spaces, which arrive as %20
+  try { address = decodeURIComponent(address).trim(); } catch { /* a stray %: as it is */ }
+  const template = templateOf(address), layout = /^layout-([a-z-]+)$/.exec(address)?.[1].toUpperCase().replaceAll('-', '_');
   if (!address) return;
   if (template) change(() => startFrom(template));
   else if (layout in S.LAYOUTS) change(() => { startFrom(TEMPLATES[0]); ui.template = null; ui.setup.screens.length = 1; S.changeLayout(screen(), layout); });

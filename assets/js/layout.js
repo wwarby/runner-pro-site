@@ -88,7 +88,7 @@ export function layOut(setup, index, state, mm, styleOf) {
     const slot = screen.places[place], item = itemOf(slot.f), show = slot.show ?? setup.look.show;
     const edges = across === 1 ? [] : across === 2 ? [0] : [-0.33, 0.33];
     const c = { place, slot, item, show, first: i === 0, last: i === across - 1, wantsIcon: show === 'both' || show === 'icon', wantsWord: show === 'both' || show === 'word',
-      left: i ? MIDDLE + inner * edges[i - 1] : 0, right: i < across - 1 ? MIDDLE + inner * edges[i] : WIDTH };
+      left: i ? MIDDLE + inner * edges[i - 1] : 0, right: i < across - 1 ? MIDDLE + inner * edges[i] : WIDTH, width: 0 };      // width: as in Section.mc, until it's measured
     [c.long, c.label] = labelsOf(slot.f, state);
     if (kind === 'g') return Object.assign(c, { short: c.label, hasIcon: c.wantsIcon, hasWord: c.wantsWord, now: state.fields[BESIDE_GRAPH[slot.f]] ?? { text: '' } });
     const now = state.fields[slot.f];
@@ -108,7 +108,7 @@ export function layOut(setup, index, state, mm, styleOf) {
     const asked = row.cells.some(c => c.show !== 'none');
     let best = search();
     if (!best.digits) { loosen(row); best = search(); }
-    if (!best.digits) { squeezed = true; best = { digits: perMm, mode: FRONT, level: BARE, withGauge: false }; }
+    if (!best.digits) { squeezed = row.forced = true; best = { digits: perMm, mode: FRONT, level: BARE, withGauge: false }; }      // shown anyway, as on the watch
     setLevel(row, best.level, best.withGauge);
     row.dropped = !isLine && ((best.level !== ASKED && asked) || (gauges && !best.withGauge));
     fit(row, best.digits, best.mode);
@@ -236,7 +236,7 @@ export function layOut(setup, index, state, mm, styleOf) {
     const foot = cells.some(c => c.hasGauge) ? clear + gauge : 0, spare = end - start - (head + headGap + core + foot);
     row.tooWide = false;
     // A word on a small line is no taller than its number
-    if (spare < 0 || (isLine && words && size > digits)) return false;
+    if (!row.forced && (spare < 0 || (isLine && words && size > digits))) return false;
 
     // A row starts in the middle of its height and moves towards the middle of the screen, where it's wider. While it looks for
     // a size it's enough to try the far end, or a little before it when the page dots are in the way there.
@@ -266,12 +266,12 @@ export function layOut(setup, index, state, mm, styleOf) {
         y1 = Math.max(y1, c.iconY + icon);
       }
       const [from, to] = room(c, y0, y1, row.tight ? clear : clear * 2.2), wide = c.before + c.width;
-      if (wide > to - from) return false;
+      if (wide > to - from && !row.forced) return false;
       c.centre = (from + to) / 2;
       const hasHead = stacked && (c.hasIcon || c.hasWord);
-      if (hasHead && !placeHead(c, headTop, from, to, wide)) return false;
-      if (mode === RIM && c.hasIcon && !placeAtRim(c, y, y0, from, to)) return false;
-      return !c.hasGauge || placeGauge(c, y + core + clear);
+      if (hasHead && !placeHead(c, headTop, from, to, wide) && !row.forced) return false;
+      if (mode === RIM && c.hasIcon && !placeAtRim(c, y, y0, from, to) && !row.forced) return false;
+      return !c.hasGauge || placeGauge(c, y + core + clear) || row.forced;
     }
 
     // The icon goes on the side of the rim, and up or down to where the screen is widest
@@ -280,7 +280,7 @@ export function layOut(setup, index, state, mm, styleOf) {
       for (let i = 0; i < 3; i++) {
         const at = moves ? level + (toward - level) * i / 2 : level, [a, b] = room(c, at, at + icon), left = c.first ? Math.max(a, 0) : from, right = c.first ? to : b;
         const free = right - left - icon - gap - c.width;
-        if (free < 0) { if (moves) continue; return false; }
+        if (free < 0 && !(row.forced && i === 2)) { if (moves || row.forced) continue; return false; }
         // What's left over goes evenly to both sides of the number and to the rim, as far as the number's own corners allow
         const beside = free / 3, x = c.first ? to - beside - c.width / 2 : from + beside + c.width / 2;
         c.centre = between(x, from + c.width / 2, to - c.width / 2);
@@ -305,7 +305,7 @@ export function layOut(setup, index, state, mm, styleOf) {
       const tall = Math.max(c.hasIcon ? icon : 0, c.hasWord ? size : 0);
       const wide = (c.hasIcon ? icon : 0) + (c.hasWord ? textWidth(c.label, size) + (c.hasIcon ? clear : 0) : 0);
       const y0 = y + (head - tall) / 2, [a, b] = room(c, y0, y0 + tall);
-      if (wide > b - a) { row.tooWide = true; return false; }
+      if (wide > b - a) { row.tooWide = true; if (!row.forced) return false; }
       const centre = (from + to + a + b) / 4;
       c.centre = between(centre, from + numberWide / 2, to - numberWide / 2);
       let x = between(c.centre - wide / 2, a, b - wide);

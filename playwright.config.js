@@ -1,8 +1,9 @@
 // Every kind of browser and device people come with. npm run test:browser after jekyll build.
+// SITE_URL=https://runner-pro.wwarby.com/ tests the live site instead of the built one.
 import { existsSync } from 'node:fs';
 import { chromium, defineConfig, devices, firefox, webkit } from 'playwright/test';
 
-const PORT = 4173, everywhere = ['home', 'setup', 'help', 'screens', 'trouble', 'everything', 'spacing', 'access'], quick = ['home', 'setup', 'help', 'access'];
+const PORT = 4173, everywhere = ['home', 'setup', 'agrees', 'help', 'screens', 'trouble', 'everything', 'spacing', 'access'], quick = ['home', 'setup', 'agrees', 'help', 'access'];
 const only = names => new RegExp(`/(${names.join('|')})\\.spec\\.js$`);
 const all = [
   { name: 'chrome', use: devices['Desktop Chrome'], testMatch: only([...everywhere, 'speed']) },
@@ -29,7 +30,7 @@ export default defineConfig({
   timeout: 90_000,
   expect: { timeout: 10_000 },
   reporter: [['list', { printSteps: false }]],
-  use: { baseURL: `http://127.0.0.1:${PORT}/`, locale: 'en-GB', screenshot: 'only-on-failure' },
-  webServer: { command: `node tests/serve.js ${PORT}`, url: `http://127.0.0.1:${PORT}/`, reuseExistingServer: false },
+  use: { baseURL: process.env.SITE_URL ?? `http://127.0.0.1:${PORT}/`, locale: 'en-GB', screenshot: 'only-on-failure' },
+  webServer: process.env.SITE_URL ? undefined : { command: `node tests/serve.js ${PORT}`, url: `http://127.0.0.1:${PORT}/`, reuseExistingServer: false },
   projects,
 });

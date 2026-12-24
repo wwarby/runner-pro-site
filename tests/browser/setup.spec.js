@@ -198,7 +198,7 @@ test.describe('the look, the ring and the goals', () => {
     await press(page, '#picker', 'part', 'style');
     await page.locator('#picker details[data-id=limits] summary').click();
     const target = page.locator('#target-pace');
-    for (const [typed, pace] of [['4:50', 290], ['5.10', 310], ['fast', 0], ['99:59', 1800], ['', 0]]) {
+    for (const [typed, pace] of [['4:50', 290], ['5.10', 310], ['fast', 0], ['99:59', 1800], ['4:75', 0], ['', 0]]) {
       await target.fill(typed);
       await target.press('Tab');
       expect((await setupOn(page)).goals.pace, typed).toBe(pace);

@@ -1,21 +1,15 @@
 // Draws every layout with every look and ring on small to large watches, thousands of random setups and every template,
 // and measures what was drawn. Fails when two things are closer than 0.25 mm, something passes the ring or the rim, or a number is missing.
-import { createRequire } from 'node:module';
-import { cpus } from 'node:os';
-import { serve } from './serve.js';
+import { expect, test } from './page.js';
 
-const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT ?? 'playwright');
-const RANDOM = Number(process.argv[2] ?? 6000), started = Date.now(), parts = Math.min(6, cpus().length);
-const site = await serve(), browser = await chromium.launch();
+const RANDOM = Number(process.env.SETUPS ?? 6000), parts = 6;
 
-async function measure(part) {
-  const page = await browser.newPage();
-  page.on('pageerror', error => { console.log(error.message); process.exitCode = 1; });
-  await page.route('**/page.js', route => route.fulfill({ contentType: 'text/javascript', body: '' }));
-  await page.goto(`${site.address}setup/`);
-  return page.evaluate(async ({ part, parts, RANDOM }) => {
+for (let part = 0; part < parts; part++) test(`nothing touches anything else, part ${part + 1} of ${parts}`, async ({ page }) => {
+  test.setTimeout(300_000);
+  await page.goto('help/');
+  const { count, faults } = await page.evaluate(async ({ part, parts, RANDOM }) => {
     const from = name => import(new URL(`../assets/js/${name}.js`, location.href));
-    const [S, { drawWatch }, { RUNS, sample }, { LOOKS, TEMPLATES }, { forgetWidths, DIGIT, ...Lay }, { default: watches }] =
+    const [S, { drawWatch }, { RUNS, sample }, { LOOKS, TEMPLATES }, { forgetWidths, DIGIT }, { default: watches }] =
       await Promise.all(['setup', 'watch', 'run', 'templates', 'layout', 'watches'].map(from));
     await document.fonts.load('700 100px "Roboto Condensed"');
     forgetWidths();
@@ -50,11 +44,11 @@ async function measure(part) {
     const together = (a, b) => ['ll', 'ss', 'gz', 'zg', 'ff', 'bb'].includes(a.kind + b.kind) || (a.kind + b.kind === 'vv' && a.place === b.place);
 
     function check(name, setup, state, mm, index = 0) {
-      const { svg, inner, perMm, squeezed } = drawWatch(setup, index, state, { mm, interactive: true, label: '', describe: () => '' });
+      const { svg, inner, perMm } = drawWatch(setup, index, state, { mm, interactive: true, label: '', describe: () => '' });
       box.innerHTML = svg;
       count++;
       const boxes = boxesOf(box.firstChild), least = MIN * perMm - 0.15, call = b => b.words ?? b.kind, screen = setup.screens[index];
-      const fault = words => faults.push(!words.startsWith('i') ? 'x' : JSON.stringify(Lay.layOut(setup, index, state, mm, () => ({})).rows.map(r => [r.kind, r.first, r.top|0, r.bottom|0, r.digits|0, r.cells.map(c => [c.item.key ?? c.slot.f, c.hasIcon, c.hasWord, c.wantsIcon, c.wantsWord, c.iconX|0, c.iconY|0, c.iconSize|0, c.before|0, c.centre|0, c.width|0, c.left|0, c.right|0])])) + JSON.stringify(boxes.filter(b => b.kind === 'i').map(b=>[b.place,b.x0,b.y0,b.x1])) +`${name} ${mm} mm: ${words}${squeezed ? ' (squeezed)' : ''} ${screen.layout} ${screen.places.map(p=>p.f+'/'+(p.show??'')+'/'+(p.auto??'')+(p.colour??''))} ring ${screen.ring} ${screen.right} ${screen.thick} bar ${screen.bar} n${setup.screens.length} ${JSON.stringify(setup.look)}`);
+      const fault = words => faults.push(`${name} ${mm} mm: ${words}`);
       const edge = screen.ring === S.NOTHING ? MIDDLE : inner, room = edge === MIDDLE ? 0.8 : (0.45 - MIN) * perMm + 0.15;       // inner is 0.45 mm short of the ring
       for (const b of boxes) {
         if ('gfld'.includes(b.kind)) continue;
@@ -98,20 +92,12 @@ async function measure(part) {
       screen.thick = ring !== S.NOTHING && S.canBeThick(screen) && !roll(2);
       const setup = S.newSetup(Array(1 + roll(6)).fill(screen), { look: { show: one(S.SHOWS), auto: one(S.AUTOS), lines: one(S.LINES), width: roll(3), units: !roll(3), light: !roll(4) } });
       S.fillGoals(setup);
-      check(`random`, setup, sample(one(runs), setup, 30 + roll(7000)), one(sizes));
+      check(`random ${S.codeOf(setup)}`, setup, sample(one(runs), setup, 30 + roll(7000)), one(sizes));
     }
 
     for (const { id, setup, run } of TEMPLATES) if (mine()) setup.screens.forEach((_, i) => { for (const mm of some) check(`template ${id} ${i + 1}`, setup, sample(run, setup), mm, i); });
     return { count, faults };
   }, { part, parts, RANDOM });
-}
-
-const results = await Promise.all(Array.from({ length: parts }, (_, part) => measure(part)));
-await browser.close();
-site.close();
-const faults = results.flatMap(r => r.faults);
-console.log(`${results.reduce((sum, r) => sum + r.count, 0)} screens, ${faults.length} faults, ${Math.round((Date.now() - started) / 1000)} s`);
-console.log([...new Set(faults)].filter(x=>x[0]=='[').slice(0,60).filter((_, i) => i % 9 === 0).join('\n\n').slice(0, 9000));process.exit();
-const alike = Map.groupBy(faults, fault => fault.replace(/^.* mm: /, '').replace(/[\d:.–-]+/g, '#'));
-for (const [kind, list] of [...alike].sort((a, b) => b[1].length - a[1].length).slice(0, 25)) console.log(`${list.length} × ${kind}   e.g. ${list[0]}`);
-process.exit(faults.length || process.exitCode ? 1 : 0);
+  expect(count).toBeGreaterThan(RANDOM / parts);
+  expect(faults.slice(0, 20), `${faults.length} faults in ${count} screens`).toEqual([]);
+});

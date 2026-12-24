@@ -8,5 +8,7 @@ matchMedia('(min-width:761px)').addEventListener('change', () => show(false));
 
 if (!matchMedia('(prefers-reduced-motion:reduce)').matches) {
   const seen = new IntersectionObserver(entries => entries.forEach(({ isIntersecting, target }) => { if (isIntersecting) { target.classList.add('seen'); seen.unobserve(target); } }), { rootMargin: '0px 0px -6% 0px' });
-  for (const e of document.querySelectorAll('[data-reveal]')) if (e.getBoundingClientRect().top > innerHeight) { e.classList.add('reveal'); seen.observe(e); }
+  // Measured together before any is changed, so the page is laid out once
+  const below = [...document.querySelectorAll('[data-reveal]')].filter(e => e.getBoundingClientRect().top > innerHeight);
+  for (const e of below) { e.classList.add('reveal'); seen.observe(e); }
 }

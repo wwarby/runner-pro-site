@@ -1,0 +1,26 @@
+// Work that can wait until what the person did has been shown, in pieces short enough not to hold up the next tap
+export const afterPaint = work => { if (document.hidden) setTimeout(work); else requestAnimationFrame(() => setTimeout(work)); };
+
+// Runs a list of jobs one at a time. run() starts a new list in place of what's left of the last one, finish() does the rest at once.
+export function makeQueue() {
+  let jobs = [], turn = 0;
+  function next(mine) {
+    if (mine !== turn || !jobs.length) return;
+    jobs.shift()();
+    if (jobs.length) setTimeout(next, 0, mine);
+  }
+  return {
+    run(list) { const mine = ++turn; jobs = [...list]; if (jobs.length) afterPaint(() => next(mine)); },
+    finish() { turn++; while (jobs.length) jobs.shift()(); },
+    get busy() { return jobs.length > 0; },
+  };
+}
+
+// Draws at once with the watch's font if it's there or nearly there. If it's slow, draws without it and again when it arrives.
+export function whenFontIsReady(draw, patience = 300) {
+  const font = document.fonts.load('700 100px "Roboto Condensed"').catch(() => {});
+  let drawn = false;
+  const first = () => { if (!drawn) { drawn = true; draw(); return true; } return false; };
+  const slow = setTimeout(first, patience);
+  font.then(() => { clearTimeout(slow); if (!first()) draw(); });
+}

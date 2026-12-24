@@ -4,6 +4,7 @@ lang: en
 strings: home
 root: ""
 script: home
+modules: [setup, templates, run, layout, watch, icons, catalogue, setup-code, later, watch-case]
 ---
 {%- assign t = site.data.i18n[page.lang].home -%}{%- assign s = site.data.i18n[page.lang].setup -%}{%- assign c = site.data.i18n[page.lang].common -%}{%- assign faq = site.data.i18n[page.lang].help.faq -%}
 <main id="content">

@@ -141,7 +141,7 @@ input[type="range"]::-moz-range-thumb { width: 28px; height: 28px; border: 0; bo
 /* The settings, and the picker that covers them */
 .side { display: contents; }
 .picker { padding: 0; position: fixed; z-index: 60; inset: auto 0 0; display: flex; flex-direction: column; overflow: hidden; background: var(--surface); border: 1px solid var(--line-2); border-width: 1px 0 0; border-radius: 22px 22px 0 0; box-shadow: 0 -20px 50px -10px #000; animation: pop 0.2s ease-out; }
-.picker header .picker-where .title { display: flex; align-items: center; gap: 9px; }
+.picker header .picker-where .title { margin: 0; display: flex; align-items: center; gap: 9px; }
 .picker-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 16px 16px calc(24px + env(safe-area-inset-bottom)); scrollbar-width: thin; scrollbar-color: var(--line-2) transparent; }
 .picker-body > .group-title:first-child { margin-top: 0; }
 .picker .group-title { color: var(--text); font-size: 0.95rem; letter-spacing: -0.01em; text-transform: none; }
@@ -196,6 +196,27 @@ input[type="range"]::-moz-range-thumb { width: 28px; height: 28px; border: 0; bo
 .prose .faq { margin-bottom: 96px; }
 .finale p { margin-bottom: 30px; }
 
+/* A phone held sideways: the watch stays on the left, and the settings or the list of fields have the right for themselves */
+@media (max-width: 899px) and (max-height: 500px) and (orientation: landscape) {
+  .composer { display: grid; grid-template-columns: minmax(0, 40fr) minmax(0, 60fr); gap: 0 18px; align-items: start; padding-bottom: 24px; }
+  .composer .preview { grid-column: 1; height: 100svh; margin-inline: -20px 0; padding: 8px 14px 8px 20px; overflow: hidden auto; scrollbar-width: none; border: 0; box-shadow: none; }
+  .composer .preview .watch { width: min(100%, 100svh - 176px); }
+  .composer .side { display: grid; gap: 14px; grid-column: 2; min-width: 0; padding-top: 8px; }
+  .composer .panel { scroll-margin-top: 8px; }
+  .quick-code { position: static; width: 100%; margin: 10px 0 0; padding: 6px 6px 6px 14px; box-shadow: none; }
+  .quick-code .text { min-width: 0; }
+  .quick-code .button { min-height: 38px; padding: 8px 12px; font-size: 0.82rem; }
+  .picker { inset: 0 0 0 calc(40% + 8px); top: 0 !important; border-width: 0 0 0 1px; border-radius: 0; }
+  .picker header { padding: 8px 14px; }
+  .toast { bottom: calc(16px + env(safe-area-inset-bottom)); }
+  .setup-page .site-footer { padding-bottom: 24px; }
+  .preview .soon-note { display: none; }
+}
+@media (min-width: 900px) and (max-height: 500px) {
+  .picker { position: fixed; inset: 0 0 0 calc(100% - var(--side) - 40px); border-width: 0 0 0 1px; border-radius: 0; }
+  .picker header { padding: 8px 14px; }
+}
+
 /* Until the app is out */
 .soon-note { margin: 10px 0 0; text-align: center; color: var(--muted); font-size: 0.9rem; }
 .notice { padding: 14px 18px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line)); background: color-mix(in srgb, var(--accent) 8%, transparent); color: var(--text); }
@@ -204,3 +225,9 @@ input[type="range"]::-moz-range-thumb { width: 28px; height: 28px; border: 0; bo
 #watch { aspect-ratio: 1; }
 .screen-tabs:empty { width: 260px; min-height: 46px; }
 #read { min-height: 1.6em; }
+#groups:empty { min-height: 50px; }
+#layout:empty { min-height: 700px; }
+#templates:empty { min-height: 336px; }
+@media (max-width: 359px) { #templates:empty { min-height: 546px; } }
+@media (min-width: 640px) and (max-width: 999px) { #templates:empty { min-height: 171px; } }
+.site-footer nav a { display: inline-flex; align-items: center; min-height: 32px; }

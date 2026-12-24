@@ -1,0 +1,17 @@
+{%- comment -%} What search engines read: the site and the app on the home page, the free designer on its own, and every page's questions {%- endcomment -%}
+{%- capture author -%}{ "@type": "Person", "name": "William Warby", "url": "https://wwarby.com" }{%- endcapture -%}
+{%- if page.strings == 'home' -%}
+<script type="application/ld+json">{ "@context": "https://schema.org", "@graph": [
+{ "@type": "WebSite", "@id": "{{ site.url }}/#site", "name": {{ c.app | jsonify }}, "url": "{{ site.url }}/", "inLanguage": "{{ page.lang }}", "publisher": {{ author }} },
+{ "@type": "SoftwareApplication", "@id": "{{ site.url }}/#app", "name": {{ c.app | jsonify }}, "description": {{ own.description | jsonify }}, "url": "{{ site.url }}/", "image": "{{ site.url }}/assets/img/og.jpg", "applicationCategory": "HealthApplication", "applicationSubCategory": "Garmin Connect IQ data field", "operatingSystem": "Garmin Connect IQ", "author": {{ author }} }
+] }</script>
+{%- elsif page.strings == 'setup' -%}
+<script type="application/ld+json">{ "@context": "https://schema.org", "@type": "WebApplication", "name": {{ own.app_name | jsonify }}, "description": {{ own.description | jsonify }}, "url": "{{ page.url | absolute_url }}", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "browserRequirements": "JavaScript", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "author": {{ author }} }</script>
+{%- endif -%}
+{%- if page.strings != 'home' %}
+<script type="application/ld+json">{ "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{ "@type": "ListItem", "position": 1, "name": {{ c.app | jsonify }}, "item": "{{ site.url }}/" }, { "@type": "ListItem", "position": 2, "name": {{ own.h1 | jsonify }}, "item": "{{ page.url | absolute_url }}" }] }</script>
+{%- endif -%}
+{%- assign questions = own.faq.items | default: own.faq -%}
+{%- if questions %}
+<script type="application/ld+json">{ "@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "{{ page.lang }}", "mainEntity": [{% for item in questions %}{ "@type": "Question", "name": {{ item.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | jsonify }} } }{% unless forloop.last %}, {% endunless %}{% endfor %}] }</script>
+{%- endif %}

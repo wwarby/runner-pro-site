@@ -4,6 +4,7 @@ lang: en
 strings: setup
 root: "../"
 script: designer
+modules: [setup, templates, run, layout, watch, icons, catalogue, setup-code, later, watches, qrcode, text]
 ---
 {%- assign t = site.data.i18n[page.lang].setup -%}{%- assign h = site.data.i18n[page.lang].help -%}
 {%- capture stroke %}viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"{% endcapture -%}
@@ -53,7 +54,7 @@ script: designer
 <section class="panel"><h2>{{ t.open_h }}</h2><p class="intro">{{ t.open_text }}</p><form class="import-row" id="open-form"><input type="text" id="open-text" aria-label="{{ t.open_label }}" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="button ghost small">{{ t.open_do }}</button></form></section>
 </div>
 <section class="picker" id="picker" aria-labelledby="picker-title" hidden>
-<header><div class="picker-top"><div class="picker-where"><span class="count" id="picker-count"></span><span class="title" id="picker-title"></span></div>
+<header><div class="picker-top"><div class="picker-where"><span class="count" id="picker-count"></span><h2 class="title" id="picker-title"></h2></div>
 <div class="picker-nav"><button class="icon-button" type="button" data-do="step" data-v="-1" aria-label="{{ t.previous }}"><svg {{ stroke }}><path d="m15 6-6 6 6 6"/></svg></button><button class="icon-button" type="button" data-do="step" data-v="1" aria-label="{{ t.next }}"><svg {{ stroke }}><path d="m9 6 6 6-6 6"/></svg></button><button class="icon-button" type="button" data-do="done" data-v="" aria-label="{{ t.close }}"><svg {{ stroke }}><path d="M6 6l12 12M18 6 6 18"/></svg></button></div></div>
 <div class="picker-tabs" id="picker-tabs"></div></header>
 <div class="picker-body" id="picker-body"></div>

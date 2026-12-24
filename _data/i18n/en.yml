@@ -14,14 +14,15 @@ common:
     setup: Design your screens
     setup_short: Design
   coming: Coming soon to the Connect IQ Store
+  sharing_picture: A Garmin watch showing pace, distance, time, heart rate and cadence, beside the words Your run. Your screens.
   footer_label: Footer
   footer_by: by
   footer_walker: Walker Pro, for walkers
   footer_garmin: Runner Pro isn’t made or endorsed by Garmin. Garmin, Connect IQ, fēnix, Forerunner, epix, Venu and Body Battery are trademarks of Garmin Ltd. or its subsidiaries.
 
 home:
-  title: "Runner Pro: every running screen you can think of, on your Garmin"
-  description: A data field for Garmin watches with 94 fields, 16 layouts, live graphs, rings and automatic colours. Design your screens in the browser, then copy them to your watch.
+  title: "Runner Pro: the running data field for Garmin watches"
+  description: One Garmin data field, any running screen. 94 fields, 16 layouts, live graphs, rings and colour zones. Design yours in the browser and copy it to your watch.
   eyebrow: Garmin data field · Every kind of run
   h1: Your run.
   h1_glow: Your screens.
@@ -110,8 +111,8 @@ home:
     text: The designer already works. Build your screens now and keep the code.
 
 help:
-  title: "Runner Pro help: adding it to your watch and using setup codes"
-  description: How to add Runner Pro to a run on your Garmin watch, paste a setup code, change between screens, and answers to common questions.
+  title: "Runner Pro help: set up your Garmin running data field"
+  description: How to add the Runner Pro data field to a run on your Garmin watch, paste a setup code, change between screens, and answers to common questions.
   h1: Help
   intro: Getting Runner Pro onto your watch, and getting it to look the way you want.
   coming: Runner Pro is coming soon to the Connect IQ Store. You can design your screens now, and the steps below are for when it’s there.
@@ -154,8 +155,9 @@ notfound:
   back: Back to the start
 
 setup:
-  title: "Runner Pro designer: build your Garmin running screens"
-  description: Design running screens for your Garmin watch in the browser. Start from a template, tap any part of the watch to change it, and copy a setup code to your watch.
+  title: "Design your Garmin running data screens | Runner Pro"
+  app_name: Runner Pro designer
+  description: Design data screens for running on your Garmin watch, free and in the browser. Start from a template, tap the watch to change it, then copy your setup code.
   h1: Design your screens
   intro: Tap any number on the watch to change it. When it looks right, paste your code into Runner Pro’s settings on your phone.
   coming: The app is coming soon. Keep your code for when it’s here.

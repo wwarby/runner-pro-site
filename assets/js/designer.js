@@ -7,6 +7,7 @@ import { brightness, drawWatch, escape, paletteOf } from './watch.js';
 import icons from './icons.js';
 import watches from './watches.js';
 import { qrcode } from './qrcode.js';
+import { afterPaint, makeQueue, whenFontIsReady } from './later.js';
 import { plural, t } from './text.js';
 
 const $ = selector => document.querySelector(selector), copy = value => JSON.parse(JSON.stringify(value));
@@ -49,7 +50,15 @@ const hint = words => `<p class="note">${escape(words)}</p>`;
 const tick = (action, on, words, note) => `<label class="tick"><span>${escape(words)}${note ? `<small>${escape(note)}</small>` : ''}</span><input type="checkbox" role="switch" id="tick-${action}" data-do="${action}"${on ? ' checked' : ''}></label>`;
 const pick = (action, words, list, chosen) => `<label class="pick"><span>${escape(words)}</span><select id="pick-${action.replace('.', '-')}" data-do="${action}">${list.map(([value, label]) => `<option value="${escape(value)}"${String(value) === String(chosen) ? ' selected' : ''}>${escape(label)}</option>`).join('')}</select></label>`;
 const more = (id, words, html) => `<details class="more" data-id="${id}"${open.has(id) ? ' open' : ''}><summary>${escape(words)}</summary>${html}</details>`;
-const picture = (setup, run = ui.run) => drawWatch(setup, 0, sample(run, setup), { label: '' }).svg.replace('role="img" aria-label=""', 'aria-hidden="true"');
+const pictures = new Map();      // drawn before, as going back and forth between screens shows the same ones
+function picture(setup, run = ui.run) {
+  const key = run + JSON.stringify(setup);
+  if (!pictures.has(key)) {
+    if (pictures.size > 300) pictures.clear();
+    pictures.set(key, drawWatch(setup, 0, sample(run, setup), { label: '' }).svg);
+  }
+  return pictures.get(key);
+}
 const tile = (action, value, setup, run, name, note, on) => button(action, value, `${picture(setup, run)}<span class="name">${escape(name)}</span>${note ? `<span class="small">${escape(note)}</span>` : ''}`, { on, more: 'class="tile"' });
 
 // ---------- drawing ----------
@@ -73,6 +82,27 @@ function keepFocus(area, redraw) {
 
 const shelves = {};       // each group's templates, which never change
 let drawnGroup, drawnPicker;
+// The settings and the QR code. They're drawn after the watch and the code, so a tap shows at once even on a slow phone.
+const PANELS = { layout: layoutPart, slots: () => screen().places.map((p, i) => slot(p, i, 'slot-button')).join(''), look: lookPart, ring: ringPart, change: changePart, fine: finePart, qr: qrPart };
+const panels = makeQueue(), drawnPanels = {};
+function drawPanel(id) {
+  const html = PANELS[id]();
+  // The ones that are all pictures are slow to put on the page. The others may hold something typed, so they're always put back.
+  if ((id === 'layout' || id === 'look' || id === 'qr') && drawnPanels[id] === html) return;
+  drawnPanels[id] = html;
+  keepFocus($(`#${id}`), () => { $(`#${id}`).innerHTML = html; });
+}
+function drawPanels() {
+  // The one being used comes first
+  const used = Object.keys(PANELS).find(id => $(`#${id}`).contains(document.activeElement));
+  panels.run((ui.place === null ? Object.keys(PANELS) : ['qr']).sort((a, b) => (b === used) - (a === used)).map(id => () => drawPanel(id)));
+}
+function qrPart() {
+  const qr = qrcode(0, 'L');
+  qr.addData(linkOf(S.codeOf(ui.setup)));
+  qr.make();
+  return qr.createSvgTag({ cellSize: 4, margin: 12, scalable: true });
+}
 function draw() {
   const { setup } = ui, code = S.codeOf(setup), several = setup.screens.length > 1;
   remember(SAVED, JSON.stringify({ code, template: ui.template, group: ui.group, run: ui.run, watch }));
@@ -89,14 +119,6 @@ function draw() {
     $('.panels').inert = ui.place !== null;
     // The picker covers the settings, so only one of them is ever drawn
     if (ui.place !== null) drawPicker();
-    else {
-      $('#layout').innerHTML = layoutPart();
-      $('#slots').innerHTML = screen().places.map((p, i) => slot(p, i, 'slot-button')).join('');
-      $('#look').innerHTML = lookPart();
-      $('#ring').innerHTML = ringPart();
-      $('#change').innerHTML = changePart();
-      $('#fine').innerHTML = finePart();
-    }
   });
   drawnGroup = ui.group;
   drawnPicker = `${ui.place} ${part}`;
@@ -108,13 +130,10 @@ function draw() {
   $('#device-note').textContent = t('device_note', { mm: mm().toFixed(1) });
   $('#code').textContent = $('#quick-code').textContent = code;
   $('#length').textContent = t('code_length', { count: code.length, most: S.LONGEST });
-  const qr = qrcode(0, 'L');
-  qr.addData(linkOf(code));
-  qr.make();
-  $('#qr').innerHTML = qr.createSvgTag({ cellSize: 4, margin: 12, scalable: true });
   drawFace();
   drawSize();
   drawMap();
+  drawPanels();
 }
 
 // Where a place is on the screen, in words
@@ -236,12 +255,22 @@ function drawPicker() {
   $('#picker-count').textContent = t('field_of', { number: ui.place + 1, count: screen().places.length, where: whereIs(ui.place) });
   $('#picker-title').innerHTML = icon(item.icon) + escape(item.name);
   $('#picker-tabs').innerHTML = [['field', S.isGraph(p.f) ? 'draw' : 'tab_field'], ['style', 'tab_style']].map(([id, words]) => button('part', id, escape(t(words)) + (id === 'style' && own ? '<i></i>' : ''), { on: id === part })).join('');
-  $('#picker-body').innerHTML = part === 'style' ? stylePart(p, item, own) : fieldPart(p);
+  if (part === 'style') $('#picker-body').innerHTML = stylePart(p, item, own);
+  else if (S.isGraph(p.f)) $('#picker-body').innerHTML = `<div class="options">${graphList().map(([key, name, image]) => button('field', key, icon(image) + escape(name), { on: key === p.f, more: 'class="option"' })).join('')}</div>`;
+  else drawFields(p);
 }
 
-function fieldPart(p) {
-  if (S.isGraph(p.f)) return `<div class="options">${graphList().map(([key, name, image]) => button('field', key, icon(image) + escape(name), { on: key === p.f, more: 'class="option"' })).join('')}</div>`;
-  return `<input type="search" id="find" placeholder="${escape(t('find', { count: Object.keys(S.FIELDS).length }))}" aria-label="${escape(t('find_label'))}" value="${escape(search)}" autocomplete="off">${p.f === 'TO_GO' ? goalInputs('distance') : ''}<div id="list">${fieldList()}</div>`;
+// The long list stays put while a runner tries one field after another: only what's chosen changes
+let drawnFields;
+function drawFields(p) {
+  if (!$('#list')) { $('#picker-body').innerHTML = `<input type="search" id="find" placeholder="${escape(t('find', { count: Object.keys(S.FIELDS).length }))}" aria-label="${escape(t('find_label'))}" value="${escape(search)}" autocomplete="off"><div id="to-go"></div><div id="list"></div>`; drawnFields = null; }
+  if ($('#find').value !== search) $('#find').value = search;
+  $('#to-go').innerHTML = p.f === 'TO_GO' ? goalInputs('distance') : '';
+  const sections = fieldSections(), fresh = drawnFields === null && sections.length > 1, list = fresh ? sections[0] : sections.join('');
+  // The first few show at once and the other ninety follow
+  if (fresh) afterPaint(() => { if ($('#list') && ui.place !== null) drawFields(place()); });
+  if (list !== drawnFields) { $('#list').innerHTML = list; drawnFields = list; }
+  for (const e of $('#list').querySelectorAll('button')) e.setAttribute('aria-pressed', e.dataset.v === p.f);
 }
 
 function stylePart(p, item, own) {
@@ -268,15 +297,16 @@ function limits(rule) {
 }
 
 // Every field with what it would show at this moment of the run
-function fieldList() {
+function fieldSections() {
   const wanted = search.trim().toLowerCase(), groups = new Map(), { fields } = now();
-  const option = field => button('field', field.key, `${icon(field.icon)}<span>${escape(field.name)}</span><span class="sample">${escape(fields[field.key]?.text ?? '')}</span>`, { on: field.key === place()?.f, more: 'class="option"' });
+  const option = field => button('field', field.key, `${icon(field.icon)}<span>${escape(field.name)}</span><span class="sample">${escape(fields[field.key]?.text ?? '')}</span>`, { on: false, more: 'class="option"' });
   for (const field of Object.values(S.FIELDS)) {
     if (wanted && !`${field.name} ${field.label} ${field.group}`.toLowerCase().includes(wanted)) continue;
     groups.set(field.group, (groups.get(field.group) ?? '') + option(field));
   }
   const popular = wanted ? [] : [[t('popular'), POPULAR.map(key => option(S.FIELDS[key])).join('')]];
-  return [...popular, ...groups].map(([group, html]) => `<h3>${escape(group)}</h3><div class="options">${html}</div>`).join('') || hint(t('find_none'));
+  const sections = [...popular, ...groups].map(([group, html]) => `<h3>${escape(group)}</h3><div class="options">${html}</div>`);
+  return sections.length ? sections : [hint(t('find_none'))];
 }
 
 // ---------- what each control does ----------
@@ -313,7 +343,7 @@ const actions = {
   bar: key => change(() => { screen().bar = key; }),
   done: () => { const at = ui.place; ui.place = null; draw(); $(`#watch [data-place="${at}"]`)?.focus({ preventScroll: true }); },
   reset: () => change(() => { screen().places[ui.place] = { f: place().f }; }),
-  defaults: () => { ui.place = null; draw(); $('#look-panel').scrollIntoView({ block: 'start', behavior: calm() ? 'auto' : 'smooth' }); },
+  defaults: () => { ui.place = null; draw(); panels.finish(); $('#look-panel').scrollIntoView({ block: 'start', behavior: calm() ? 'auto' : 'smooth' }); },
   step: by => { const { length } = screen().places; ui.place = (ui.place + Number(by) + length) % length; search = ''; draw(); },
   field: key => change(() => { const p = place(); p.f = key; delete p.colour; if (!S.itemOf(key).rule) delete p.auto; }),
   show: value => change(() => set(place(), 'show', value)),
@@ -345,8 +375,17 @@ function startFrom(template) {
   extra = 0;
 }
 
+// A second tap can come before the settings have caught up with the first, so finish them and use the control as it is now
+function current(target) {
+  if (!target || !panels.busy || !target.closest('.panels')) return target;
+  const { do: action, v } = target.dataset, area = target.closest('.panel');
+  panels.finish();
+  const now = target.isConnected ? target : [...area.querySelectorAll('[data-do]')].find(e => e.dataset.do === action && e.dataset.v === v);
+  return now?.disabled ? null : now;
+}
+
 document.addEventListener('click', event => {
-  const target = event.target.closest('button[data-do],[data-place]');
+  const target = current(event.target.closest('button[data-do],[data-place]'));
   if (!target) return;
   if (target.dataset.place !== undefined) choosePlace(Number(target.dataset.place));
   else actions[target.dataset.do](target.dataset.v, target.dataset);
@@ -358,18 +397,21 @@ document.addEventListener('change', event => {
   const { target } = event, action = target.dataset.do;
   if (action) actions[action](target.type === 'checkbox' ? target.checked : target.value, target.dataset);
 });
-document.addEventListener('input', event => { if (event.target.id === 'find') { search = event.target.value; $('#list').innerHTML = fieldList(); } });
+document.addEventListener('input', event => { if (event.target.id === 'find') { search = event.target.value; drawFields(place()); } });
 document.addEventListener('toggle', event => { const { id } = event.target.dataset ?? {}; if (id) open[event.target.open ? 'add' : 'delete'](id); }, true);
 
 function choosePlace(i) {
   ui.place = ui.place === i ? null : i;
   search = '';
   draw();
-  // On phones the picker comes up from the bottom, as far as the watch pinned at the top
-  if (ui.place === null || !matchMedia('(max-width:899px)').matches) return;
+  if (ui.place === null || !onPhone.matches) { placePicker(); return; }
   if (scrollY < $('.composer').offsetTop) scrollTo({ top: $('.composer').offsetTop, behavior: 'instant' });
-  $('#picker').style.top = `${$('.preview').offsetHeight - 1}px`;
+  placePicker();
 }
+// On phones the picker comes up from the bottom, as far as the watch pinned at the top
+const onPhone = matchMedia('(max-width:899px)');
+function placePicker() { $('#picker').style.top = onPhone.matches ? `${$('.preview').offsetHeight - 1}px` : ''; }
+addEventListener('resize', placePicker);
 document.addEventListener('keydown', event => { if (event.key === 'Escape' && ui.place !== null) actions.done(); });
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -384,7 +426,7 @@ $('#play').onclick = () => {
   playing = playing ? 0 : setInterval(() => {
     extra += 4;
     const every = ui.setup.change.seconds, { length } = ui.setup.screens;
-    if (every && ui.place === null && length > 1 && ++seconds % every === 0) { ui.screen = (ui.screen + 1) % length; draw(); } else drawFace();
+    if (every && ui.place === null && length > 1 && !document.activeElement.matches('.panels :is(input,select)') && ++seconds % every === 0) { ui.screen = (ui.screen + 1) % length; draw(); } else drawFace();
   }, 1000);
   press('#play', Boolean(playing), playing ? 'stop' : 'play');
 };
@@ -403,9 +445,16 @@ $('#pixels').oninput = event => { pixelsPerMm = Number(event.target.value); reme
 
 // ---------- the setup code ----------
 const linkOf = code => `${PAGE}#c=${code}`;
+const copied = new Map();      // the buttons that say so, with their own words and when they get them back
 async function copyText(from, text) {
-  const words = from.textContent;
-  try { await navigator.clipboard.writeText(text); say(t('copied')); from.textContent = t('copied'); setTimeout(() => { from.textContent = words; }, 1600); }
+  try {
+    await navigator.clipboard.writeText(text);
+    say(t('copied'));
+    const words = copied.get(from)?.words ?? from.textContent;
+    clearTimeout(copied.get(from)?.timer);
+    from.textContent = t('copied');
+    copied.set(from, { words, timer: setTimeout(() => { from.textContent = words; copied.delete(from); }, 1600) });
+  }
   catch { say(t('copy_failed')); getSelection().selectAllChildren($('#code')); }
 }
 function say(words) { $('#say').textContent = words; $('#say').classList.add('show'); clearTimeout(say.timer); say.timer = setTimeout(() => $('#say').classList.remove('show'), 1200 + words.length * 60); }
@@ -460,7 +509,6 @@ $('#sprite').innerHTML = `<svg width="0" height="0"><defs>${icons}</defs></svg>`
 $('#device').innerHTML = ROUND.map(w => `<option value="${w.id}">${escape(w.name.split(' / ')[0])}</option>`).join('');
 $('#run').innerHTML = Object.keys(RUNS).map(id => `<option value="${id}">${escape(t(`runs.${id}`))}</option>`).join('');
 restore();
-draw();
 openAddress();
 addEventListener('hashchange', openAddress);
-document.fonts.load('700 100px "Roboto Condensed"').then(() => { forgetWidths(); draw(); });
+whenFontIsReady(() => { forgetWidths(); pictures.clear(); for (const id in shelves) delete shelves[id]; drawnGroup = undefined; draw(); });

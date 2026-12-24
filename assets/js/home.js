@@ -6,6 +6,7 @@ import { forgetWidths } from './layout.js';
 import { drawWatch, escape } from './watch.js';
 import icons from './icons.js';
 import { mountWatchCase } from './watch-case.js';
+import { makeQueue, whenFontIsReady } from './later.js';
 
 const $ = selector => document.querySelector(selector), all = selector => [...document.querySelectorAll(selector)];
 const read = id => JSON.parse(document.getElementById(id).textContent), text = read('text'), names = read('names');
@@ -46,9 +47,10 @@ function drawShelf() {
   $('#kinds').innerHTML = GROUPS.map(id => `<button type="button" class="field-tab" data-kind="${id}" aria-pressed="${id === group}">${escape(names.groups[id])}</button>`).join('');
   $('#shelf').innerHTML = TEMPLATES.filter(t => t.group === group).map(t => {
     const name = names.templates[t.id], { length } = t.setup.screens, count = fill(names.screens[length === 1 ? 'one' : 'other'], { count: length });
-    return `<a href="setup/#${t.id}"><span class="watch">${face(t.setup, t.run, undefined, { label: '' })}</span><b>${escape(name)}</b><small>${escape(count)}</small></a>`;
+    return `<a href="setup/#${t.id}"><span class="watch" data-template="${t.id}"></span><b>${escape(name)}</b><small>${escape(count)}</small></a>`;
   }).join('');
 }
+const fillShelf = () => all('#shelf [data-template]').map(box => () => { const { setup, run } = templateOf(box.dataset.template); box.innerHTML = face(setup, run, undefined, { label: '' }); });
 
 function drawScrub() {
   const at = Number($('#moment').value);
@@ -58,43 +60,49 @@ function drawScrub() {
 }
 
 function drawWays() {
+  if (!$('#ways').children.length) $('#ways').innerHTML = S.AUTOS.map(auto => `<figure><div class="watch"></div><figcaption>${escape(text.colour.ways[auto])}</figcaption></figure>`).join('');
   const beats = Number($('#beats').value);
-  $('#ways').innerHTML = S.AUTOS.map(auto => {
+  all('#ways .watch').forEach((box, i) => {
+    const auto = S.AUTOS[i];
     const setup = setupOf('colour', [screen('HERO', ['HEART_RATE', 'DISTANCE', 'TIMER'])]);
     setup.look.auto = auto;
     const state = sample('steady', setup);
     state.fields.HEART_RATE = { text: String(beats), reading: beats };
-    return `<figure><div class="watch">${drawWatch(setup, 0, state).svg}</div><figcaption>${escape(text.colour.ways[auto])}</figcaption></figure>`;
-  }).join('');
+    box.innerHTML = drawWatch(setup, 0, state).svg;
+  });
   $('#beats-out').textContent = beats;
 }
 
-function drawStill() {
-  for (const [show, scene] of Object.entries(SHOWS)) $(`[data-show="${show}"]`).innerHTML = face(...scene);
-  $('#pitch').innerHTML = face(PITCH.setup, PITCH.run);
-  for (const box of all('[data-graph]')) {
-    const key = box.dataset.graph, run = { GRAPH_ELEVATION: 'hills', GRAPH_HEART: 'hills', GRAPH_PACE: 'fast' }[key] ?? 'steady';
-    const top = { GRAPH_ELEVATION: ['ELEVATION', 'GRADE', 'ASCENT'], GRAPH_HEART: ['HEART_RATE', 'AVG_HR', 'TIMER'], GRAPH_CADENCE: ['CADENCE', 'STRIDE', 'PACE'], GRAPH_ZONES: ['HEART_RATE', 'TIME_IN_ZONE', 'TIMER'], GRAPH_PACE: ['PACE', 'LAP_PACE', 'DISTANCE'] }[key] ?? ['LAP_PACE', 'AVG_PACE', 'DISTANCE'];
-    box.innerHTML = face(setupOf('colour', [screen('THREE_GRAPH', [...top, key])]), run);
-  }
-  for (const link of all('[data-layout]')) {
-    const spare = [...NUMBERS], key = link.dataset.layout, places = [...S.kindsOf(key)].map(kind => (kind === 'g' ? 'GRAPH_HEART' : key.length && S.kindsOf(key)[0] !== 'l' && spare[0] === 'CLOCK' ? (spare.shift(), spare.shift()) : spare.shift()));
-    link.querySelector('.watch').innerHTML = face(setupOf(places.length > 6 ? 'icons' : 'colour', [screen(key, places)]), 'steady', undefined, { label: '' });
-  }
+const GRAPH_RUNS = { GRAPH_ELEVATION: 'hills', GRAPH_HEART: 'hills', GRAPH_PACE: 'fast' };
+const ABOVE_GRAPHS = {
+  GRAPH_ELEVATION: ['ELEVATION', 'GRADE', 'ASCENT'], GRAPH_HEART: ['HEART_RATE', 'AVG_HR', 'TIMER'], GRAPH_CADENCE: ['CADENCE', 'STRIDE', 'PACE'],
+  GRAPH_ZONES: ['HEART_RATE', 'TIME_IN_ZONE', 'TIMER'], GRAPH_PACE: ['PACE', 'LAP_PACE', 'DISTANCE'], GRAPH_SPLITS: ['LAP_PACE', 'AVG_PACE', 'DISTANCE'],
+};
+const stillOnes = () => [
+  () => { $('#pitch').innerHTML = face(PITCH.setup, PITCH.run); },
+  ...Object.entries(SHOWS).map(([show, scene]) => () => { $(`[data-show="${show}"]`).innerHTML = face(...scene); }),
+  ...all('[data-graph]').map(box => () => { const key = box.dataset.graph; box.innerHTML = face(setupOf('colour', [screen('THREE_GRAPH', [...ABOVE_GRAPHS[key], key])]), GRAPH_RUNS[key] ?? 'steady'); }),
+  ...all('[data-layout]').map(link => () => { link.querySelector('.watch').innerHTML = layoutFace(link.dataset.layout); }),
+];
+function layoutFace(key) {
+  const spare = [...NUMBERS], kinds = S.kindsOf(key);
+  const places = [...kinds].map(kind => (kind === 'g' ? 'GRAPH_HEART' : kinds[0] !== 'l' && spare[0] === 'CLOCK' ? (spare.shift(), spare.shift()) : spare.shift()));
+  return face(setupOf(places.length > 6 ? 'icons' : 'colour', [screen(key, places)]), 'steady', undefined, { label: '' });
 }
 
-function drawAll() { drawHero(); drawShelf(); drawScrub(); drawWays(); drawStill(); }
+// The first screenful at once, then the rest one watch at a time
+const rest = makeQueue();
+function drawAll() { drawHero(); drawShelf(); rest.run([drawWays, drawScrub, ...stillOnes(), ...fillShelf()]); }
 
 $('#sprite').innerHTML = `<svg width="0" height="0">${icons}</svg>`;
 $('#templates-text').textContent = fill(text.templates.text, { templates: TEMPLATES.length });
 mountWatchCase($('#hero-case'));
-$('#kinds').onclick = event => { const kind = event.target.closest('button')?.dataset.kind; if (kind) { group = kind; drawShelf(); $(`[data-kind="${kind}"]`).focus(); $('#shelf').scrollLeft = 0; } };
+$('#kinds').onclick = event => { const kind = event.target.closest('button')?.dataset.kind; if (kind) { group = kind; drawShelf(); for (const fill of fillShelf()) fill(); $(`[data-kind="${kind}"]`).focus(); $('#shelf').scrollLeft = 0; } };
 $('#field-tabs').onclick = event => {
   const tab = event.target.closest('button');
   if (tab) for (const other of all('#field-tabs button')) { other.setAttribute(other.hasAttribute('aria-selected') ? 'aria-selected' : 'aria-pressed', other === tab); document.getElementById(other.getAttribute('aria-controls')).hidden = other !== tab; }
 };
 $('#moment').oninput = drawScrub;
 $('#beats').oninput = drawWays;
-drawAll();
-document.fonts.load('700 100px "Roboto Condensed"').then(() => { forgetWidths(); drawAll(); });
+whenFontIsReady(() => { forgetWidths(); drawAll(); });
 if (!calm) setInterval(() => { if (!document.hidden) { seconds++; drawHero(); } }, 1000);

@@ -2,5 +2,17 @@
   "name": "runner-pro-site",
   "private": true,
   "type": "module",
-  "scripts": { "test": "node --test tests/codes.test.js && node tests/spacing.js" }
+  "scripts": {
+    "build": "jekyll build",
+    "test": "npm run build && npm run test:unit && npm run test:browser",
+    "test:unit": "node --test tests/*.test.js",
+    "test:browser": "playwright test",
+    "test:speed": "node tests/lighthouse.js"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "jsqr": "1.4.0",
+    "lighthouse": "13.9.1",
+    "playwright": "1.63.0"
+  }
 }

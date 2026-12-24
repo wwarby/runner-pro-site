@@ -13,6 +13,11 @@
 <meta property="og:description" content="{{ own.description | escape }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:image" content="{{ '/assets/img/og.jpg' | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ c.sharing_picture | escape }}">
+<meta property="og:locale" content="en_GB">
+<meta name="robots" content="max-image-preview:large">
 <meta name="twitter:card" content="summary_large_image">{% else %}<meta name="robots" content="noindex">{% endif %}
 <meta name="theme-color" content="#07090c">
 <meta name="color-scheme" content="dark">
@@ -23,9 +28,10 @@
 <link rel="preload" href="{{ root }}assets/fonts/roboto-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ root }}assets/css/site.css">
 <link rel="stylesheet" href="{{ root }}assets/css/runner.css">
-<script type="module" src="{{ root }}assets/js/page.js"></script>
+{% for module in page.modules %}<link rel="modulepreload" href="{{ root }}assets/js/{{ module }}.js">
+{% endfor %}<script type="module" src="{{ root }}assets/js/page.js"></script>
 {% if page.script %}<script type="module" src="{{ root }}assets/js/{{ page.script }}.js"></script>{% endif %}
-{% if page.strings == 'help' %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for item in own.faq %}{"@type":"Question","name":{{ item.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ item.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}</script>{% endif %}
+{% if own.description %}{% include structured-data.html %}{% endif %}
 </head>
 <body class="{{ page.strings }}-page" data-address="{{ page.url | absolute_url }}">
 <a class="skip" href="#content">{{ c.skip }}</a>

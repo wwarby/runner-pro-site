@@ -28,6 +28,7 @@ test.describe('one field', () => {
   test('is found by name, whatever the capitals, and a poor search says so', async ({ page }) => {
     await start(page);
     await openPlace(page, 0);
+    await expect.poll(() => page.locator('#list button').count()).toBeGreaterThan(90);
     const all = await page.locator('#list button').count();
     await page.locator('#find').fill('  HEART ');
     const some = await page.locator('#list button').count();
@@ -163,6 +164,31 @@ test.describe('the look, the ring and the goals', () => {
     for (const odd of ['0', '-5', '']) { expect(await type(odd), `"${odd}"`).toBe(21100); await expect(goal).toHaveValue('21.1'); }
     expect(await type('99999')).toBe(327000);
     expect(await type('0.0001')).toBe(10);
+  });
+
+  test('a number typed straight after another change is kept', async ({ page }) => {
+    await start(page, '#layout-four');
+    await press(page, '#ring', 'rings', 'one');
+    await settled(page);
+    await press(page, '#ring', 'ring', 'DISTANCE');
+    await settled(page);
+    await page.evaluate(() => {
+      const box = document.querySelector('#goal-distance');
+      box.value = '15';
+      box.dispatchEvent(new Event('change', { bubbles: true }));
+      document.querySelector('#look [data-do="look.lines"][data-v=none]').click();
+      const now = document.querySelector('#goal-distance');
+      now.focus();
+      now.value = '42';
+      now.dispatchEvent(new Event('input', { bubbles: true }));
+    });
+    await page.waitForTimeout(400);
+    const box = page.locator('#goal-distance');
+    await expect(box).toHaveValue('42');
+    await expect(box).toBeFocused();
+    await box.evaluate(e => e.dispatchEvent(new Event('change', { bubbles: true })));      // as a browser does before moving on
+    expect((await setupOn(page)).goals.distance).toBe(42000);
+    expect((await setupOn(page)).look.lines).toBe('none');
   });
 
   test('colours change where the runner says, in order', async ({ page }) => {

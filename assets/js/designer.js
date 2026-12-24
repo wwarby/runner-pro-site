@@ -85,12 +85,19 @@ let drawnGroup, drawnPicker;
 // The settings and the QR code. They're drawn after the watch and the code, so a tap shows at once even on a slow phone.
 const PANELS = { layout: layoutPart, slots: () => screen().places.map((p, i) => slot(p, i, 'slot-button')).join(''), look: lookPart, ring: ringPart, change: changePart, fine: finePart, qr: qrPart };
 const panels = makeQueue(), drawnPanels = {};
+let typing = null;      // the box being typed in, until what's typed is taken
 function drawPanel(id) {
+  const panel = $(`#${id}`);
+  if (typing && panel.contains(typing)) return;
   const html = PANELS[id]();
-  // The ones that are all pictures are slow to put on the page. The others may hold something typed, so they're always put back.
-  if ((id === 'layout' || id === 'look' || id === 'qr') && drawnPanels[id] === html) return;
+  if (drawnPanels[id] === html) { undoTyping(panel); return; }
   drawnPanels[id] = html;
-  keepFocus($(`#${id}`), () => { $(`#${id}`).innerHTML = html; });
+  keepFocus(panel, () => { panel.innerHTML = html; });
+}
+// Something typed that was refused, or a switch flipped back: the control shows what the setup holds again
+function undoTyping(panel) {
+  for (const e of panel.querySelectorAll('input')) if (e.type === 'checkbox') e.checked = e.defaultChecked; else if (e.value !== e.defaultValue) e.value = e.defaultValue;
+  for (const option of panel.querySelectorAll('option')) if (option.selected !== option.defaultSelected) option.selected = option.defaultSelected;
 }
 function drawPanels() {
   // The one being used comes first
@@ -396,7 +403,10 @@ document.addEventListener('click', event => {
 document.addEventListener('keydown', event => {
   if ((event.key === 'Enter' || event.key === ' ') && event.target.dataset?.place !== undefined) { event.preventDefault(); choosePlace(Number(event.target.dataset.place)); }
 });
+document.addEventListener('input', ({ target }) => { if (target.matches('.panels :is([type=number],[type=text])[data-do]')) typing = target; });
+document.addEventListener('focusout', event => { if (event.target === typing) { typing = null; drawPanels(); } });
 document.addEventListener('change', event => {
+  typing = null;
   const { target } = event, action = target.dataset.do;
   if (action) actions[action](target.type === 'checkbox' ? target.checked : target.value, target.dataset);
 });

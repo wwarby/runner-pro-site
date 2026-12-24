@@ -316,9 +316,8 @@ section .eyebrow::before, .page-head .eyebrow::before { content: ""; width: 6px;
 .field-tab-panel[hidden] { display: none; }
 @media (max-width: 760px) {
   /* Tabs scroll sideways on phones instead of wrapping into a wall of buttons */
-  .field-tabs { flex-wrap: nowrap; overflow-x: auto; margin-inline: -20px; padding: 2px 20px 6px; scroll-snap-type: x proximity; scrollbar-width: none; }
+  .field-tabs { flex-wrap: nowrap; overflow-x: auto; margin-inline: -20px; padding: 2px 20px 6px; scrollbar-width: none; }
   .field-tabs::-webkit-scrollbar { display: none; }
-  .field-tab { scroll-snap-align: start; }
   .field-tab-panel { padding: 10px; }
 }
 .field-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }

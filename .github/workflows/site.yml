@@ -2,8 +2,7 @@
 # way to set up the watch app, so nothing reaches runner-pro.wwarby.com untested: GitHub Pages deploys from this
 # workflow (repository Settings > Pages > Source: GitHub Actions), never straight from the branch.
 #
-# Tests run on every push while the repository is public, where they're free. Deploying and checking the live site wait
-# for the repository variable SITE_LIVE: set it to true once the Pages source above is switched.
+# Everything here runs only while the repository is public, where it's free.
 name: Test and deploy
 
 on:
@@ -85,7 +84,7 @@ jobs:
 
   deploy:
     needs: [build, unit, browser]
-    if: vars.SITE_LIVE == 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && github.event_name != 'schedule'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && github.event_name != 'schedule'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -101,7 +100,7 @@ jobs:
   # The live site itself, after each deploy and once a day: a new visitor on a computer and on an iPhone
   live:
     needs: deploy
-    if: always() && vars.SITE_LIVE == 'true' && (needs.deploy.result == 'success' || github.event_name == 'schedule')
+    if: always() && !github.event.repository.private && (needs.deploy.result == 'success' || github.event_name == 'schedule')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

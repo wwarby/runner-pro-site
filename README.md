@@ -61,6 +61,6 @@ from the app are its own (only with the app checked out beside this repo, or `RU
 
 ## Deploying only what passes
 
-`.github/workflows/site.yml` builds the site and runs the tests above on that build for every push and pull request. To have it
-deploy too, so nothing untested goes live, set Settings > Pages > Source to "GitHub Actions" and set the repository variable
-`SITE_LIVE` to `true`. It then checks the live site after each deploy and every morning.
+`.github/workflows/site.yml` builds the site and runs the tests above on that build for every push and pull request. Pushes to
+`main` are deployed only if all of it passes (Settings > Pages > Source is "GitHub Actions", never a branch), and the live site
+is checked after each deploy and every morning.

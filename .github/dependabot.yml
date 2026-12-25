@@ -7,10 +7,3 @@ updates:
     groups:
       tests:
         patterns: ["*"]
-  - package-ecosystem: github-actions
-    directory: /
-    schedule:
-      interval: monthly
-    groups:
-      actions:
-        patterns: ["*"]

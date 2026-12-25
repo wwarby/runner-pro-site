@@ -59,8 +59,9 @@ Among the unit tests, `compatibility` holds that every code ever given out still
 (`fixtures/` freezes release 1), `claims` that the pages' words, icons and numbers are true, and `app-sync` that the files copied
 from the app are its own (only with the app checked out beside this repo, or `RUNNER_PRO` set to it).
 
-## Deploying only what passes
+## Publishing
 
-`.github/workflows/site.yml` builds the site and runs the tests above on that build for every push and pull request. Pushes to
-`main` are deployed only if all of it passes (Settings > Pages > Source is "GitHub Actions", never a branch), and the live site
-is checked after each deploy and every morning.
+GitHub Pages publishes `main` as soon as it's pushed (Settings > Pages > Source is "Deploy from a branch"), so run `npm test`
+here before every push. There is no test pipeline on GitHub, on purpose.
+
+After a push, `SITE_URL=https://runner-pro.wwarby.com/ npm run test:browser -- home setup` checks the live site.

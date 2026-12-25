@@ -39,11 +39,14 @@ npm ci                    # once, for the tests
 npx playwright install    # once: Chrome, Firefox and Safari's engine
 npm test                  # build, then everything below but speed
 npm run test:unit         # setup codes, layouts, runs, templates and the built pages: seconds
-npm run test:browser      # every page in every browser; add setup, or -- --project=iphone, for a part
+npm run test:browser      # the pages in real browsers; add setup, or -- --project=iphone, for a part
 npm run test:speed        # Lighthouse on every page; fails under 95 out of 100
 ```
 
-`playwright.config.js` lists the browsers and devices. One that isn't installed is left out with a warning. In `tests/browser/`:
+`playwright.config.js` says what runs where, never the same thing twice: Chrome all of it; Firefox and an iPhone what
+people do on the pages; desktop Safari what engines lay out or guard differently (screens, trouble, spacing, the keyboard).
+Add a browser or device only for a fault those can't show. A browser that isn't installed is left out with a warning. In
+`tests/browser/`:
 
 - `home`, `setup`, `help`: what people do on each page. `everything` presses every control there is.
 - `agrees`: after random presses and every field and place, the page shows just what the watch would make of its code; setups, links

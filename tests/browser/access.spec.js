@@ -2,10 +2,13 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, ready, setupOn, test } from './page.js';
 
+// The rules read the same page in any engine: one is enough for them. The keyboard does differ, and runs in Safari too
+const rules = browserName => test.skip(browserName !== 'chromium', 'checked in Chrome');
 const faultsOn = async page => (await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice']).analyze()).violations.map(v => `${v.id}: ${v.nodes.slice(0, 3).map(n => n.target.join(' ')).join(', ')}`);
 
 for (const [name, path] of [['home', './'], ['setup', 'setup/'], ['help', 'help/'], ['missing', '404.html']]) {
-  test(`${name} has no accessibility faults`, async ({ page }) => {
+  test(`${name} has no accessibility faults`, async ({ page, browserName }) => {
+    rules(browserName);
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto(path);
     if (name === 'home' || name === 'setup') await ready(page);
@@ -14,7 +17,8 @@ for (const [name, path] of [['home', './'], ['setup', 'setup/'], ['help', 'help/
   });
 }
 
-test('choosing a field has no accessibility faults', async ({ page }) => {
+test('choosing a field has no accessibility faults', async ({ page, browserName }) => {
+  rules(browserName);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('setup/');
   await ready(page);

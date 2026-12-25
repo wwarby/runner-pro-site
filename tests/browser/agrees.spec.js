@@ -115,8 +115,7 @@ test('on a phone the watch stays in view and leaves room for the settings', asyn
 });
 
 for (let seed = 1; seed <= 6; seed++) {
-  test(`pressing things at random never leaves the page and the code apart, walk ${seed}`, async ({ setup, page }, { project }) => {
-    test.skip(seed > 2 && project.name !== 'chrome', 'two walks are enough for the other browsers');
+  test(`pressing things at random never leaves the page and the code apart, walk ${seed}`, async ({ setup, page }) => {
     test.setTimeout(240_000);
     const next = random(seed * 101);
     await setup.open(`setup/#c=${S.codeOf(setups(seed, 1)[0])}`);
@@ -176,8 +175,7 @@ test('every field can be picked, and the watch shows that field', async ({ setup
 });
 
 for (const layout of Object.values(S.LAYOUTS)) {
-  test(`every place on ${layout.key} takes its own field`, async ({ setup, page }, { project }) => {
-    test.skip(project.name !== 'chrome', 'one browser is enough to show every place takes its field');
+  test(`every place on ${layout.key} takes its own field`, async ({ setup, page }) => {
     await setup.open(`setup/#layout-${layout.key.toLowerCase().replaceAll('_', '-')}`);
     const fields = Object.keys(S.FIELDS), graphs = Object.keys(S.GRAPHS);
     const wanted = [...layout.kinds].map((kind, i) => (kind === 'g' ? graphs[i % graphs.length] : fields[(i * 7 + 3) % fields.length]));

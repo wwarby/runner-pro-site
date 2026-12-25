@@ -3,17 +3,18 @@
 import { existsSync } from 'node:fs';
 import { chromium, defineConfig, devices, firefox, webkit } from 'playwright/test';
 
-const PORT = 4173, everywhere = ['home', 'setup', 'agrees', 'help', 'screens', 'trouble', 'everything', 'spacing', 'access'], quick = ['home', 'setup', 'agrees', 'help', 'access'];
+// Never the same thing twice: each file runs where it can fail differently. Chrome runs all of it. What people do on
+// the pages also runs in Firefox and on an iPhone (another engine, and touch). Desktop Safari has what engines lay out or
+// guard differently (screens, trouble, spacing, the keyboard). Screen sizes are screens.spec.js's job, so there is no
+// device per size, and what the page works out rather than draws (agrees: every code, field and saved setup) needs one
+// browser. Add a browser or device only for a fault these can't show.
+const PORT = 4173, pages = ['home', 'setup', 'help'];
 const only = names => new RegExp(`/(${names.join('|')})\\.spec\\.js$`);
 const all = [
-  { name: 'chrome', use: devices['Desktop Chrome'], testMatch: only([...everywhere, 'speed']) },
-  { name: 'firefox', use: devices['Desktop Firefox'], testMatch: only(everywhere) },
-  { name: 'safari', use: devices['Desktop Safari'], testMatch: only(everywhere) },
-  { name: 'android', use: devices['Pixel 7'], testMatch: only(quick) },
-  { name: 'iphone', use: devices['iPhone 15'], testMatch: only([...quick, 'trouble']) },
-  { name: 'iphone-se', use: devices['iPhone SE'], testMatch: only(quick) },
-  { name: 'ipad', use: devices['iPad (gen 7)'], testMatch: only(quick) },
-  { name: 'ipad-landscape', use: devices['iPad (gen 7) landscape'], testMatch: only(quick) },
+  { name: 'chrome', use: devices['Desktop Chrome'], testMatch: only([...pages, 'screens', 'trouble', 'access', 'agrees', 'everything', 'spacing', 'speed']) },
+  { name: 'firefox', use: devices['Desktop Firefox'], testMatch: only([...pages, 'screens']) },
+  { name: 'safari', use: devices['Desktop Safari'], testMatch: only(['screens', 'trouble', 'spacing', 'access']) },
+  { name: 'iphone', use: devices['iPhone 15'], testMatch: only(pages) },
 ];
 
 // A computer without one of the browsers tests with the others, and says so. With none, it fails rather than pass by testing nothing.
@@ -28,6 +29,7 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: true,
   retries: process.env.CI ? 2 : 0,      // GitHub's machines are slow and shared: a test that passes on a second go is listed as flaky
+  workers: process.env.CI ? '100%' : undefined,      // a release has the machine to itself
   timeout: 90_000,
   expect: { timeout: 10_000 },
   reporter: [['list', { printSteps: false }]],

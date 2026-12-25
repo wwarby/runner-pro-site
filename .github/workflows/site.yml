@@ -33,7 +33,9 @@ jobs:
       - uses: actions/jekyll-build-pages@v1
       - run: npm run test:unit
       - run: npx playwright install --with-deps chromium firefox webkit
-      - run: npm run test:browser
+      - run: npm run test:browser -- --grep-invert "speed\.spec"
+      # Timings are only true with the machine to themselves
+      - run: npm run test:browser -- speed --workers=1
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

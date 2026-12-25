@@ -61,7 +61,13 @@ from the app are its own (only with the app checked out beside this repo, or `RU
 
 ## Publishing
 
-GitHub Pages publishes `main` as soon as it's pushed (Settings > Pages > Source is "Deploy from a branch"), so run `npm test`
-here before every push. There is no test pipeline on GitHub, on purpose.
+Pushing or merging to `main` publishes nothing and runs nothing on GitHub. Run `npm test` here before pushing. To release what's
+on `main`:
 
-After a push, `SITE_URL=https://runner-pro.wwarby.com/ npm run test:browser -- home setup` checks the live site.
+```sh
+gh api -X POST repos/wwarby/runner-pro-site/actions/workflows/site.yml/dispatches -f ref=main
+```
+
+or Actions > Release > Run workflow on GitHub. `.github/workflows/site.yml` then builds the site, runs the tests on that build,
+publishes it only if they all pass, and checks the live site. Settings > Pages > Source must stay "GitHub Actions": from a
+branch, every push would go live untested.

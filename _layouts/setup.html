@@ -1,0 +1,62 @@
+---
+layout: default
+script: designer
+modules: [setup, templates, run, layout, watch, icons, catalogue, setup-code, later, watches, qrcode, text]
+---
+{%- assign t = site.data.i18n[page.lang].setup -%}{%- assign h = site.data.i18n[page.lang].help -%}
+{%- capture stroke %}viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"{% endcapture -%}
+<main id="content" class="wrap setup-main">
+<div class="page-head setup-head"><h1>{{ t.h1 }}</h1><p>{{ t.intro }}</p><noscript><p>{{ t.noscript }}</p></noscript></div>
+<div class="composer">
+<div class="preview">
+<div class="screen-tabs" id="screens" role="group" aria-label="{{ t.screens_label }}"></div>
+<div class="slot-map" id="slot-map">
+<div class="map-side left" id="map-left"></div>
+<div class="preview-glow"><div class="watch" id="case"><div id="watch"></div></div></div>
+<div class="map-side right" id="map-right"></div>
+<svg class="map-lines" id="map-lines" aria-hidden="true"></svg>
+</div>
+<div class="tools">
+<select id="run" aria-label="{{ t.sample }}"></select>
+<button type="button" id="play" aria-pressed="false"><svg {{ stroke }}><path d="M7 4.5v15l12-7.5z"/></svg><span>{{ t.play }}</span></button>
+<button type="button" id="shake" aria-pressed="false"><svg {{ stroke }}><path d="M3 12h3l3-8 6 16 3-8h3"/></svg><span>{{ t.shake }}</span></button>
+<button type="button" id="actual" aria-pressed="false"><svg {{ stroke }}><path d="M3 8h18v8H3zM7 8v3M11 8v4M15 8v3M19 8v4"/></svg><span>{{ t.actual }}</span></button>
+<button type="button" id="undo"><svg {{ stroke }}><path d="M9 6 4 11l5 5M4 11h10a6 6 0 0 1 0 12h-2" transform="translate(0 -2)"/></svg><span>{{ t.undo }}</span></button>
+</div>
+<div class="sizer" id="sizer" hidden><label for="pixels" id="size-help"></label><input type="range" id="pixels" min="2" max="9" step="0.01"></div>
+<p class="hint" id="read"></p>
+<div class="quick-code"><div class="text"><span class="label">{{ t.code_h }}</span><code id="quick-code"></code></div>
+<button class="button primary small" id="quick-copy" type="button">{{ t.copy }}</button>
+<button class="button ghost small" id="quick-send" type="button">{{ t.phone }}</button>
+<button class="button primary small" id="quick-next" type="button">{{ t.use_code }}</button></div>
+<p class="soon-note">{{ t.coming }}</p>
+</div>
+
+<div class="side">
+<div class="panels" aria-label="{{ t.panel_label }}">
+<section class="panel"><h2><span class="num"></span><span>{{ t.steps.template }}</span></h2><div class="scroller" id="groups" role="group" aria-label="{{ t.groups_label }}"></div><div class="tiles" id="templates" role="group" aria-label="{{ t.templates_label }}"></div></section>
+<section class="panel"><h2><span class="num"></span><span>{{ t.steps.watch }}</span></h2><select id="device" aria-label="{{ t.steps.watch }}"></select><p class="note" id="device-note"></p></section>
+<section class="panel"><h2><span class="num"></span><span>{{ t.steps.layout }}</span></h2><div id="layout"></div></section>
+<section class="panel fields-panel"><h2><span class="num"></span><span>{{ t.steps.fields }}</span></h2><div class="slot-list" id="slots"></div></section>
+<section class="panel" id="look-panel"><h2><span class="num"></span><span>{{ t.steps.look }}<span class="sub">{{ t.steps.look_sub }}</span></span></h2><div id="look"></div></section>
+<section class="panel"><h2><span class="num"></span><span>{{ t.steps.ring }}<span class="sub">{{ t.steps.ring_sub }}</span></span></h2><div id="ring"></div></section>
+<details class="panel fold"><summary><h2><span class="num"></span><span>{{ t.steps.change }}<span class="sub">{{ t.steps.change_sub }}</span></span></h2></summary><div class="body" id="change"></div></details>
+<details class="panel fold"><summary><h2><span class="num"></span><span>{{ t.steps.fine }}<span class="sub">{{ t.steps.fine_sub }}</span></span></h2></summary><div class="body" id="fine"></div></details>
+<section class="panel" id="code-panel"><h2><span class="num"></span><span>{{ t.code_h }}</span></h2>
+<div class="code-box" id="code"></div><p class="length" id="length"></p>
+<div class="code-actions"><button class="button primary small" id="copy" type="button">{{ t.copy }}</button><button class="button ghost small" id="copy-link" type="button">{{ t.copy_link }}</button></div>
+<div class="send-phone" id="send-phone"><div class="qr" id="qr"></div><div><h3>{{ t.phone_h }}</h3><p>{{ t.phone_text }}</p></div></div>
+<ol class="steps apply-steps">{% for step in h.code_steps %}{% unless forloop.first %}<li><div><span>{{ step }}</span></div></li>{% endunless %}{% endfor %}</ol>
+<p class="note">{{ t.coming }} <a href="../help/">{{ t.how_help }}</a></p></section>
+<section class="panel"><h2>{{ t.open_h }}</h2><p class="intro">{{ t.open_text }}</p><form class="import-row" id="open-form"><input type="text" id="open-text" aria-label="{{ t.open_label }}" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="button ghost small">{{ t.open_do }}</button></form></section>
+</div>
+<section class="picker" id="picker" aria-labelledby="picker-title" hidden>
+<header><div class="picker-top"><div class="picker-where"><span class="count" id="picker-count"></span><h2 class="title" id="picker-title"></h2></div>
+<div class="picker-nav"><button class="icon-button" type="button" data-do="step" data-v="-1" aria-label="{{ t.previous }}"><svg {{ stroke }}><path d="m15 6-6 6 6 6"/></svg></button><button class="icon-button" type="button" data-do="step" data-v="1" aria-label="{{ t.next }}"><svg {{ stroke }}><path d="m9 6 6 6-6 6"/></svg></button><button class="icon-button" type="button" data-do="done" data-v="" aria-label="{{ t.close }}"><svg {{ stroke }}><path d="M6 6l12 12M18 6 6 18"/></svg></button></div></div>
+<div class="picker-tabs" id="picker-tabs"></div></header>
+<div class="picker-body" id="picker-body"></div>
+</section>
+</div>
+</div>
+</main>
+<div class="toast" id="say" role="status"></div>

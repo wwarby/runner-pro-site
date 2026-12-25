@@ -1,0 +1,622 @@
+# Nederlands, from en.yml: see Languages in the README
+common:
+  app: Runner Pro
+  skip: Ga naar de inhoud
+  menu_label: Hoofdmenu
+  menu_open: Menu
+  brand: Runner
+  brand_pro: Pro
+  nav:
+    more: Functies
+    fields: Velden
+    layouts: Indelingen
+    help: Hulp
+    setup: Ontwerp je schermen
+    setup_short: Ontwerpen
+    language: Taal
+  coming: Binnenkort in de Connect IQ Store
+  sharing_picture: Een Garmin-horloge met tempo, afstand, tijd, hartslag en cadans, naast de woorden “Your run. Your screens.”
+  footer_label: Voettekst
+  languages_label: Talen
+  footer_by: door
+  footer_walker: Walker Pro, voor wandelaars
+  footer_garmin: Runner Pro is niet gemaakt of goedgekeurd door Garmin. Garmin, Connect IQ, fēnix, Forerunner, epix, Venu en Body Battery zijn handelsmerken van Garmin Ltd. of haar dochterondernemingen.
+home:
+  title: "Runner Pro: dataveld voor hardlopen op Garmin-horloges"
+  description: Eén Garmin-dataveld, elk hardloopscherm. 94 velden, 16 indelingen, live grafieken, ringen en zonekleuren. Ontwerp online en zet het op je horloge.
+  eyebrow: Garmin-dataveld · Voor elke soort run
+  h1: Jouw run.
+  h1_glow: Jouw schermen.
+  intro: Runner Pro maakt van één Garmin-dataveld elk hardloopscherm dat je maar kunt bedenken. Grote, duidelijke cijfers die zelf van kleur veranderen, grafieken die onderweg groeien en tot zes schermen die vanzelf wisselen.
+  start: Ontwerp je schermen
+  picture: Een hardloper met een hoofdlamp op een bergkam bij het eerste licht, met mistige blauwe heuvels erachter
+  facts:
+    fields: velden
+    layouts: indelingen
+    screens: schermen in één
+    watches: Garmin-horloges
+  pitch:
+    eyebrow: Geen gepriegel in horlogemenu’s
+    h2: Ontwerp je schermen in de browser.
+    text: De instelschermen van Garmin zijn hier niet voor gemaakt. Hier tik je op het getal dat je wilt veranderen en zie je het meteen, op een tekening van je eigen horloge.
+    cta: Open de ontwerptool
+  steps:
+    - title: Begin met een sjabloon
+      text: Kies het soort run en daarna het sjabloon dat het best bij je past.
+    - title: Tik op een getal om het te wijzigen
+      text: Elk veld, op elke plek, op maximaal zes schermen.
+    - title: Plak je code op je telefoon
+      text: Je hele ontwerp is één kort stukje tekst. Runner Pro leest het en de schermen staan op je horloge.
+  templates:
+    eyebrow: Sjablonen
+    h2: Wat ga je vandaag lopen?
+    text: "{templates} kant-en-klare ontwerpen, van twee enorme getallen tot alles tegelijk. Gebruik er een zoals het is, of open het en verander wat je wilt."
+  more:
+    eyebrow: Meer dan cijfers
+    h2: Zie hoe het gaat zonder iets te lezen.
+    text: Ringen, balken en kleur doen het werk, vanuit je ooghoek.
+    cards:
+      - title: Ringen langs de rand
+        text: Hartslagzones, tempo, cadans, afstand of trainingsstappen rondom. Of splits de ring in tweeën, met aan elke kant iets anders.
+      - title: Hele vakken die oplichten
+        text: Het vak achter een getal krijgt de kleur van je zone, zodat je het vanuit je ooghoek weet.
+      - title: Schermen die zelf wisselen
+        text: Op een timer, aan het eind van een ronde of als de weg omhooggaat. Onderweg hoef je geen knop in te drukken.
+      - title: Donker of daglicht
+        text: Zwart op wit voor felle zon, wit op zwart voor de rest, en kleuren die ook bij kleurenblindheid uit elkaar te houden zijn.
+  colour:
+    h2: Kleur die iets zegt.
+    text: Hartslag, tempo, cadans, vermogen, helling en meer kleuren vanzelf mee. Verschuif de regelaar en kies hoe opvallend het mag zijn.
+    label: Hartslag
+    ways:
+      gauge: Metertje
+      number: Gekleurd getal
+      box: Heel vak
+      "off": Geen kleur
+  graphs:
+    eyebrow: Grafieken
+    h2: Zes grafieken, getekend terwijl je loopt.
+    text: Elke grafiek begint bij de startstreep en groeit mee met je run, gekleurd naar inspanning.
+    names:
+      GRAPH_ELEVATION: Hoogte
+      GRAPH_HEART: Hartslag
+      GRAPH_SPLITS: Splittijden
+      GRAPH_PACE: Tempo
+      GRAPH_CADENCE: Cadans
+      GRAPH_ZONES: Tijd in zones
+    each:
+      GRAPH_ELEVATION: De heuvels tot nu toe, gekleurd naar hoe steil ze waren
+      GRAPH_HEART: Je hartslag, gekleurd per zone
+      GRAPH_SPLITS: Een staaf voor elke km of mijl, hoger als je sneller was
+      GRAPH_PACE: Tempo in korte stukken, voor intervallen en versnellingen
+      GRAPH_CADENCE: Elke meting als stip, in de cadanskleuren van Garmin
+      GRAPH_ZONES: Minuten in elke hartslagzone
+  scrub:
+    eyebrow: Probeer het
+    h2: Sleep door een run.
+    text: Dit is een verzonnen run, uitgerekend zoals je horloge dat zou doen. Grafieken groeien, ringen lopen vol en getallen verkleuren als het ertoe doet.
+    label: Moment in de run
+    value: "{distance} in {time}"
+  fields:
+    eyebrow: Velden
+    h2: Elk getal dat een hardloper kan wensen.
+    text: Elk heeft een eigen icoon en je kunt ze allemaal op elke plek zetten.
+  layouts:
+    eyebrow: Indelingen
+    h2: Van twee enorme getallen tot negen.
+    text: De maten worden in millimeters berekend voor jouw horloge, zodat de cijfers zo groot mogelijk zijn. Tik op een indeling om ermee te beginnen.
+  details:
+    eyebrow: Details
+    h2: Kleine dingen, goed gedaan.
+    cards:
+      - title: Niets raakt elkaar
+        text: Tekst, iconen en ringen houden in elke indeling afstand. Wordt een getal lang, dan maakt het woord of metertje plaats.
+      - title: Rustig tempo
+        text: Tempo, hartslag en cadans gemiddeld over zoveel seconden als je wilt, zodat de getallen niet meer alle kanten op springen.
+      - title: Je eigen zones
+        text: De hartslagkleuren gebruiken de zones die al op je horloge staan. Liever anders? Pas elke grens aan.
+      - title: Rondes die kloppen
+        text: Druk bij een markering op de rondeknop en Runner Pro kan de afstand naar de dichtstbijzijnde km of mijl zetten.
+      - title: Eindtijden
+        text: Zie wanneer je op je huidige tempo klaar bent met 5K, 10K, een halve marathon en meer.
+      - title: Codes die blijven werken
+        text: Een instelcode opent in elke versie van Runner Pro, ouder of nieuwer, dus je kunt ze bewaren en delen.
+  faq:
+    eyebrow: Vragen
+    h2: Goed om te weten.
+    items:
+      - q: Kan ik het nu al gebruiken?
+        a: De ontwerptool wel. Runner Pro zelf komt binnenkort in de Connect IQ Store. De codes die je nu maakt, werken als het zover is.
+      - q: Hoe toont één dataveld een heel scherm?
+        a: Je voegt een scherm toe met Garmins indeling met één veld en zet Runner Pro erin. Het tekent alles binnen die ruimte.
+      - q: Kilometers of mijlen?
+        a: Allebei kan. Runner Pro volgt de eenheden van je horloge, of je kiest zelf.
+      - q: Heb ik een account nodig?
+        a: Nee, en er zijn geen advertenties. Je ontwerpen blijven in je browser en in de codes die je kopieert.
+  watches_q: Op welke horloges werkt het?
+  watches_a: Op 86 Garmin-horloges, van de fēnix 6 Pro en Forerunner 255 tot de nieuwste modellen.
+  end:
+    h2: Maak je schermen nog vóór de release.
+    text: De ontwerptool werkt al. Bouw nu je schermen en bewaar de code.
+help:
+  title: "Runner Pro hulp: je Garmin-dataveld voor hardlopen instellen"
+  description: Zo voeg je het dataveld Runner Pro toe aan een run op je Garmin-horloge, plak je een instelcode en wissel je van scherm. Plus antwoorden op veel vragen.
+  h1: Hulp
+  intro: Zo zet je Runner Pro op je horloge en laat je het eruitzien zoals jij wilt.
+  coming: Runner Pro komt binnenkort in de Connect IQ Store. Je kunt je schermen nu al ontwerpen. De stappen hieronder zijn voor als het zover is.
+  code_h2: Zet je ontwerp op het horloge
+  code_steps:
+    - Ontwerp je schermen en druk op Code kopiëren.
+    - Open op je telefoon de Connect IQ Store-app en kies Mijn apparaat, dan Runner Pro, dan Instellingen.
+    - Plak de code in het vak “Setup code”, in plaats van de oude, en sla op.
+    - Je nieuwe schermen staan klaar als je de volgende keer een run opent. Op een computer ontworpen? Gebruik Naar telefoon om daar dezelfde pagina te openen.
+  add_h2: Voeg het toe aan je run
+  add_steps:
+    - Open op het horloge de instellingen van de activiteit Hardlopen en kies Gegevensschermen.
+    - Voeg een scherm toe of wijzig er een, en kies de indeling met één veld.
+    - Kies voor dat veld Connect IQ en dan Runner Pro.
+    - Druk op start en ga lopen. Gebruik de indeling met één veld, zodat Runner Pro het hele scherm krijgt.
+  add_note: De namen van deze menu’s verschillen iets per horloge.
+  faq_h2: Vragen
+  faq:
+    - q: Hoe zie ik mijn andere schermen?
+      a: Ze wisselen vanzelf, elke 10 seconden tenzij je een andere tijd kiest. Je kunt ook een scherm kiezen dat verschijnt na een ronde of tijdens het klimmen. Op sommige horloges met touchscreen tik je voor het volgende.
+    - q: Blijft mijn code werken?
+      a: Ja. Een code opent in elke versie van Runner Pro en van deze site, ouder of nieuwer. Komt een oudere app iets tegen wat hij niet kent, dan toont hij al het andere en meldt hij dat er een update is.
+    - q: Waar komen de hartslagzones vandaan?
+      a: Van je horloge. Het voorbeeld hier gebruikt verzonnen zones. Stel je in de ontwerptool eigen grenzen in, dan worden die gebruikt.
+    - q: Waarmee wordt het tempo vergeleken?
+      a: Met je gemiddelde tot nu toe, of met een doeltempo als je dat instelt. Bij vermogen werkt het net zo.
+    - q: Waarom staan er twee streepjes in een veld?
+      a: Het horloge heeft er geen meting voor. Voor vermogen is een horloge of sensor nodig die het meet, het weer komt van je telefoon en routevelden hebben een route nodig.
+    - q: Waarom is een woord of metertje verdwenen?
+      a: De cijfers gaan voor. Is een scherm te vol, dan laat Runner Pro eerst het metertje weg en vervangt het daarna het woord door een icoon, zodat de getallen leesbaar blijven.
+    - q: Mijn horloge heeft een vierkant scherm. Werkt het?
+      a: Ja, op de Venu Sq 2 en Venu X1. Het voorbeeld hier tekent alleen ronde horloges, en op het jouwe wordt de ring een strook langs de bovenkant.
+    - q: Wat weet Runner Pro van mij?
+      a: Niets. De ontwerptool draait in je browser en je ontwerpen worden alleen daar bewaard.
+setup:
+  title: Ontwerp je Garmin-hardloopschermen | Runner Pro
+  app_name: Runner Pro ontwerptool
+  description: Ontwerp gratis in je browser hardloopschermen voor je Garmin-horloge. Begin met een sjabloon, tik op het horloge om te wijzigen en kopieer je instelcode.
+  h1: Ontwerp je schermen
+  intro: Tik op een getal op het horloge om het te wijzigen. Ziet het er goed uit? Plak dan je code in de instellingen van Runner Pro op je telefoon.
+  coming: De app komt eraan. Bewaar je code voor als het zover is.
+  noscript: De ontwerptool heeft JavaScript nodig.
+  groups_label: Soort run
+  templates_label: Sjablonen
+  screens_label: Je schermen
+  panel_label: Instellingen
+  groups:
+    everyday: Dagelijks
+    easy: Rustige run
+    long: Duurloop
+    progression: Opbouwloop
+    tempo: Tempo
+    intervals: Intervallen
+    hills: Heuvels en trails
+    treadmill: Loopband
+    form: Techniek en vermogen
+  templates:
+    everyday: Dagelijks
+    everyday-simple: Lekker simpel
+    everyday-seven: Zeven in één blik
+    everyday-sun: Felle zon
+    everyday-weather: Oog op het weer
+    everyday-everything: Geef me alles
+    easy-simple: Lekker simpel
+    easy-zone: Blijf in je zone
+    easy-time: Alleen de tijd
+    long-simple: Lekker simpel
+    long-pace: Focus op tempo
+    long-heart: Focus op hartslag
+    long-finish: Wanneer ben ik er?
+    long-dark: Voor donker thuis
+    long-everything: Geef me alles
+    progression-simple: Lekker simpel
+    progression-splits: Steeds sneller
+    tempo-hold: Houd je tempo
+    tempo-power: Tempo en vermogen
+    tempo-rings: Hart- en temporing
+    intervals-workout: Volg de training
+    intervals-simple: Lekker simpel
+    intervals-track: Baanrondes
+    intervals-walk: Lopen en wandelen
+    hills-climb: Klimscherm
+    hills-route: Volg een route
+    hills-everything: Geef me alles
+    treadmill-simple: Lekker simpel
+    treadmill-pass: Tijd doden
+    form-cadence: Cadans
+    form-power: Lopen op vermogen
+  runs:
+    easy: Rustige run
+    steady: Gelijkmatige run
+    fast: Snelle run
+    treadmill: Loopband
+    hills: Heuvelrun
+  steps:
+    template: Begin met een sjabloon
+    watch: Je horloge
+    layout: Indeling
+    fields: Velden
+    look: Stijl
+    look_sub: De standaard voor elk veld
+    ring: Ring en balk
+    ring_sub: Zie in één oogopslag hoe je run gaat
+    change: Meerdere schermen
+    change_sub: Wanneer ze wisselen, en in welke volgorde
+    fine: Verfijnen
+    fine_sub: Eenheden, afvlakken, witte achtergrond
+  device_note: Het scherm is {mm} mm breed.
+  places:
+    top: Boven
+    bottom: Onder
+    middle: Midden
+    row: Rij {number}
+    graph: Grafiek
+    left: links
+    centre: midden
+    right: rechts
+    both: "{down}, {across}"
+  one_screen: Eén scherm
+  own_short: Heeft een eigen stijl
+  field_of: "{number} van {count} · {where}"
+  tab_field: Veld
+  tab_style: Stijl
+  popular: Populair
+  previous: Vorig veld
+  next: Volgend veld
+  use_code: Gebruik deze code
+  default_is: "Standaard: {value}."
+  screen: Scherm {number}
+  screens:
+    other: "{count} schermen"
+    one: "{count} scherm"
+  add_screen: Scherm toevoegen
+  play: Afspelen
+  stop: Stop
+  shake: Schudden
+  still: Stilhouden
+  actual: Ware grootte
+  enlarged: Vergroot
+  undo: Ongedaan maken
+  size_help: Houd je horloge tegen het scherm en sleep tot de twee schermpjes even groot zijn. Dit scherm is {mm} mm breed.
+  sample: Voorbeeldrun
+  read: Het kleinste hoofdgetal is op dit horloge {mm} mm hoog, {verdict}.
+  verdicts:
+    any: goed leesbaar in elk tempo
+    most: prima voor de meeste runs
+    easy: beter geschikt voor rustige runs
+    hard: lastig te lezen onder het lopen
+  dropped: Sommige woorden of metertjes zijn weggelaten om de cijfers groot te houden.
+  change_place: "{name} wijzigen"
+  change_own: "{name} wijzigen (heeft een eigen stijl)"
+  graph_shows: Deze grafiek toont
+  numbers_only: Alleen cijfers
+  with_graph: Met een grafiek
+  graph_hint: Hoogte, hartslag, tempo, splittijden, cadans of tijd in zones.
+  defaults_all:
+    other: Wat je hier kiest, geldt voor elk veld op alle {count} schermen. Wil je één veld anders, tik er dan op op het horloge.
+    one: Wat je hier kiest, geldt voor elk veld op je scherm. Wil je één veld anders, tik er dan op op het horloge.
+  own_fields:
+    other: "{count} velden hebben een eigen stijl en veranderen niet mee"
+    one: 1 veld heeft een eigen stijl en verandert niet mee
+  on_screen: "{name}, scherm {number}"
+  match:
+    other: Zet ze allemaal terug op standaard
+    one: Zet het terug op standaard
+  looks:
+    colour: Kleur
+    words: Woorden
+    bold: Opvallend
+    icons: Iconen
+    daylight: Daglicht
+    plain: Sober
+  look_notes:
+    colour: Iconen, woorden en metertjes
+    words: Geen iconen
+    bold: Hele vakken verkleuren
+    icons: Grotere cijfers
+    daylight: Donker op wit
+    plain: Witte lijnen, geen kleur
+  beside_each: Naast elk getal
+  shows:
+    both: Beide
+    icon: Icoon
+    word: Woord
+    none: Niets
+  shows_default:
+    both: icoon en woord
+    icon: icoon
+    word: woord
+    none: niets
+  auto_as: Automatische kleur verschijnt als
+  autos:
+    gauge: Meter
+    number: Getal
+    box: Heel vak
+    "off": Uit
+  autos_default:
+    gauge: meter
+    number: getal
+    box: heel vak
+    "off": uit
+  lines_h: Lijnen tussen de vlakken
+  lines:
+    none: Geen
+    grey: Grijs
+    white: Wit
+    blue: Blauw
+  lines_light:
+    none: Geen
+    grey: Grijs
+    white: Zwart
+    blue: Blauw
+  lines_hint: Een lijn wordt weggelaten waar hij langs een gekleurd vak zou lopen.
+  fine_tune: Verfijnen
+  width_h: Lijndikte
+  widths:
+    thin: Dun
+    medium: Normaal
+    thick: Dik
+  light: Witte achtergrond
+  light_note: Voor felle zon
+  icon_colours: Gekleurde iconen
+  icon_colours_note: Zet uit voor iconen in één kleur
+  show_units: Eenheden tonen
+  show_units_note: km, m en W achter het getal
+  safe: Kleurenblindvriendelijke kleuren
+  safe_note: Rood en groen worden kleuren die goed uit elkaar te houden zijn
+  units_h: Afstand en tempo in
+  units:
+    watch: Als horloge
+    km: Kilometers
+    miles: Mijlen
+  smoothing_h: Afvlakken
+  smooth:
+    pace: Tempo
+    heart: Hartslag
+    cadence: Cadans
+  smooth_none: Uit
+  smooth_seconds: "{count} seconden"
+  correct: Rondeknop corrigeert de afstand
+  correct_note: Zet de afstand op de dichtstbijzijnde km of mijl als je bij een markering op de rondeknop drukt
+  ring_h: Ring langs de rand
+  ring_kinds:
+    none: Geen
+    one: Eén ring
+    two: Twee helften
+  ring_shows: De ring toont
+  ring_left: Linkerhelft toont
+  ring_right: Rechterhelft toont
+  thick: Dikke ring
+  thick_note: Beter te zien, kost een beetje ruimte
+  thick_no: Blijft dun bij acht of negen velden, zodat die genoeg ruimte hebben
+  bar_h: Balk door het midden
+  goals_h: Doelen
+  goal_distance: Afstand, km
+  goal_time: Tijd, minuten
+  goal_pace: Doeltempo per km of mijl, net wat je horloge gebruikt
+  goal_pace_empty: Je gemiddelde
+  goal_power: Doelvermogen in watt
+  every_h: Naar het volgende scherm na
+  never: Nooit
+  seconds: "{count} s"
+  tap: Tikken om te wisselen
+  tap_note: Op touchscreens die tikken doorgeven aan datavelden
+  jump_lap: Na een ronde 10 seconden naar
+  jump_climb: Tijdens het klimmen naar
+  jump_none: Niet verspringen
+  stop_averages: Gemiddelden als je stopt
+  stop_note: Tempo, hartslag, cadans en vermogen tonen hun gemiddelde tot je weer beweegt
+  earlier: Naar voren
+  later: Naar achteren
+  copy_screen: Kopiëren
+  remove: Verwijderen
+  follows: Dit veld volgt de standaard voor alle velden.
+  has_own: Dit veld heeft een eigen stijl.
+  reset: Standaard herstellen
+  change_defaults: Standaard wijzigen
+  draw: Grafiek
+  find: Zoek in alle {count} velden
+  find_label: Velden zoeken
+  find_none: Geen veld gevonden
+  beside_it: Ernaast
+  default: Standaard
+  colour_h: Kleur
+  automatic: Automatisch
+  more_colours: Meer kleuren
+  colour_name: Kleur {number}
+  colour_as: Kleur tonen als
+  graph_colour: Kleuren
+  colour_limits: Kleuren verfijnen
+  colour_from: "{colour} vanaf"
+  limits_note: Deze gelden voor elk veld met deze kleurregel.
+  limits_reset: Grenzen herstellen
+  colours:
+    white: Wit
+    grey: Grijs
+    blue: Blauw
+    green: Groen
+    yellow: Geel
+    orange: Oranje
+    red: Rood
+    deepred: Donkerrood
+    purple: Paars
+  rules:
+    heart: Slagen per minuut. Zolang je deze niet wijzigt, gebruikt het horloge je eigen hartslagzones.
+    cadence: Stappen per minuut, in de cadansbereiken die Garmin publiceert.
+    pace: Seconden langzamer (+) of sneller (−) dan je doeltempo, of dan je gemiddelde als je er geen hebt ingesteld.
+    power: Procent boven (+) of onder (−) je doelvermogen, of je gemiddelde als je er geen hebt ingesteld.
+    slope: Procent, vergelijkbaar met de klimkleuren van Garmin.
+    effect: De schaal van Garmin van 0 tot 5.
+    body: Van de 100.
+    charge: Procent.
+    warmth: Graden Celsius.
+    rain: Procent.
+    daylight: Minuten tot zonsondergang.
+  code_h: Je instelcode
+  code_length: "{count} van {most} tekens"
+  copy: Code kopiëren
+  copied: Gekopieerd
+  copy_failed: Kopiëren is niet gelukt. Selecteer de code en kopieer hem.
+  phone: Naar telefoon
+  phone_h: Op een computer gemaakt?
+  phone_text: Richt de camera van je telefoon hierop. Hetzelfde ontwerp opent daar, klaar om te kopiëren.
+  copy_link: Link kopiëren
+  open_h: Een instelcode openen
+  open_text: Plak een code of link om ermee verder te gaan. Je kunt dit ongedaan maken.
+  open_label: Instelcode of link
+  open_do: Openen
+  open_bad: Dat is geen volledige instelcode. Kopieer hem opnieuw, van RP tot het einde.
+  open_newer: Deze code is gemaakt met een nieuwere versie van deze pagina en een deel ervan kan hier niet worden getoond. Herlaad de pagina voor de nieuwste versie.
+  open_done: Ontwerp geopend.
+  close: Sluiten
+  how_help: Alle stappen, met hulp
+names:
+  groups:
+    Time and laps: Tijd en rondes
+    Distance: Afstand
+    Pace and speed: Tempo en snelheid
+    Goals and finish times: Doelen en eindtijden
+    Heart rate: Hartslag
+    Cadence and stride: Cadans en staplengte
+    Power: Vermogen
+    Effort: Inspanning
+    Hills: Heuvels
+    Navigation: Navigatie
+    Weather: Weer
+    Workout: Training
+    Watch: Horloge
+  fields:
+    CLOCK: Tijd van de dag
+    TIMER: Timer
+    ELAPSED: Verstreken tijd (inclusief pauzes)
+    MOVING_TIME: Tijd in beweging
+    STOPPED_TIME: Stilstandtijd
+    LAP_COUNT: Rondenummer
+    LAP_TIME: Rondetijd
+    LAST_LAP_TIME: Tijd vorige ronde
+    DISTANCE: Afstand
+    LAP_DISTANCE: Rondeafstand
+    LAST_LAP_DISTANCE: Afstand vorige ronde
+    PACE: Tempo
+    AVG_PACE: Gemiddeld tempo
+    LAP_PACE: Rondetempo
+    LAST_LAP_PACE: Tempo vorige ronde
+    ROLLING_PACE: Tempo over de laatste km of mijl
+    MOVING_PACE: Gemiddeld tempo in beweging
+    BEST_PACE: Beste tempo
+    GRADE_PACE: Hellinggecorrigeerd tempo
+    LAP_GRADE_PACE: Hellinggecorrigeerd rondetempo
+    SPEED: Snelheid
+    AVG_SPEED: Gemiddelde snelheid
+    LAP_SPEED: Rondesnelheid
+    MAX_SPEED: Maximale snelheid
+    TO_GO: Resterende afstand tot je afstandsdoel
+    AHEAD_TIME: Tijd voor of achter op je doeltempo
+    AHEAD_DISTANCE: Afstand voor of achter op je doeltempo
+    FINISH_5K: Tijd op 5K
+    FINISH_5M: Tijd op 5 mijl
+    FINISH_10K: Tijd op 10K
+    FINISH_15K: Tijd op 15K
+    FINISH_10M: Tijd op 10 mijl
+    FINISH_HALF: Tijd halve marathon
+    FINISH_30K: Tijd op 30K
+    FINISH_MARATHON: Tijd marathon
+    FINISH_50K: Tijd op 50K
+    FINISH_50M: Tijd op 50 mijl
+    FINISH_100K: Tijd op 100K
+    HEART_RATE: Hartslag
+    HR_ZONE: Hartslagzone (4.3 is op een derde van zone 4)
+    HR_PERCENT_MAX: Hartslag, % van maximum
+    HR_PERCENT_RESERVE: Hartslag, % van reserve
+    AVG_HR: Gemiddelde hartslag
+    MAX_HR: Maximale hartslag
+    LAP_HR: Gemiddelde hartslag ronde
+    LAST_LAP_HR: Gemiddelde hartslag vorige ronde
+    TIME_IN_ZONE: Tijd in deze hartslagzone
+    BEATS_PER_UNIT: Hartslagen per km of mijl
+    CADENCE: Cadans
+    AVG_CADENCE: Gemiddelde cadans
+    LAP_CADENCE: Gemiddelde cadans ronde
+    MAX_CADENCE: Maximale cadans
+    STRIDE: Staplengte
+    POWER: Vermogen
+    POWER_3S: Vermogen, gemiddeld over 3 seconden
+    POWER_10S: Vermogen, gemiddeld over 10 seconden
+    POWER_30S: Vermogen, gemiddeld over 30 seconden
+    AVG_POWER: Gemiddeld vermogen
+    LAP_POWER: Gemiddeld vermogen ronde
+    LAST_LAP_POWER: Gemiddeld vermogen vorige ronde
+    MAX_POWER: Maximaal vermogen
+    POWER_PER_KG: Vermogen per kg lichaamsgewicht
+    CALORIES: Calorieën
+    CALORIES_PER_HOUR: Calorieën per uur
+    TRAINING_EFFECT: Aerobe Training Effect
+    BODY_BATTERY: Body Battery
+    RESPIRATION: Ademhalingen per minuut
+    ELEVATION: Hoogte
+    ASCENT: Totale stijging
+    DESCENT: Totale daling
+    LAP_ASCENT: Stijging ronde
+    LAP_DESCENT: Daling ronde
+    GRADE: Hellingsgraad (%)
+    VERTICAL_SPEED: Klimsnelheid, per uur
+    MAX_ELEVATION: Hoogste punt
+    DIST_TO_DEST: Afstand tot het einde van je route
+    DIST_TO_NEXT: Afstand tot het volgende routepunt
+    TIME_TO_DEST: Tijd tot het einde van je route
+    ETA_DEST: Tijdstip waarop je het einde bereikt
+    OFF_COURSE: Afstand van de route
+    HEADING: Kompasrichting
+    DIST_FROM_START: Afstand terug naar de start, hemelsbreed
+    DIR_TO_START: Richting van de start
+    WEATHER_TEMP: Temperatuur (via je telefoon)
+    CONDITIONS: Weer (via je telefoon)
+    WIND: Windsnelheid en -richting (via je telefoon)
+    RAIN_CHANCE: Kans op regen (via je telefoon)
+    RAIN_AHEAD: Uren tot er waarschijnlijk regen komt (via je telefoon)
+    SUN_NEXT: Volgende zonsopkomst of -ondergang
+    DAYLIGHT_LEFT: Resterend daglicht
+    WORKOUT_STEP: Trainingsstap en herhaling
+    STEP_LEFT: Resterende tijd of afstand in deze stap
+    BATTERY: Batterij
+    GPS: GPS-signaal
+  layouts:
+    TWO: Twee
+    THREE: Drie
+    HERO: Eén groot, twee klein
+    FOUR: Vier
+    SQUARE: Vier in een vierkant
+    FIVE: Vijf
+    FIVE_TOP: Vijf, één bovenaan
+    SIX: Zes
+    PAIRS: Drie paren
+    SEVEN: Zeven
+    SEVEN_ACROSS: Zeven, drie naast elkaar
+    EIGHT: Acht
+    NINE: Negen
+    THREE_GRAPH: Drie en een grafiek
+    FOUR_GRAPH: Vier en een grafiek
+    SIX_GRAPH: Zes en een grafiek
+  graphs:
+    GRAPH_ELEVATION: Hoogte, gekleurd naar helling
+    GRAPH_HEART: Hartslag, gekleurd per zone
+    GRAPH_PACE: Tempo, een staaf per 200 m of achtste mijl
+    GRAPH_SPLITS: Tempo, een staaf per km of mijl
+    GRAPH_CADENCE: Cadans
+    GRAPH_ZONES: Tijd in elke hartslagzone
+  rings:
+    NOTHING: Niets
+    HEART: Hartslagzones
+    CADENCE: Cadans
+    PACE: Tempo tegenover je doel
+    SLOPE: Helling
+    DISTANCE: Afstandsdoel
+    TIME: Tijdsdoel
+    LAP: Deze km of mijl
+    STEP: Trainingsstap
+    ZONES: Tijd in elke hartslagzone
+    CHARGE: Batterij van het horloge

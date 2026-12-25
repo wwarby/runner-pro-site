@@ -1,0 +1,626 @@
+# עברית, from en.yml: see Languages in the README
+common:
+  app: Runner Pro
+  skip: דילוג לתוכן
+  menu_label: ראשי
+  menu_open: תפריט
+  brand: Runner
+  brand_pro: Pro
+  nav:
+    more: תכונות
+    fields: שדות
+    layouts: פריסות
+    help: עזרה
+    setup: עיצוב המסכים
+    setup_short: עיצוב
+    language: שפה
+  coming: בקרוב ב-Connect IQ Store
+  sharing_picture: שעון Garmin שמציג קצב, מרחק, זמן, דופק וקדנס, לצד המילים “Your run. Your screens.”
+  footer_label: כותרת תחתונה
+  languages_label: שפות
+  footer_by: מאת
+  footer_walker: Walker Pro, להולכים
+  footer_garmin: Runner Pro אינו מוצר של Garmin ואינו מאושר על ידה. Garmin, Connect IQ, fēnix, Forerunner, epix, Venu ו-Body Battery הם סימנים מסחריים של Garmin Ltd. או של חברות הבת שלה.
+home:
+  title: "Runner Pro: שדה נתונים לרצים בשעוני Garmin"
+  description: שדה נתונים אחד ל-Garmin, כל מסך ריצה. 94 שדות, 16 פריסות, גרפים חיים, טבעות וצבעי אזורים. מעצבים בדפדפן ומעתיקים לשעון.
+  eyebrow: שדה נתונים ל-Garmin · לכל סוג של ריצה
+  h1: הריצה שלכם.
+  h1_glow: המסכים שלכם.
+  intro: Runner Pro הופך שדה נתונים אחד של Garmin לכל מסך ריצה שאפשר לדמיין. מספרים גדולים וברורים שנצבעים לבד, גרפים שגדלים תוך כדי ריצה, ועד שישה מסכים שמתחלפים מעצמם.
+  start: עיצוב המסכים
+  picture: רץ עם פנס ראש על רכס באור ראשון, ומאחוריו גבעות כחולות באובך
+  facts:
+    fields: שדות
+    layouts: פריסות
+    screens: מסכים בשדה אחד
+    watches: שעוני Garmin
+  pitch:
+    eyebrow: בלי להסתבך בתפריטי השעון
+    h2: מעצבים את המסכים בדפדפן.
+    text: מסכי ההגדרות של Garmin לא נבנו לזה. כאן מקישים על המספר שרוצים לשנות ורואים את התוצאה מיד, על ציור של השעון שלכם.
+    cta: לכלי העיצוב
+  steps:
+    - title: מתחילים מתבנית
+      text: בוחרים את סוג הריצה, ואז את התבנית שהכי מתאימה לכם.
+    - title: מקישים על מספר כדי לשנות
+      text: כל שדה, בכל מקום, בעד שישה מסכים.
+    - title: מדביקים את הקוד בטלפון
+      text: כל העיצוב הוא טקסט קצר אחד. Runner Pro קורא אותו, והמסכים מופיעים בשעון.
+  templates:
+    eyebrow: תבניות
+    h2: מה רצים היום?
+    text: "{templates} עיצובים מוכנים, משני מספרים ענקיים ועד “תנו לי הכול”. אפשר להשתמש בהם כמו שהם, או לפתוח ולשנות כל דבר."
+  more:
+    eyebrow: יותר ממספרים
+    h2: רואים איך הולך בלי לקרוא כלום.
+    text: טבעות, פסים וצבעים עושים את העבודה בזווית העין.
+    cards:
+      - title: טבעות על שפת המסך
+        text: אזורי דופק, קצב, קדנס, מרחק או שלבי אימון לאורך השוליים. אפשר גם לחלק לשניים, אחד בכל צד.
+      - title: קופסאות שלמות שנדלקות
+        text: הקופסה שמאחורי המספר נצבעת בצבע האזור שלכם, כך שיודעים בזווית העין.
+      - title: מסכים שמתחלפים לבד
+        text: לפי טיימר, בסוף הקפה או כשהדרך מתחילה לטפס. בלי ללחוץ על כפתורים באמצע הריצה.
+      - title: כהה או אור יום
+        text: שחור על לבן לשמש חזקה, לבן על שחור לכל השאר, וצבעים שנשארים מובחנים גם לעיוורי צבעים.
+  colour:
+    h2: צבע שיש לו משמעות.
+    text: דופק, קצב, קדנס, הספק, שיפוע ועוד נצבעים לבד. הזיזו את המחוון ובחרו כמה הצבע יבלוט.
+    label: דופק
+    ways:
+      gauge: מד קטן
+      number: מספר צבעוני
+      box: כל הקופסה
+      "off": בלי צבע
+  graphs:
+    eyebrow: גרפים
+    h2: שישה גרפים שמצטיירים תוך כדי ריצה.
+    text: כל אחד מתחיל בקו הזינוק, גדל יחד עם הריצה ונצבע לפי המאמץ.
+    names:
+      GRAPH_ELEVATION: גובה
+      GRAPH_HEART: דופק
+      GRAPH_SPLITS: זמני ביניים
+      GRAPH_PACE: קצב
+      GRAPH_CADENCE: קדנס
+      GRAPH_ZONES: זמן באזורים
+    each:
+      GRAPH_ELEVATION: העליות והירידות עד כה, צבועות לפי התלילות
+      GRAPH_HEART: הדופק שלכם, צבוע לפי אזור
+      GRAPH_SPLITS: עמודה לכל ק"מ או מייל, גבוהה יותר כשמהירים יותר
+      GRAPH_PACE: קצב בקטעים קצרים, לאינטרוולים ולהאצות
+      GRAPH_CADENCE: כל קריאה כנקודה, בצבעי הקדנס של Garmin
+      GRAPH_ZONES: דקות בכל אזור דופק
+  scrub:
+    eyebrow: נסו בעצמכם
+    h2: גררו לאורך ריצה.
+    text: זו ריצה מומצאת, מחושבת כמו שהשעון היה עושה. הגרפים גדלים, הטבעות מתמלאות והמספרים מחליפים צבע כשזה חשוב.
+    label: רגע בריצה
+    value: "{distance} תוך {time}"
+  fields:
+    eyebrow: שדות
+    h2: כל מספר שרצים יכולים לרצות.
+    text: לכל אחד סמל משלו, ואפשר לשים כל אחד מהם בכל מקום.
+  layouts:
+    eyebrow: פריסות
+    h2: משני מספרים ענקיים ועד תשעה.
+    text: הגדלים מחושבים במילימטרים לפי השעון שלכם, כך שהמספרים גדולים ככל האפשר. הקישו על פריסה כדי להתחיל ממנה.
+  details:
+    eyebrow: פרטים
+    h2: דברים קטנים, כמו שצריך.
+    cards:
+      - title: שום דבר לא נוגע
+        text: טקסט, סמלים וטבעות שומרים מרחק בכל פריסה. כשמספר מתארך, המילה או המד מפנים לו מקום.
+      - title: קצב יציב
+        text: ממוצע של קצב, דופק וקדנס על כמה שניות שתרצו, כדי שהמספרים יפסיקו לקפוץ.
+      - title: האזורים שלכם
+        text: צבעי הדופק משתמשים באזורים שכבר מוגדרים בשעון. אם תרצו, אפשר לשנות כל גבול.
+      - title: הקפות שמסתדרות
+        text: לחצו על כפתור ההקפה ליד סימון, ו-Runner Pro יכול להצמיד את המרחק לק"מ או למייל הקרוב.
+      - title: זמני סיום
+        text: רואים מתי תסיימו 5K, 10K, חצי מרתון ועוד בקצב שאתם רצים עכשיו.
+      - title: קודים שממשיכים לעבוד
+        text: קוד הגדרה נפתח בכל גרסה של Runner Pro, ישנה או חדשה, כך שאפשר לשמור ולשתף.
+  faq:
+    eyebrow: שאלות
+    h2: כדאי לדעת.
+    items:
+      - q: אפשר להשתמש בזה כבר עכשיו?
+        a: בכלי העיצוב, כן. Runner Pro עצמו יגיע בקרוב ל-Connect IQ Store. הקודים שתיצרו עכשיו יעבדו כשהוא יגיע.
+      - q: איך שדה נתונים אחד מציג מסך שלם?
+        a: מוסיפים מסך עם הפריסה של שדה אחד של Garmin ושמים בו את Runner Pro. הוא מצייר הכול בתוך השטח הזה.
+      - q: קילומטרים או מיילים?
+        a: מה שתרצו. Runner Pro עובד לפי היחידות של השעון, או שאפשר לבחור לבד.
+      - q: צריך חשבון?
+        a: לא, ואין פרסומות. העיצובים שלכם נשארים בדפדפן ובקודים שאתם מעתיקים.
+  watches_q: באילו שעונים זה עובד?
+  watches_a: ב-86 שעוני Garmin, מ-fēnix 6 Pro ו-Forerunner 255 ועד הדגמים החדשים ביותר.
+  end:
+    h2: עשו אותו שלכם עוד לפני ההשקה.
+    text: כלי העיצוב כבר עובד. בנו את המסכים עכשיו ושמרו את הקוד.
+help:
+  title: "עזרה ל-Runner Pro: שדה נתונים לרצים בשעון Garmin"
+  description: איך מוסיפים את שדה הנתונים Runner Pro לריצה בשעון Garmin, מדביקים קוד הגדרה ומחליפים בין מסכים, ותשובות לשאלות נפוצות.
+  h1: עזרה
+  intro: איך מעלים את Runner Pro לשעון, ואיך גורמים לו להיראות כמו שרוצים.
+  coming: Runner Pro יגיע בקרוב ל-Connect IQ Store. אפשר לעצב את המסכים כבר עכשיו, והשלבים שלמטה מיועדים לרגע שיגיע.
+  code_h2: מעבירים את העיצוב לשעון
+  code_steps:
+    - עצבו את המסכים ולחצו על “העתקת הקוד”.
+    - בטלפון, פתחו את אפליקציית Connect IQ Store ובחרו ב“המכשיר שלי”, אחר כך ב-Runner Pro ואז ב“הגדרות”.
+    - הדביקו את הקוד בתיבה “Setup code”, במקום הקוד הישן, ושמרו.
+    - המסכים החדשים יחכו בפעם הבאה שתפתחו ריצה. אם עיצבתם במחשב, השתמשו ב“שליחה לטלפון” כדי לפתוח שם את אותו הדף.
+  add_h2: מוסיפים לריצה
+  add_steps:
+    - בשעון, פתחו את ההגדרות של פעילות הריצה ובחרו ב“מסכי נתונים”.
+    - הוסיפו מסך חדש, או ערכו מסך קיים, ובחרו בפריסה של שדה אחד.
+    - לשדה הזה בחרו Connect IQ, ואז Runner Pro.
+    - לחצו על התחלה וצאו לרוץ. בחרו בפריסה של שדה אחד כדי ש-Runner Pro יקבל את כל המסך.
+  add_note: שמות התפריטים משתנים מעט בין שעונים.
+  faq_h2: שאלות
+  faq:
+    - q: איך רואים את שאר המסכים?
+      a: הם מתחלפים לבד, כל 10 שניות אלא אם בוחרים זמן אחר. אפשר גם לבחור מסך שיופיע בסוף הקפה או בזמן טיפוס. בחלק משעוני מסך המגע, הקשה מציגה את המסך הבא.
+    - q: הקוד שלי ימשיך לעבוד?
+      a: כן. קוד נפתח בכל גרסה של Runner Pro ושל האתר הזה, ישנה או חדשה. אם אפליקציה ישנה פוגשת משהו שהיא לא מכירה, היא מציגה את כל השאר ומודיעה שיש עדכון.
+    - q: מאיפה מגיעים אזורי הדופק?
+      a: מהשעון שלכם. בתצוגה המקדימה כאן האזורים מומצאים. אם תגדירו גבולות משלכם בכלי העיצוב, ישמשו הם.
+    - q: למה משווים את הקצב?
+      a: לממוצע שלכם עד כה, או לקצב היעד אם הגדרתם כזה. כך גם עם ההספק.
+    - q: למה בשדה מופיעים שני קווים?
+      a: לשעון אין קריאה עבורו. להספק צריך שעון או חיישן שמודדים אותו, מזג האוויר מגיע מהטלפון, ולשדות מסלול צריך מסלול.
+    - q: למה נעלמו מילה או מד?
+      a: המספרים קודמים לכול. כשהמסך עמוס מדי, Runner Pro מוותר על המד הקטן, ואז מחליף את המילה בסמל, כדי שהמספרים יישארו קריאים.
+    - q: יש לי שעון עם מסך מרובע. זה עובד?
+      a: כן, ב-Venu Sq 2 וב-Venu X1. התצוגה המקדימה כאן מציירת רק שעונים עגולים, ובשעון שלכם הטבעת הופכת לרצועה בחלק העליון.
+    - q: מה אתם יודעים עליי?
+      a: כלום. כלי העיצוב רץ בדפדפן שלכם, והעיצובים נשמרים רק שם.
+setup:
+  title: עיצוב מסכי נתונים לרצים בשעון Garmin | Runner Pro
+  app_name: כלי העיצוב של Runner Pro
+  description: מעצבים בחינם ובדפדפן מסכי נתונים לריצה בשעון Garmin. מתחילים מתבנית, מקישים על השעון כדי לשנות ומעתיקים את קוד ההגדרה.
+  h1: עיצוב המסכים
+  intro: הקישו על כל מספר בשעון כדי לשנות אותו. כשזה נראה טוב, הדביקו את הקוד בהגדרות של Runner Pro בטלפון.
+  coming: האפליקציה בדרך. שמרו את הקוד לרגע שתגיע.
+  noscript: כלי העיצוב צריך JavaScript.
+  groups_label: סוג הריצה
+  templates_label: תבניות
+  screens_label: המסכים שלכם
+  panel_label: הגדרות
+  groups:
+    everyday: יומיום
+    easy: ריצה קלה
+    long: ריצה ארוכה
+    progression: פרוגרסיבית
+    tempo: טמפו
+    intervals: אינטרוולים
+    hills: גבעות ושטח
+    treadmill: הליכון
+    form: טכניקה והספק
+  templates:
+    everyday: יומיום
+    everyday-simple: פשוט וקל
+    everyday-seven: שבעה במבט
+    everyday-sun: שמש חזקה
+    everyday-weather: עין על מזג האוויר
+    everyday-everything: תנו לי הכול
+    easy-simple: פשוט וקל
+    easy-zone: להישאר באזור
+    easy-time: רק הזמן
+    long-simple: פשוט וקל
+    long-pace: דגש על קצב
+    long-heart: דגש על דופק
+    long-finish: מתי אסיים?
+    long-dark: בבית לפני החושך
+    long-everything: תנו לי הכול
+    progression-simple: פשוט וקל
+    progression-splits: כל פעם מהר יותר
+    tempo-hold: שמירה על קצב
+    tempo-power: קצב והספק
+    tempo-rings: טבעות דופק וקצב
+    intervals-workout: לפי האימון
+    intervals-simple: פשוט וקל
+    intervals-track: הקפות במסלול
+    intervals-walk: ריצה והליכה
+    hills-climb: מסך טיפוס
+    hills-route: לפי מסלול
+    hills-everything: תנו לי הכול
+    treadmill-simple: פשוט וקל
+    treadmill-pass: להעביר את הזמן
+    form-cadence: קדנס
+    form-power: ריצה לפי הספק
+  runs:
+    easy: ריצה קלה
+    steady: ריצה יציבה
+    fast: ריצה מהירה
+    treadmill: הליכון
+    hills: ריצת גבעות
+  steps:
+    template: מתחילים מתבנית
+    watch: השעון שלכם
+    layout: פריסה
+    fields: שדות
+    look: מראה
+    look_sub: ברירות המחדל לכל השדות
+    ring: טבעת ופס
+    ring_sub: רואים במבט אחד איך הולכת הריצה
+    change: כמה מסכים
+    change_sub: מתי להחליף, ובאיזה סדר
+    fine: כוונון עדין
+    fine_sub: יחידות, החלקה, רקע לבן
+  device_note: רוחב המסך הוא {mm} מ"מ.
+  places:
+    top: למעלה
+    bottom: למטה
+    middle: באמצע
+    row: שורה {number}
+    graph: גרף
+    left: משמאל
+    centre: במרכז
+    right: מימין
+    both: "{down}, {across}"
+  one_screen: מסך אחד
+  own_short: בסגנון משלו
+  field_of: "{number} מתוך {count} · {where}"
+  tab_field: שדה
+  tab_style: סגנון
+  popular: פופולריים
+  previous: השדה הקודם
+  next: השדה הבא
+  use_code: שימוש בקוד הזה
+  default_is: "ברירת המחדל: {value}."
+  screen: מסך {number}
+  screens:
+    other: "{count} מסכים"
+    one: מסך {count}
+    two: "{count} מסכים"
+  add_screen: הוספת מסך
+  play: הפעלה
+  stop: עצירה
+  shake: ניעור
+  still: בלי ניעור
+  actual: גודל אמיתי
+  enlarged: תצוגה גדולה
+  undo: ביטול
+  size_help: הצמידו את השעון למסך וגררו עד ששתי התצוגות תואמות. רוחב המסך בשעון הזה הוא {mm} מ"מ.
+  sample: ריצה לדוגמה
+  read: גובה המספר הראשי הקטן ביותר בשעון הזה הוא {mm} מ"מ, {verdict}.
+  verdicts:
+    any: קל לקריאה בכל קצב
+    most: מתאים לרוב הריצות
+    easy: עדיף לריצה קלה
+    hard: קשה לקריאה בתנועה
+  dropped: חלק מהמילים או המדים הושמטו כדי שהמספרים יישארו גדולים.
+  change_place: "שינוי: {name}"
+  change_own: "שינוי: {name}, עם סגנון נפרד"
+  graph_shows: הגרף מציג
+  numbers_only: מספרים בלבד
+  with_graph: עם גרף
+  graph_hint: גובה, דופק, קצב, זמני ביניים, קדנס או זמן באזורים.
+  defaults_all:
+    other: מה שבוחרים כאן חל על כל השדות בכל {count} המסכים. כדי ששדה אחד יהיה שונה, הקישו עליו בשעון.
+    one: מה שבוחרים כאן חל על כל השדות במסך שלכם. כדי ששדה אחד יהיה שונה, הקישו עליו בשעון.
+    two: מה שבוחרים כאן חל על כל השדות בכל {count} המסכים. כדי ששדה אחד יהיה שונה, הקישו עליו בשעון.
+  own_fields:
+    other: ל-{count} שדות יש סגנון משלהם, והם לא ישתנו
+    one: לשדה אחד יש סגנון משלו, והוא לא ישתנה
+    two: ל-{count} שדות יש סגנון משלהם, והם לא ישתנו
+  on_screen: "{name}, מסך {number}"
+  match:
+    other: החזרת כולם לברירות המחדל
+    one: החזרה לברירות המחדל
+    two: החזרת כולם לברירות המחדל
+  looks:
+    colour: צבע
+    words: מילים
+    bold: בולט
+    icons: סמלים
+    daylight: אור יום
+    plain: נקי
+  look_notes:
+    colour: סמלים, מילים ומדים
+    words: בלי סמלים
+    bold: קופסאות שלמות מחליפות צבע
+    icons: מספרים גדולים יותר
+    daylight: כהה על לבן
+    plain: קווים לבנים, בלי צבע
+  beside_each: ליד כל מספר
+  shows:
+    both: שניהם
+    icon: סמל
+    word: מילה
+    none: כלום
+  shows_default:
+    both: סמל ומילה
+    icon: סמל
+    word: מילה
+    none: כלום
+  auto_as: איך מוצג צבע אוטומטי
+  autos:
+    gauge: מד
+    number: מספר
+    box: כל הקופסה
+    "off": כבוי
+  autos_default:
+    gauge: מד
+    number: מספר
+    box: כל הקופסה
+    "off": כבוי
+  lines_h: קווים בין החלקים
+  lines:
+    none: ללא
+    grey: אפור
+    white: לבן
+    blue: כחול
+  lines_light:
+    none: ללא
+    grey: אפור
+    white: שחור
+    blue: כחול
+  lines_hint: קו מושמט כשהוא אמור לעבור לאורך קופסה צבעונית.
+  fine_tune: כוונון עדין
+  width_h: עובי הקווים
+  widths:
+    thin: דק
+    medium: בינוני
+    thick: עבה
+  light: רקע לבן
+  light_note: לשמש חזקה
+  icon_colours: סמלים צבעוניים
+  icon_colours_note: כבו כדי לקבל סמלים בצבע אחד
+  show_units: הצגת יחידות
+  show_units_note: km, m ו-W אחרי המספר
+  safe: צבעים ידידותיים לעיוורי צבעים
+  safe_note: אדום וירוק הופכים לצבעים שקל להבדיל ביניהם
+  units_h: מרחק וקצב ביחידות
+  units:
+    watch: כמו בשעון
+    km: קילומטרים
+    miles: מיילים
+  smoothing_h: החלקה
+  smooth:
+    pace: קצב
+    heart: דופק
+    cadence: קדנס
+  smooth_none: כבוי
+  smooth_seconds: "{count} שניות"
+  correct: כפתור ההקפה מתקן את המרחק
+  correct_note: לחיצה על הקפה ליד סימון מצמידה את המרחק לק"מ או למייל הקרוב
+  ring_h: טבעת על שפת המסך
+  ring_kinds:
+    none: ללא
+    one: טבעת אחת
+    two: שני חצאים
+  ring_shows: הטבעת מציגה
+  ring_left: החצי השמאלי מציג
+  ring_right: החצי הימני מציג
+  thick: טבעת עבה
+  thick_note: קל יותר לראות, תופסת קצת מקום
+  thick_no: נשארת דקה עם שמונה או תשעה שדות, כדי להשאיר להם מקום
+  bar_h: פס באמצע המסך
+  goals_h: יעדים
+  goal_distance: מרחק, ק"מ
+  goal_time: זמן, דקות
+  goal_pace: קצב היעד לק"מ או למייל, לפי היחידות בשעון
+  goal_pace_empty: הממוצע שלכם
+  goal_power: הספק היעד בוואט
+  every_h: מעבר למסך הבא כל
+  never: אף פעם
+  seconds: "{count} שנ'"
+  tap: החלפה בהקשה
+  tap_note: במסכי מגע שמעבירים הקשות לשדות נתונים
+  jump_lap: קפיצה בסוף הקפה, ל-10 שניות
+  jump_climb: קפיצה בזמן טיפוס
+  jump_none: בלי קפיצה
+  stop_averages: ממוצעים בזמן עצירה
+  stop_note: קצב, דופק, קדנס והספק מציגים את הממוצע עד שחוזרים לזוז
+  earlier: הקדמה
+  later: דחייה
+  copy_screen: שכפול
+  remove: הסרה
+  follows: השדה הזה לפי ברירות המחדל של כל השדות.
+  has_own: לשדה הזה יש סגנון משלו.
+  reset: איפוס לברירת מחדל
+  change_defaults: שינוי ברירות המחדל
+  draw: גרף
+  find: חיפוש בכל {count} השדות
+  find_label: חיפוש שדות
+  find_none: אין שדה שמתאים לזה
+  beside_it: לידו
+  default: ברירת מחדל
+  colour_h: צבע
+  automatic: אוטומטי
+  more_colours: עוד צבעים
+  colour_name: צבע {number}
+  colour_as: איך להציג את הצבע
+  graph_colour: צבעים
+  colour_limits: כוונון הצבעים
+  colour_from: "{colour} החל מ-"
+  limits_note: חל על כל השדות עם כלל הצבע הזה.
+  limits_reset: איפוס הגבולות
+  colours:
+    white: לבן
+    grey: אפור
+    blue: כחול
+    green: ירוק
+    yellow: צהוב
+    orange: כתום
+    red: אדום
+    deepred: אדום כהה
+    purple: סגול
+  rules:
+    heart: פעימות לדקה. עד שתשנו אותם, השעון משתמש באזורי הדופק שלכם.
+    cadence: צעדים לדקה, לפי טווחי הקדנס ש-Garmin פרסמה.
+    pace: שניות לאט יותר (+) או מהר יותר (−) מקצב היעד, או מהממוצע שלכם אם לא הגדרתם יעד.
+    power: אחוזים מעל (+) או מתחת (−) להספק היעד, או לממוצע שלכם אם לא הגדרתם יעד.
+    slope: אחוזים, קרוב לצבעי הטיפוס של Garmin.
+    effect: הסולם של Garmin, מ-0 עד 5.
+    body: מתוך 100.
+    charge: אחוזים.
+    warmth: מעלות צלזיוס.
+    rain: אחוזים.
+    daylight: דקות עד השקיעה.
+  code_h: קוד ההגדרה שלכם
+  code_length: "{count} מתוך {most} תווים"
+  copy: העתקת הקוד
+  copied: הועתק
+  copy_failed: ההעתקה לא הצליחה. סמנו את הקוד והעתיקו אותו.
+  phone: שליחה לטלפון
+  phone_h: עיצבתם במחשב?
+  phone_text: כוונו את מצלמת הטלפון לכאן. אותו עיצוב ייפתח שם, מוכן להעתקה.
+  copy_link: העתקת קישור
+  open_h: פתיחת קוד הגדרה
+  open_text: הדביקו קוד או קישור כדי להמשיך ממנו. אפשר לבטל את הפעולה.
+  open_label: קוד הגדרה או קישור
+  open_do: פתיחה
+  open_bad: זה לא קוד הגדרה שלם. העתיקו אותו שוב, מ-RP ועד הסוף.
+  open_newer: הקוד נוצר בגרסה חדשה יותר של הדף, ואי אפשר להציג כאן את כולו. טענו את הדף מחדש כדי לקבל את הגרסה האחרונה.
+  open_done: העיצוב נפתח.
+  close: סגירה
+  how_help: כל השלבים, עם עזרה
+names:
+  groups:
+    Time and laps: זמן והקפות
+    Distance: מרחק
+    Pace and speed: קצב ומהירות
+    Goals and finish times: יעדים וזמני סיום
+    Heart rate: דופק
+    Cadence and stride: קדנס וצעד
+    Power: הספק
+    Effort: מאמץ
+    Hills: גבעות
+    Navigation: ניווט
+    Weather: מזג אוויר
+    Workout: אימון
+    Watch: שעון
+  fields:
+    CLOCK: שעה ביום
+    TIMER: טיימר
+    ELAPSED: זמן שחלף (כולל הפסקות)
+    MOVING_TIME: זמן בתנועה
+    STOPPED_TIME: זמן עצירה
+    LAP_COUNT: מספר הקפה
+    LAP_TIME: זמן הקפה
+    LAST_LAP_TIME: זמן ההקפה האחרונה
+    DISTANCE: מרחק
+    LAP_DISTANCE: מרחק הקפה
+    LAST_LAP_DISTANCE: מרחק ההקפה האחרונה
+    PACE: קצב
+    AVG_PACE: קצב ממוצע
+    LAP_PACE: קצב הקפה
+    LAST_LAP_PACE: קצב ההקפה האחרונה
+    ROLLING_PACE: קצב בק"מ או במייל האחרון
+    MOVING_PACE: קצב ממוצע בתנועה
+    BEST_PACE: הקצב הטוב ביותר
+    GRADE_PACE: קצב מתוקן לשיפוע
+    LAP_GRADE_PACE: קצב מתוקן לשיפוע בהקפה
+    SPEED: מהירות
+    AVG_SPEED: מהירות ממוצעת
+    LAP_SPEED: מהירות הקפה
+    MAX_SPEED: מהירות מרבית
+    TO_GO: מרחק שנותר עד יעד המרחק
+    AHEAD_TIME: זמן לפני או אחרי קצב היעד
+    AHEAD_DISTANCE: מרחק לפני או אחרי קצב היעד
+    FINISH_5K: זמן 5K
+    FINISH_5M: זמן 5 מייל
+    FINISH_10K: זמן 10K
+    FINISH_15K: זמן 15K
+    FINISH_10M: זמן 10 מייל
+    FINISH_HALF: זמן חצי מרתון
+    FINISH_30K: זמן 30K
+    FINISH_MARATHON: זמן מרתון
+    FINISH_50K: זמן 50K
+    FINISH_50M: זמן 50 מייל
+    FINISH_100K: זמן 100K
+    HEART_RATE: דופק
+    HR_ZONE: אזור דופק (4.3 הוא שליש הדרך בתוך אזור 4)
+    HR_PERCENT_MAX: דופק, % מהמרבי
+    HR_PERCENT_RESERVE: דופק, % מהרזרבה
+    AVG_HR: דופק ממוצע
+    MAX_HR: דופק מרבי
+    LAP_HR: דופק ממוצע בהקפה
+    LAST_LAP_HR: דופק ממוצע בהקפה האחרונה
+    TIME_IN_ZONE: זמן באזור הדופק הנוכחי
+    BEATS_PER_UNIT: פעימות לב לק"מ או למייל
+    CADENCE: קדנס
+    AVG_CADENCE: קדנס ממוצע
+    LAP_CADENCE: קדנס ממוצע בהקפה
+    MAX_CADENCE: קדנס מרבי
+    STRIDE: אורך צעד
+    POWER: הספק
+    POWER_3S: הספק, ממוצע 3 שניות
+    POWER_10S: הספק, ממוצע 10 שניות
+    POWER_30S: הספק, ממוצע 30 שניות
+    AVG_POWER: הספק ממוצע
+    LAP_POWER: הספק ממוצע בהקפה
+    LAST_LAP_POWER: הספק ממוצע בהקפה האחרונה
+    MAX_POWER: הספק מרבי
+    POWER_PER_KG: הספק לכל ק"ג ממשקל הגוף
+    CALORIES: קלוריות
+    CALORIES_PER_HOUR: קלוריות לשעה
+    TRAINING_EFFECT: אפקט אימון אירובי
+    BODY_BATTERY: Body Battery
+    RESPIRATION: נשימות לדקה
+    ELEVATION: גובה
+    ASCENT: סך עלייה
+    DESCENT: סך ירידה
+    LAP_ASCENT: עלייה בהקפה
+    LAP_DESCENT: ירידה בהקפה
+    GRADE: שיפוע (%)
+    VERTICAL_SPEED: מהירות טיפוס, לשעה
+    MAX_ELEVATION: הנקודה הגבוהה ביותר
+    DIST_TO_DEST: מרחק עד סוף המסלול
+    DIST_TO_NEXT: מרחק לנקודה הבאה במסלול
+    TIME_TO_DEST: זמן עד סוף המסלול
+    ETA_DEST: שעת ההגעה לסיום
+    OFF_COURSE: מרחק מחוץ למסלול
+    HEADING: כיוון
+    DIST_FROM_START: מרחק חזרה להתחלה, בקו אווירי
+    DIR_TO_START: הכיוון להתחלה
+    WEATHER_TEMP: טמפרטורה (מהטלפון)
+    CONDITIONS: מזג אוויר (מהטלפון)
+    WIND: מהירות וכיוון הרוח (מהטלפון)
+    RAIN_CHANCE: סיכוי לגשם (מהטלפון)
+    RAIN_AHEAD: שעות עד גשם צפוי (מהטלפון)
+    SUN_NEXT: הזריחה או השקיעה הבאה
+    DAYLIGHT_LEFT: אור יום שנותר
+    WORKOUT_STEP: שלב באימון וסבב
+    STEP_LEFT: זמן או מרחק שנותרו בשלב
+    BATTERY: סוללה
+    GPS: קליטת GPS
+  layouts:
+    TWO: שניים
+    THREE: שלושה
+    HERO: גדול ושני קטנים
+    FOUR: ארבעה
+    SQUARE: ארבעה בריבוע
+    FIVE: חמישה
+    FIVE_TOP: חמישה, אחד למעלה
+    SIX: שישה
+    PAIRS: שלושה זוגות
+    SEVEN: שבעה
+    SEVEN_ACROSS: שבעה, שלושה לרוחב
+    EIGHT: שמונה
+    NINE: תשעה
+    THREE_GRAPH: שלושה וגרף
+    FOUR_GRAPH: ארבעה וגרף
+    SIX_GRAPH: שישה וגרף
+  graphs:
+    GRAPH_ELEVATION: גובה, צבוע לפי שיפוע
+    GRAPH_HEART: דופק, צבוע לפי אזור
+    GRAPH_PACE: קצב, עמודה כל 200 m או שמינית מייל
+    GRAPH_SPLITS: קצב, עמודה לכל ק"מ או מייל
+    GRAPH_CADENCE: קדנס
+    GRAPH_ZONES: זמן בכל אזור דופק
+  rings:
+    NOTHING: כלום
+    HEART: אזורי דופק
+    CADENCE: קדנס
+    PACE: קצב מול היעד
+    SLOPE: שיפוע
+    DISTANCE: יעד מרחק
+    TIME: יעד זמן
+    LAP: הק"מ או המייל הנוכחי
+    STEP: שלב באימון
+    ZONES: זמן בכל אזור דופק
+    CHARGE: סוללת השעון

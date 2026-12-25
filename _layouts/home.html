@@ -1,0 +1,76 @@
+---
+layout: default
+script: home
+modules: [setup, templates, run, layout, watch, icons, catalogue, setup-code, later, watch-case, text]
+---
+{%- assign t = site.data.i18n[page.lang].home -%}{%- assign s = site.data.i18n[page.lang].setup -%}{%- assign c = site.data.i18n[page.lang].common -%}{%- assign names = site.data.i18n[page.lang].names -%}
+<main id="content">
+<section class="hero"><div class="wrap">
+<div><div class="eyebrow">{{ t.eyebrow }}</div>
+<h1>{{ t.h1 }}<br><span class="glow">{{ t.h1_glow }}</span></h1>
+<p class="lede">{{ t.intro }}</p>
+<div class="cta-row"><a class="button primary" href="setup/">{{ t.start }}</a><span class="soon">{{ c.coming }}</span></div>
+<ul class="facts"><li><strong>{{ site.data.catalogue.fields | size }}</strong><span>{{ t.facts.fields }}</span></li><li><strong>{{ site.data.catalogue.layouts | size }}</strong><span>{{ t.facts.layouts }}</span></li><li><strong>6</strong><span>{{ t.facts.screens }}</span></li><li><strong>{{ site.data.watches | size }}</strong><span>{{ t.facts.watches }}</span></li></ul></div>
+<div class="hero-visual"><picture><source srcset="{{ page.root }}assets/img/dawn-700.webp 700w, {{ page.root }}assets/img/dawn-1200.webp 1200w" sizes="(max-width: 900px) 92vw, 540px"><img src="{{ page.root }}assets/img/dawn-1200.webp" alt="{{ t.picture }}" width="1200" height="1500" fetchpriority="high"></picture>
+<div class="watch-case" id="hero-case" aria-hidden="true"><div class="watch" id="hero"></div></div></div>
+</div></section>
+
+<section class="band" id="setup"><div class="wrap split">
+<div><div class="eyebrow">{{ t.pitch.eyebrow }}</div><h2>{{ t.pitch.h2 }}</h2><p class="muted">{{ t.pitch.text }}</p>
+<ol class="steps">{% for step in t.steps %}<li><div><strong>{{ step.title }}</strong><span>{{ step.text }}</span></div></li>{% endfor %}</ol>
+<a class="button primary" href="setup/">{{ t.pitch.cta }}</a></div>
+<div class="pitch-watch"><div class="watch" id="pitch" aria-hidden="true"></div></div>
+</div></section>
+
+<section id="templates"><div class="wrap">
+<div class="section-head" data-reveal><div class="eyebrow">{{ t.templates.eyebrow }}</div><h2>{{ t.templates.h2 }}</h2><p id="templates-text"></p></div>
+<div class="field-tabs" id="kinds" role="group" aria-label="{{ s.groups_label }}"></div><div class="shelf" id="shelf"></div>
+</div></section>
+
+<section class="band" id="more"><div class="wrap">
+<div class="section-head" data-reveal><div class="eyebrow">{{ t.more.eyebrow }}</div><h2>{{ t.more.h2 }}</h2><p>{{ t.more.text }}</p></div>
+<div class="showcase">{% for card in t.more.cards %}{% assign looks = site.data.cards.more[forloop.index0] %}<article class="show-card" style="--hue: {{ looks.hue }}" data-reveal><div class="watch" data-show="{{ looks.show }}" aria-hidden="true"></div><div><h3>{{ card.title }}</h3><p>{{ card.text }}</p></div></article>{% endfor %}</div>
+<div class="play colour-block"><div class="slide"><h2>{{ t.colour.h2 }}</h2><p class="muted">{{ t.colour.text }}</p>
+<label for="beats">{{ t.colour.label }}<output id="beats-out" for="beats"></output></label><input type="range" id="beats" min="98" max="186" value="158"></div>
+<div class="ways" id="ways"></div></div>
+</div></section>
+
+<section id="graphs"><div class="wrap">
+<div class="section-head" data-reveal><div class="eyebrow">{{ t.graphs.eyebrow }}</div><h2>{{ t.graphs.h2 }}</h2><p>{{ t.graphs.text }}</p></div>
+<div class="graph-grid">{% for graph in site.data.catalogue.graphs %}<figure><div class="watch" data-graph="{{ graph.key }}"></div><figcaption><strong>{{ t.graphs.names[graph.key] }}</strong>{{ t.graphs.each[graph.key] }}</figcaption></figure>{% endfor %}</div>
+</div></section>
+
+<section class="band"><div class="wrap play">
+<div class="trio" id="scrub-faces"><div class="watch"></div><div class="watch"></div><div class="watch"></div></div>
+<div class="slide"><div class="eyebrow">{{ t.scrub.eyebrow }}</div><h2>{{ t.scrub.h2 }}</h2><p class="muted">{{ t.scrub.text }}</p>
+<label for="moment">{{ t.scrub.label }}<output id="moment-out" for="moment"></output></label><input type="range" id="moment" min="90" max="4600" step="5" value="2600"></div>
+</div></section>
+
+<section id="fields"><div class="wrap">
+<div class="section-head" data-reveal><div class="eyebrow">{{ t.fields.eyebrow }}</div><h2>{{ t.fields.h2 }}</h2><p>{{ t.fields.text }}</p></div>
+{% assign groups = site.data.catalogue.fields | group_by: 'group' %}<div class="field-tabs" id="field-tabs" role="tablist">{% for group in groups %}<button type="button" class="field-tab" role="tab" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="fields-{{ forloop.index }}">{{ names.groups[group.name] | default: group.name }}<span class="count">{{ group.items | size }}</span></button>{% endfor %}</div>
+{% for group in groups %}<div class="field-tab-panel" id="fields-{{ forloop.index }}" role="tabpanel"{% unless forloop.first %} hidden{% endunless %}><div class="field-grid">{% for field in group.items %}<div class="field-chip"><svg class="icon" aria-hidden="true"><use href="#c-{{ field.icon }}"/></svg>{{ names.fields[field.key] | default: field.name }}</div>{% endfor %}</div></div>{% endfor %}
+</div></section>
+
+<section class="band" id="layouts"><div class="wrap">
+<div class="section-head" data-reveal><div class="eyebrow">{{ t.layouts.eyebrow }}</div><h2>{{ t.layouts.h2 }}</h2><p>{{ t.layouts.text }}</p></div>
+<div class="layout-gallery" id="layout-gallery" tabindex="0" role="region" aria-label="{{ c.nav.layouts }}">{% for layout in site.data.catalogue.layouts %}<a href="setup/#layout-{{ layout.key | downcase | replace: '_', '-' }}" data-layout="{{ layout.key }}"><span class="watch"></span>{{ names.layouts[layout.key] | default: layout.name }}</a>{% endfor %}</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="section-head" data-reveal><div class="eyebrow">{{ t.details.eyebrow }}</div><h2>{{ t.details.h2 }}</h2></div>
+<div class="cards">{% for card in t.details.cards %}{% assign looks = site.data.cards.details[forloop.index0] %}<div class="card" style="--hue: {{ looks.hue }}" data-reveal><div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ looks.icon }}"/></svg></div><h3>{{ card.title }}</h3><p>{{ card.text }}</p></div>{% endfor %}</div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<div class="section-head" data-reveal><div class="eyebrow">{{ t.faq.eyebrow }}</div><h2>{{ t.faq.h2 }}</h2></div>
+<div class="faq">{% for item in t.faq.items %}<details><summary>{{ item.q }}</summary><p>{{ item.a }}</p></details>{% endfor %}
+<details><summary>{{ t.watches_q }}</summary><p>{{ t.watches_a }}</p><div class="models"><ul>{% for watch in site.data.watches %}<li>{{ watch.name }}</li>{% endfor %}</ul></div></details></div>
+</div></section>
+
+<section class="tight"><div class="wrap"><div class="finale" data-reveal>
+<picture><img src="{{ page.root }}assets/img/dawn-wide.webp" alt="" loading="lazy" width="1800" height="900"></picture>
+<div class="eyebrow">{{ c.coming }}</div><h2>{{ t.end.h2 }}</h2><p>{{ t.end.text }}</p><a class="button primary" href="setup/">{{ t.start }}</a>
+</div></div></section>
+</main>
+<script type="application/json" id="shelf-text">{ "groups": {{ s.groups | jsonify }}, "templates": {{ s.templates | jsonify }}, "screens": {{ s.screens | jsonify }} }</script>

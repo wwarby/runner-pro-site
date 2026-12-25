@@ -1,0 +1,622 @@
+# Suomi, from en.yml: see Languages in the README
+common:
+  app: Runner Pro
+  skip: Siirry sisältöön
+  menu_label: Päävalikko
+  menu_open: Valikko
+  brand: Runner
+  brand_pro: Pro
+  nav:
+    more: Ominaisuudet
+    fields: Kentät
+    layouts: Asettelut
+    help: Ohje
+    setup: Suunnittele näyttösi
+    setup_short: Suunnittele
+    language: Kieli
+  coming: Tulossa pian Connect IQ Storeen
+  sharing_picture: Garmin-kello, jossa näkyvät vauhti, matka, aika, syke ja kadenssi, ja sen vieressä sanat ”Your run. Your screens.”.
+  footer_label: Alatunniste
+  languages_label: Kielet
+  footer_by: tekijä
+  footer_walker: Walker Pro kävelijöille
+  footer_garmin: Runner Pro ei ole Garminin valmistama eikä hyväksymä. Garmin, Connect IQ, fēnix, Forerunner, epix, Venu ja Body Battery ovat Garmin Ltd:n tai sen tytäryhtiöiden tavaramerkkejä.
+home:
+  title: "Runner Pro: juoksun datakenttä Garmin-kelloille"
+  description: Yksi Garmin-datakenttä, mikä tahansa juoksunäyttö. 94 kenttää, 16 asettelua, kaaviot, renkaat ja värialueet. Suunnittele selaimessa ja kopioi kelloon.
+  eyebrow: Garmin-datakenttä · Kaikenlaisille lenkeille
+  h1: Sinun juoksusi.
+  h1_glow: Sinun näyttösi.
+  intro: Runner Pro muuttaa yhden Garmin-datakentän miksi tahansa juoksunäytöksi, jonka keksit. Isot, selkeät luvut värittyvät itsestään, kaaviot kasvavat matkan edetessä ja jopa kuusi näyttöä vaihtuu itsestään.
+  start: Suunnittele näyttösi
+  picture: Juoksija otsalamppu päässä harjanteella aamun ensi valossa, taustalla sinisiä, usvaisia kukkuloita
+  facts:
+    fields: kenttää
+    layouts: asettelua
+    screens: näyttöä yhdessä
+    watches: Garmin-kelloa
+  pitch:
+    eyebrow: Ei näpertelyä kellon valikoissa
+    h2: Suunnittele näyttösi selaimessa.
+    text: Garminin asetusnäkymiä ei tehty tätä varten. Täällä napautat lukua, jonka haluat vaihtaa, ja näet muutoksen heti oman kellosi piirroksessa.
+    cta: Avaa suunnittelutyökalu
+  steps:
+    - title: Aloita mallipohjasta
+      text: Valitse ensin lenkin tyyppi ja sitten se malli, joka näyttää eniten omaltasi.
+    - title: Vaihda luku napauttamalla
+      text: Mikä tahansa kenttä mihin tahansa kohtaan, jopa kuudelle näytölle.
+    - title: Liitä koodi puhelimessa
+      text: Koko suunnitelma on yksi lyhyt tekstinpätkä. Runner Pro lukee sen, ja näytöt ovat kellossasi.
+  templates:
+    eyebrow: Mallipohjat
+    h2: Millaisen lenkin juokset tänään?
+    text: "{templates} valmista näyttökokonaisuutta kahdesta jättinumerosta aina kaikkeen mahdolliseen. Käytä sellaisenaan tai avaa ja muuta mitä haluat."
+  more:
+    eyebrow: Muutakin kuin numeroita
+    h2: Näe, miten menee, lukematta mitään.
+    text: Renkaat, palkit ja värit hoitavat homman, vaikka vain vilkaiset sivusilmällä.
+    cards:
+      - title: Renkaat reunoilla
+        text: Sykealueet, vauhti, kadenssi, matka tai harjoitusvaiheet näytön reunaa pitkin. Tai jaa rengas kahtia, yksi kummallekin puolelle.
+      - title: Kokonaan syttyvät ruudut
+        text: Luvun takana oleva ruutu vaihtuu sykealueesi väriseksi, joten tiedät tilanteen pelkällä vilkaisulla.
+      - title: Itsestään vaihtuvat näytöt
+        text: Ajastimella, kierroksen päättyessä tai kun tie kääntyy ylämäkeen. Ei nappien painelua kesken juoksun.
+      - title: Tumma tai vaalea
+        text: Mustaa valkoisella kirkkaaseen aurinkoon, valkoista mustalla muuhun aikaan ja värit, jotka erottaa myös värisokea.
+  colour:
+    h2: Väri, joka kertoo jotain.
+    text: Syke, vauhti, kadenssi, teho, kaltevuus ja monet muut värittyvät itsestään. Siirrä liukusäädintä ja valitse, kuinka näkyvästi.
+    label: Syke
+    ways:
+      gauge: Pieni mittari
+      number: Värillinen luku
+      box: Koko ruutu
+      "off": Ei väriä
+  graphs:
+    eyebrow: Kaaviot
+    h2: Kuusi kaaviota, jotka piirtyvät juostessasi.
+    text: Jokainen alkaa lähtöviivalta ja kasvaa lenkin mukana, väritettynä rasituksen mukaan.
+    names:
+      GRAPH_ELEVATION: Korkeus
+      GRAPH_HEART: Syke
+      GRAPH_SPLITS: Väliajat
+      GRAPH_PACE: Vauhti
+      GRAPH_CADENCE: Kadenssi
+      GRAPH_ZONES: Aika alueilla
+    each:
+      GRAPH_ELEVATION: Tähänastiset mäet, väritettynä jyrkkyyden mukaan
+      GRAPH_HEART: Sykkeesi, väritettynä alueen mukaan
+      GRAPH_SPLITS: Pylväs jokaiselta kilometriltä tai maililta, sitä korkeampi mitä nopeampi
+      GRAPH_PACE: Vauhti lyhyissä pätkissä, intervalleihin ja spurtteihin
+      GRAPH_CADENCE: Jokainen lukema pisteenä, Garminin kadenssiväreissä
+      GRAPH_ZONES: Minuutit kullakin sykealueella
+  scrub:
+    eyebrow: Kokeile
+    h2: Kelaa lenkkiä sormella.
+    text: Tämä on keksitty lenkki, laskettuna kuten kellosi sen laskisi. Kaaviot kasvavat, renkaat täyttyvät ja luvut vaihtavat väriä silloin, kun sillä on merkitystä.
+    label: Kohta lenkillä
+    value: "{distance} ajassa {time}"
+  fields:
+    eyebrow: Kentät
+    h2: Jokainen luku, jota juoksija voi kaivata.
+    text: Jokaisella on oma kuvakkeensa, ja minkä tahansa niistä voi laittaa mihin kohtaan tahansa.
+  layouts:
+    eyebrow: Asettelut
+    h2: Kahdesta jättinumerosta yhdeksään.
+    text: Koot lasketaan millimetreinä juuri sinun kellollesi, joten luvut ovat niin isoja kuin mahdollista. Aloita asettelusta napauttamalla sitä.
+  details:
+    eyebrow: Yksityiskohdat
+    h2: Pienet asiat, kunnolla tehtyinä.
+    cards:
+      - title: Mikään ei osu toisiinsa
+        text: Tekstit, kuvakkeet ja renkaat pitävät etäisyyttä jokaisessa asettelussa. Kun luku pitenee, sana tai mittari väistyy.
+      - title: Tasainen vauhti
+        text: Keskiarvoista vauhti, syke ja kadenssi niin monelta sekunnilta kuin haluat, niin luvut lakkaavat hyppimästä.
+      - title: Omat sykealueesi
+        text: Sykevärit käyttävät kellossasi jo olevia alueita. Voit halutessasi muuttaa mitä tahansa rajaa.
+      - title: Kierrokset kohdalleen
+        text: Paina kierrospainiketta merkin kohdalla, niin Runner Pro voi siirtää matkan lähimpään kilometriin tai mailiin.
+      - title: Loppuajat
+        text: Näe, missä ajassa juoksisit 5 km, 10 km, puolimaratonin ja pidemmätkin matkat nykyisellä vauhdillasi.
+      - title: Koodit, jotka toimivat aina
+        text: Asetuskoodi aukeaa jokaisessa Runner Pron versiossa, vanhemmassa ja uudemmassa, joten voit tallentaa ja jakaa koodeja.
+  faq:
+    eyebrow: Kysymykset
+    h2: Hyvä tietää.
+    items:
+      - q: Voinko käyttää sitä jo nyt?
+        a: Suunnittelutyökalua kyllä. Itse Runner Pro on tulossa pian Connect IQ Storeen. Nyt tekemäsi koodit toimivat, kun se julkaistaan.
+      - q: Miten yksi datakenttä näyttää kokonaisen näytön?
+        a: Lisäät näytön, jossa on Garminin yhden kentän asettelu, ja laitat siihen Runner Pron. Se piirtää kaiken tuon tilan sisälle.
+      - q: Kilometrit vai mailit?
+        a: Kumpi vain. Runner Pro noudattaa kellosi yksiköitä, tai voit valita itse.
+      - q: Tarvitaanko tiliä?
+        a: Ei, eikä mainoksiakaan ole. Suunnitelmasi pysyvät selaimessasi ja kopioimissasi koodeissa.
+  watches_q: Missä kelloissa se toimii?
+  watches_a: 86 Garmin-kellossa, fēnix 6 Prosta ja Forerunner 255:stä uusimpiin malleihin.
+  end:
+    h2: Tee siitä omasi jo ennen julkaisua.
+    text: Suunnittelutyökalu toimii jo. Rakenna näyttösi nyt ja säilytä koodi.
+help:
+  title: "Runner Pro -ohje: juoksun datakenttä Garmin-kelloon"
+  description: Näin lisäät Runner Pro -datakentän juoksuun Garmin-kellossasi, liität asetuskoodin ja vaihdat näyttöjä. Lisäksi vastaukset yleisiin kysymyksiin.
+  h1: Ohje
+  intro: Näin saat Runner Pron kelloosi ja näyttämään juuri haluamaltasi.
+  coming: Runner Pro on tulossa pian Connect IQ Storeen. Voit suunnitella näyttösi jo nyt, ja alla olevat vaiheet ovat sitä varten, kun se julkaistaan.
+  code_h2: Siirrä suunnitelma kelloon
+  code_steps:
+    - Suunnittele näyttösi ja paina Kopioi koodi.
+    - Avaa puhelimessa Connect IQ Store -sovellus ja valitse Oma laite, sitten Runner Pro ja sitten Asetukset.
+    - Liitä koodi ”Setup code” -kenttään vanhan koodin tilalle ja tallenna.
+    - Uudet näytöt ovat valmiina, kun seuraavan kerran avaat juoksun. Jos suunnittelit tietokoneella, avaa sama sivu puhelimessa Lähetä puhelimeen -toiminnolla.
+  add_h2: Lisää se juoksuun
+  add_steps:
+    - Avaa kellossa Juoksu-toiminnon asetukset ja valitse Datanäytöt.
+    - Lisää uusi näyttö tai muokkaa vanhaa ja valitse yhden kentän asettelu.
+    - Valitse kenttään Connect IQ ja sitten Runner Pro.
+    - Paina aloituspainiketta ja juokse. Käytä yhden kentän asettelua, niin Runner Pro saa koko näytön käyttöönsä.
+  add_note: Näiden valikoiden nimet vaihtelevat hieman kellosta toiseen.
+  faq_h2: Kysymykset
+  faq:
+    - q: Miten näen muut näyttöni?
+      a: Ne vaihtuvat itsestään 10 sekunnin välein, ellet valitse muuta aikaa. Voit myös valita näytön, joka näytetään kierroksen päättyessä tai noustessasi. Joissain kosketusnäyttökelloissa napautus näyttää seuraavan.
+    - q: Toimiiko koodini jatkossakin?
+      a: Kyllä. Koodi aukeaa jokaisessa Runner Pron ja tämän sivuston versiossa, vanhemmassa ja uudemmassa. Jos vanhempi sovellus kohtaa jotain, mitä se ei tunne, se näyttää kaiken muun ja kertoo, että päivitys on saatavilla.
+    - q: Mistä sykealueet tulevat?
+      a: Kellostasi. Tämän sivun esikatselu käyttää keksittyjä alueita. Jos asetat suunnittelutyökalussa omat rajat, käytetään niitä.
+    - q: Mihin vauhtia verrataan?
+      a: Tähänastiseen keskiarvoosi tai tavoitevauhtiin, jos olet asettanut sellaisen. Teho toimii samalla tavalla.
+    - q: Miksi kentässä näkyy kaksi viivaa?
+      a: Kellolla ei ole sille lukemaa. Teho vaatii sitä mittaavan kellon tai anturin, sää tulee puhelimesta ja reittikentät tarvitsevat reitin.
+    - q: Miksi sana tai mittari katosi?
+      a: Luvut ovat etusijalla. Kun näyttö on liian täynnä, Runner Pro jättää pienen mittarin pois ja vaihtaa sitten sanan kuvakkeeksi, jotta luvut pysyvät luettavina.
+    - q: Kellossani on neliönäyttö. Toimiiko se?
+      a: Kyllä, malleissa Venu Sq 2 ja Venu X1. Tämän sivun esikatselu piirtää vain pyöreitä kelloja, ja sinun kellossasi rengas näkyy kaistaleena yläreunassa.
+    - q: Mitä tiedätte minusta?
+      a: Emme mitään. Suunnittelutyökalu toimii selaimessasi, ja näyttösi tallennetaan vain sinne.
+setup:
+  title: Suunnittele Garminin juoksunäytöt | Runner Pro
+  app_name: Runner Pro -suunnittelutyökalu
+  description: Suunnittele Garmin-kellosi juoksun datanäytöt ilmaiseksi selaimessa. Aloita mallipohjasta, muokkaa kelloa napauttamalla ja kopioi asetuskoodisi.
+  h1: Suunnittele näyttösi
+  intro: Vaihda mikä tahansa luku napauttamalla sitä kellossa. Kun näyttö näyttää hyvältä, liitä koodi Runner Pron asetuksiin puhelimessa.
+  coming: Sovellus on tulossa pian. Säilytä koodisi siihen asti.
+  noscript: Suunnittelutyökalu vaatii JavaScriptin.
+  groups_label: Lenkin tyyppi
+  templates_label: Mallipohjat
+  screens_label: Näyttösi
+  panel_label: Asetukset
+  groups:
+    everyday: Arkilenkki
+    easy: Kevyt lenkki
+    long: Pitkä lenkki
+    progression: Kiihtyvä
+    tempo: Tempo
+    intervals: Intervallit
+    hills: Mäet ja polut
+    treadmill: Juoksumatto
+    form: Tekniikka ja teho
+  templates:
+    everyday: Arkilenkki
+    everyday-simple: Pidä se simppelinä
+    everyday-seven: Seitsemän kerralla
+    everyday-sun: Kirkas aurinko
+    everyday-weather: Sää silmällä
+    everyday-everything: Kaikki peliin
+    easy-simple: Pidä se simppelinä
+    easy-zone: Pysy alueella
+    easy-time: Pelkkä aika
+    long-simple: Pidä se simppelinä
+    long-pace: Vauhti edellä
+    long-heart: Syke edellä
+    long-finish: Milloin olen maalissa?
+    long-dark: Kotiin ennen pimeää
+    long-everything: Kaikki peliin
+    progression-simple: Pidä se simppelinä
+    progression-splits: Aina vain kovempaa
+    tempo-hold: Pidä vauhti
+    tempo-power: Vauhti ja teho
+    tempo-rings: Syke- ja vauhtirenkaat
+    intervals-workout: Seuraa harjoitusta
+    intervals-simple: Pidä se simppelinä
+    intervals-track: Ratakierrokset
+    intervals-walk: Juoksu ja kävely
+    hills-climb: Nousunäyttö
+    hills-route: Seuraa reittiä
+    hills-everything: Kaikki peliin
+    treadmill-simple: Pidä se simppelinä
+    treadmill-pass: Aika kulumaan
+    form-cadence: Kadenssi
+    form-power: Juokse teholla
+  runs:
+    easy: Kevyt lenkki
+    steady: Tasainen lenkki
+    fast: Vauhtilenkki
+    treadmill: Juoksumatto
+    hills: Mäkilenkki
+  steps:
+    template: Aloita mallipohjasta
+    watch: Kellosi
+    layout: Asettelu
+    fields: Kentät
+    look: Ulkoasu
+    look_sub: Kaikkien kenttien oletukset
+    ring: Rengas ja palkki
+    ring_sub: Näe yhdellä vilkaisulla, miten lenkki sujuu
+    change: Useita näyttöjä
+    change_sub: Milloin vaihdetaan ja missä järjestyksessä
+    fine: Hienosäätö
+    fine_sub: Yksiköt, tasoitus, valkoinen tausta
+  device_note: Näytön leveys on {mm} mm.
+  places:
+    top: Ylhäällä
+    bottom: Alhaalla
+    middle: Keskellä
+    row: Rivi {number}
+    graph: Kaavio
+    left: vasemmalla
+    centre: keskellä
+    right: oikealla
+    both: "{down}, {across}"
+  one_screen: Yksi näyttö
+  own_short: Oma tyyli
+  field_of: "{number}/{count} · {where}"
+  tab_field: Kenttä
+  tab_style: Tyyli
+  popular: Suositut
+  previous: Edellinen kenttä
+  next: Seuraava kenttä
+  use_code: Käytä koodia
+  default_is: Oletus on {value}.
+  screen: Näyttö {number}
+  screens:
+    other: "{count} näyttöä"
+    one: "{count} näyttö"
+  add_screen: Lisää näyttö
+  play: Toista
+  stop: Pysäytä
+  shake: Heiluta
+  still: Pidä paikallaan
+  actual: Oikea koko
+  enlarged: Suuri koko
+  undo: Kumoa
+  size_help: Pidä kelloasi näyttöä vasten ja vedä, kunnes näytöt ovat samankokoiset. Tämän kellon näyttö on {mm} mm leveä.
+  sample: Esimerkkilenkki
+  read: Pienin päänumero on tällä kellolla {mm} mm korkea, {verdict}.
+  verdicts:
+    any: helppo lukea missä tahansa vauhdissa
+    most: riittävä useimmille lenkeille
+    easy: parempi kevyille lenkeille
+    hard: vaikea lukea liikkeessä
+  dropped: Osa sanoista tai mittareista on jätetty pois, jotta luvut pysyvät isoina.
+  change_place: "Vaihda: {name}"
+  change_own: "Vaihda: {name} (oma tyyli)"
+  graph_shows: Kaavio näyttää
+  numbers_only: Vain luvut
+  with_graph: Kaavion kanssa
+  graph_hint: Korkeus, syke, vauhti, väliajat, kadenssi tai aika alueilla.
+  defaults_all:
+    other: Tässä tekemäsi valinnat koskevat kaikkia kenttiä kaikilla {count} näytöllä. Jos haluat yhden kentän erilaiseksi, napauta sitä kellossa.
+    one: Tässä tekemäsi valinnat koskevat kaikkia näyttösi kenttiä. Jos haluat yhden kentän erilaiseksi, napauta sitä kellossa.
+  own_fields:
+    other: "{count} kentällä on oma tyyli, eivätkä ne muutu"
+    one: 1 kentällä on oma tyyli, eikä se muutu
+  on_screen: "{name}, näyttö {number}"
+  match:
+    other: Palauta ne kaikki oletuksiin
+    one: Palauta se oletuksiin
+  looks:
+    colour: Värikäs
+    words: Sanat
+    bold: Näyttävä
+    icons: Kuvakkeet
+    daylight: Päivänvalo
+    plain: Pelkistetty
+  look_notes:
+    colour: Kuvakkeet, sanat ja mittarit
+    words: Ei kuvakkeita
+    bold: Koko ruudut vaihtavat väriä
+    icons: Isommat luvut
+    daylight: Tummaa valkoisella
+    plain: Valkoiset viivat, ei värejä
+  beside_each: Jokaisen luvun vieressä
+  shows:
+    both: Molemmat
+    icon: Kuvake
+    word: Sana
+    none: Ei mitään
+  shows_default:
+    both: kuvake ja sana
+    icon: kuvake
+    word: sana
+    none: ei mitään
+  auto_as: Automaattinen väri näkyy näin
+  autos:
+    gauge: Mittari
+    number: Luku
+    box: Koko ruutu
+    "off": Pois
+  autos_default:
+    gauge: mittari
+    number: luku
+    box: koko ruutu
+    "off": pois päältä
+  lines_h: Viivat osioiden välissä
+  lines:
+    none: Ei mitään
+    grey: Harmaa
+    white: Valkoinen
+    blue: Sininen
+  lines_light:
+    none: Ei mitään
+    grey: Harmaa
+    white: Musta
+    blue: Sininen
+  lines_hint: Viiva jätetään pois kohdista, joissa se kulkisi värillisen ruudun reunaa pitkin.
+  fine_tune: Hienosäätö
+  width_h: Viivan paksuus
+  widths:
+    thin: Ohut
+    medium: Keskitaso
+    thick: Paksu
+  light: Valkoinen tausta
+  light_note: Kirkkaaseen aurinkoon
+  icon_colours: Värilliset kuvakkeet
+  icon_colours_note: Ota pois, niin kuvakkeet ovat yksivärisiä
+  show_units: Näytä yksiköt
+  show_units_note: km, m ja W luvun perässä
+  safe: Värisokeille sopivat värit
+  safe_note: Punainen ja vihreä vaihtuvat väreiksi, jotka erottuvat toisistaan
+  units_h: Matkan ja vauhdin yksikkö
+  units:
+    watch: Kellon mukaan
+    km: Kilometrit
+    miles: Mailit
+  smoothing_h: Tasoitus
+  smooth:
+    pace: Vauhti
+    heart: Syke
+    cadence: Kadenssi
+  smooth_none: Pois
+  smooth_seconds: "{count} sekuntia"
+  correct: Kierrospainike korjaa matkan
+  correct_note: Siirtää matkan lähimpään kilometriin tai mailiin, kun painat kierrospainiketta merkin kohdalla
+  ring_h: Rengas reunalla
+  ring_kinds:
+    none: Ei mitään
+    one: Yksi rengas
+    two: Kaksi puolikasta
+  ring_shows: Rengas näyttää
+  ring_left: Vasen puoli näyttää
+  ring_right: Oikea puoli näyttää
+  thick: Paksu rengas
+  thick_note: Näkyy paremmin, vie hieman tilaa
+  thick_no: Pysyy ohuena, kun kenttiä on kahdeksan tai yhdeksän, jotta niille jää tilaa
+  bar_h: Palkki keskellä
+  goals_h: Tavoitteet
+  goal_distance: Matka, km
+  goal_time: Aika, minuuttia
+  goal_pace: Tavoitevauhti per km tai maili, kellosi yksikön mukaan
+  goal_pace_empty: Keskiarvosi
+  goal_power: Tavoiteteho watteina
+  every_h: Näytön vaihtoväli
+  never: Ei koskaan
+  seconds: "{count} s"
+  tap: Vaihda napauttamalla
+  tap_note: Kosketusnäytöillä, jotka välittävät napautukset datakentille
+  jump_lap: Siirry kierroksen päättyessä 10 sekunniksi
+  jump_climb: Siirry noustessasi
+  jump_none: Älä siirry
+  stop_averages: Keskiarvot, kun pysähdyt
+  stop_note: Vauhti, syke, kadenssi ja teho näyttävät keskiarvonsa, kunnes lähdet taas liikkeelle
+  earlier: Siirrä aiemmaksi
+  later: Siirrä myöhemmäksi
+  copy_screen: Kopioi
+  remove: Poista
+  follows: Tämä kenttä noudattaa kaikkien kenttien oletuksia.
+  has_own: Tällä kentällä on oma tyyli.
+  reset: Palauta oletukset
+  change_defaults: Muuta oletuksia
+  draw: Kaavio
+  find: Hae kaikista {count} kentästä
+  find_label: Hae kenttiä
+  find_none: Yksikään kenttä ei vastaa hakua
+  beside_it: Vieressä
+  default: Oletus
+  colour_h: Väri
+  automatic: Automaattinen
+  more_colours: Lisää värejä
+  colour_name: Väri {number}
+  colour_as: Näytä väri näin
+  graph_colour: Värit
+  colour_limits: Hienosäädä värejä
+  colour_from: "{colour} alkaen"
+  limits_note: Nämä koskevat kaikkia kenttiä, joissa on sama värisääntö.
+  limits_reset: Palauta rajat
+  colours:
+    white: Valkoinen
+    grey: Harmaa
+    blue: Sininen
+    green: Vihreä
+    yellow: Keltainen
+    orange: Oranssi
+    red: Punainen
+    deepred: Tummanpunainen
+    purple: Violetti
+  rules:
+    heart: Lyöntiä minuutissa. Kunnes muutat näitä, kello käyttää omia sykealueitasi.
+    cadence: Askelta minuutissa, Garminin julkaisemien kadenssialueiden mukaan.
+    pace: Sekunteja hitaammin (+) tai nopeammin (−) kuin tavoitevauhtisi, tai keskiarvosi, jos et ole asettanut tavoitetta.
+    power: Prosentteja yli (+) tai alle (−) tavoitetehosi, tai keskiarvosi, jos et ole asettanut tavoitetta.
+    slope: Prosentteina, lähellä Garminin nousuvärejä.
+    effect: Garminin asteikko 0–5.
+    body: Asteikon yläraja on 100.
+    charge: Prosentteina.
+    warmth: Celsiusasteina.
+    rain: Prosentteina.
+    daylight: Minuutteja auringonlaskuun.
+  code_h: Asetuskoodisi
+  code_length: "{count}/{most} merkkiä"
+  copy: Kopioi koodi
+  copied: Kopioitu
+  copy_failed: Kopiointi ei onnistunut. Valitse koodi ja kopioi se.
+  phone: Lähetä puhelimeen
+  phone_h: Teitkö sen tietokoneella?
+  phone_text: Osoita tätä puhelimen kameralla. Sama suunnitelma aukeaa puhelimeen valmiina kopioitavaksi.
+  copy_link: Kopioi linkki
+  open_h: Avaa asetuskoodi
+  open_text: Liitä koodi tai linkki ja jatka siitä. Voit kumota tämän.
+  open_label: Asetuskoodi tai linkki
+  open_do: Avaa
+  open_bad: Tämä ei ole kokonainen asetuskoodi. Kopioi se uudelleen, RP:stä loppuun asti.
+  open_newer: Tämä koodi on tehty tämän sivun uudemmalla versiolla, eikä kaikkea voida näyttää tässä. Lataa sivu uudelleen, niin saat uusimman version.
+  open_done: Näytöt avattu.
+  close: Sulje
+  how_help: Kaikki vaiheet ja apua
+names:
+  groups:
+    Time and laps: Aika ja kierrokset
+    Distance: Matka
+    Pace and speed: Vauhti ja nopeus
+    Goals and finish times: Tavoitteet ja loppuajat
+    Heart rate: Syke
+    Cadence and stride: Kadenssi ja askel
+    Power: Teho
+    Effort: Rasitus
+    Hills: Mäet
+    Navigation: Navigointi
+    Weather: Sää
+    Workout: Harjoitus
+    Watch: Kello
+  fields:
+    CLOCK: Kellonaika
+    TIMER: Ajanotto
+    ELAPSED: Kulunut aika (tauot mukana)
+    MOVING_TIME: Liikkumisaika
+    STOPPED_TIME: Pysähdysaika
+    LAP_COUNT: Kierroksen numero
+    LAP_TIME: Kierrosaika
+    LAST_LAP_TIME: Viime kierroksen aika
+    DISTANCE: Matka
+    LAP_DISTANCE: Kierroksen matka
+    LAST_LAP_DISTANCE: Viime kierroksen matka
+    PACE: Vauhti
+    AVG_PACE: Keskivauhti
+    LAP_PACE: Kierroksen vauhti
+    LAST_LAP_PACE: Viime kierroksen vauhti
+    ROLLING_PACE: Viime km:n tai mailin vauhti
+    MOVING_PACE: Keskivauhti liikkeellä
+    BEST_PACE: Paras vauhti
+    GRADE_PACE: Kaltevuuskorjattu vauhti
+    LAP_GRADE_PACE: Kierroksen kaltevuuskorjattu vauhti
+    SPEED: Nopeus
+    AVG_SPEED: Keskinopeus
+    LAP_SPEED: Kierroksen nopeus
+    MAX_SPEED: Suurin nopeus
+    TO_GO: Matkaa jäljellä matkatavoitteeseen
+    AHEAD_TIME: Aikaero tavoitevauhtiin
+    AHEAD_DISTANCE: Matkaero tavoitevauhtiin
+    FINISH_5K: 5 km:n aika
+    FINISH_5M: 5 mailin aika
+    FINISH_10K: 10 km:n aika
+    FINISH_15K: 15 km:n aika
+    FINISH_10M: 10 mailin aika
+    FINISH_HALF: Puolimaratonin aika
+    FINISH_30K: 30 km:n aika
+    FINISH_MARATHON: Maratonin aika
+    FINISH_50K: 50 km:n aika
+    FINISH_50M: 50 mailin aika
+    FINISH_100K: 100 km:n aika
+    HEART_RATE: Syke
+    HR_ZONE: Sykealue (4,3 on kolmasosa alueen 4 läpi)
+    HR_PERCENT_MAX: Syke, % maksimista
+    HR_PERCENT_RESERVE: Syke, % reservistä
+    AVG_HR: Keskisyke
+    MAX_HR: Maksimisyke
+    LAP_HR: Kierroksen keskisyke
+    LAST_LAP_HR: Viime kierroksen keskisyke
+    TIME_IN_ZONE: Aika tällä sykealueella
+    BEATS_PER_UNIT: Sydämenlyönnit per km tai maili
+    CADENCE: Kadenssi
+    AVG_CADENCE: Keskikadenssi
+    LAP_CADENCE: Kierroksen keskikadenssi
+    MAX_CADENCE: Suurin kadenssi
+    STRIDE: Askelpituus
+    POWER: Teho
+    POWER_3S: Teho, 3 sekunnin keskiarvo
+    POWER_10S: Teho, 10 sekunnin keskiarvo
+    POWER_30S: Teho, 30 sekunnin keskiarvo
+    AVG_POWER: Keskiteho
+    LAP_POWER: Kierroksen keskiteho
+    LAST_LAP_POWER: Viime kierroksen keskiteho
+    MAX_POWER: Suurin teho
+    POWER_PER_KG: Teho painokiloa kohti
+    CALORIES: Kalorit
+    CALORIES_PER_HOUR: Kalorit tunnissa
+    TRAINING_EFFECT: Aerobinen harjoitusvaikutus
+    BODY_BATTERY: Body Battery
+    RESPIRATION: Hengitystä minuutissa
+    ELEVATION: Korkeus
+    ASCENT: Kokonaisnousu
+    DESCENT: Kokonaislasku
+    LAP_ASCENT: Kierroksen nousu
+    LAP_DESCENT: Kierroksen lasku
+    GRADE: Kaltevuus (%)
+    VERTICAL_SPEED: Nousunopeus tunnissa
+    MAX_ELEVATION: Korkein kohta
+    DIST_TO_DEST: Matka reitin loppuun
+    DIST_TO_NEXT: Matka seuraavaan reittipisteeseen
+    TIME_TO_DEST: Aika reitin loppuun
+    ETA_DEST: Kellonaika, jolloin olet perillä
+    OFF_COURSE: Etäisyys reitiltä
+    HEADING: Kulkusuunta
+    DIST_FROM_START: Etäisyys lähtöön linnuntietä
+    DIR_TO_START: Lähdön suunta
+    WEATHER_TEMP: Lämpötila (puhelimesta)
+    CONDITIONS: Sää (puhelimesta)
+    WIND: Tuulen nopeus ja suunta (puhelimesta)
+    RAIN_CHANCE: Sateen todennäköisyys (puhelimesta)
+    RAIN_AHEAD: Tunteja todennäköiseen sateeseen (puhelimesta)
+    SUN_NEXT: Seuraava auringonnousu tai -lasku
+    DAYLIGHT_LEFT: Päivänvaloa jäljellä
+    WORKOUT_STEP: Harjoitusvaihe ja toisto
+    STEP_LEFT: Aikaa tai matkaa jäljellä vaiheessa
+    BATTERY: Akku
+    GPS: GPS-signaali
+  layouts:
+    TWO: Kaksi
+    THREE: Kolme
+    HERO: Yksi iso, kaksi pientä
+    FOUR: Neljä
+    SQUARE: Neliruutu
+    FIVE: Viisi
+    FIVE_TOP: Viisi, yksi ylhäällä
+    SIX: Kuusi
+    PAIRS: Kolme paria
+    SEVEN: Seitsemän
+    SEVEN_ACROSS: Seitsemän, kolme rinnan
+    EIGHT: Kahdeksan
+    NINE: Yhdeksän
+    THREE_GRAPH: Kolme ja kaavio
+    FOUR_GRAPH: Neljä ja kaavio
+    SIX_GRAPH: Kuusi ja kaavio
+  graphs:
+    GRAPH_ELEVATION: Korkeus, väri kaltevuuden mukaan
+    GRAPH_HEART: Syke, väri alueen mukaan
+    GRAPH_PACE: Vauhti, pylväs 200 m:n tai mailin kahdeksasosan välein
+    GRAPH_SPLITS: Vauhti, pylväs joka kilometriltä tai maililta
+    GRAPH_CADENCE: Kadenssi
+    GRAPH_ZONES: Aika kullakin sykealueella
+  rings:
+    NOTHING: Ei mitään
+    HEART: Sykealueet
+    CADENCE: Kadenssi
+    PACE: Vauhti tavoitteeseen nähden
+    SLOPE: Kaltevuus
+    DISTANCE: Matkatavoite
+    TIME: Aikatavoite
+    LAP: Nykyinen km tai maili
+    STEP: Harjoitusvaihe
+    ZONES: Aika kullakin sykealueella
+    CHARGE: Kellon akku

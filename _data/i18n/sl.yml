@@ -1,0 +1,630 @@
+# Slovenščina, from en.yml: see Languages in the README
+common:
+  app: Runner Pro
+  skip: Preskoči na vsebino
+  menu_label: Glavni meni
+  menu_open: Meni
+  brand: Runner
+  brand_pro: Pro
+  nav:
+    more: Funkcije
+    fields: Polja
+    layouts: Postavitve
+    help: Pomoč
+    setup: Oblikuj zaslone
+    setup_short: Oblikuj
+    language: Jezik
+  coming: Kmalu v trgovini Connect IQ Store
+  sharing_picture: Ura Garmin prikazuje tempo, razdaljo, čas, srčni utrip in kadenco, ob njej pa so besede „Your run. Your screens.“
+  footer_label: Noga strani
+  languages_label: Jeziki
+  footer_by: "avtor:"
+  footer_walker: Walker Pro za hodce
+  footer_garmin: Garmin ni izdelal aplikacije Runner Pro in je ne priporoča. Garmin, Connect IQ, fēnix, Forerunner, epix, Venu in Body Battery so blagovne znamke družbe Garmin Ltd. ali njenih hčerinskih družb.
+home:
+  title: "Runner Pro: podatkovno polje za tekače na urah Garmin"
+  description: Eno polje za Garmin, poljuben tekaški zaslon. 94 polj, 16 postavitev, živi grafi, obroči in barvne cone. Oblikuj v brskalniku in prenesi na uro.
+  eyebrow: Podatkovno polje Garmin · Za vsak tek
+  h1: Tvoj tek.
+  h1_glow: Tvoji zasloni.
+  intro: Runner Pro eno podatkovno polje Garmin spremeni v kateri koli tekaški zaslon, ki si ga zamisliš. Velike, jasne številke, ki se same obarvajo, grafi, ki rastejo med tekom, in do šest zaslonov, ki se menjajo sami.
+  start: Oblikuj svoje zaslone
+  picture: Tekač z naglavno svetilko na grebenu ob prvem svitu, v ozadju meglenomodri hribi
+  facts:
+    fields: polj
+    layouts: postavitev
+    screens: zaslonov v enem
+    watches: ur Garmin
+  pitch:
+    eyebrow: Brez zoprnih menijev na uri
+    h2: Zaslone oblikuj kar v brskalniku.
+    text: Garminovi nastavitveni zasloni niso narejeni za kaj takega. Tukaj tapneš številko, ki jo želiš spremeniti, in spremembo takoj vidiš na risbi svoje ure.
+    cta: Odpri urejevalnik
+  steps:
+    - title: Začni s predlogo
+      text: Izberi vrsto teka, nato pa predlogo, ki ti je najbližje.
+    - title: Tapni številko in jo spremeni
+      text: Katero koli polje, na katerem koli mestu, na do šestih zaslonih.
+    - title: Prilepi kodo na telefonu
+      text: Vsa tvoja zasnova je en kratek kos besedila. Runner Pro ga prebere in zasloni so na tvoji uri.
+  templates:
+    eyebrow: Predloge
+    h2: Kakšen tek je danes na sporedu?
+    text: "Pripravljenih predlog: {templates}, od dveh ogromnih številk do vsega naenkrat. Uporabi jo tako, kot je, ali jo odpri in spremeni, kar hočeš."
+  more:
+    eyebrow: Več kot številke
+    h2: Vidiš, kako ti gre, ne da bi kaj bral.
+    text: Obroči, trakovi in barve opravijo svoje, že ko ošineš zaslon.
+    cards:
+      - title: Obroči ob robu
+        text: Srčne cone, tempo, kadenca, razdalja ali koraki treninga ob robu zaslona. Lahko ga tudi razdeliš na pol, vsako stran za svoj podatek.
+      - title: Cela polja, ki zasvetijo
+        text: Polje za številko se obarva v barvo tvoje cone, zato jo prepoznaš že s kotičkom očesa.
+      - title: Zasloni, ki se menjajo sami
+        text: Po časovniku, ob koncu kroga ali ko se cesta postavi pokonci. Med tekom ti ni treba pritiskati gumbov.
+      - title: Temno ali za sonce
+        text: Črno na belem za močno sonce, belo na črnem za vse drugo, in barve, ki se ločijo tudi pri barvni slepoti.
+  colour:
+    h2: Barve, ki nekaj povedo.
+    text: Srčni utrip, tempo, kadenca, moč, naklon in še kaj se obarvajo sami. Premakni drsnik in izberi, kako izrazito naj bo.
+    label: Srčni utrip
+    ways:
+      gauge: Merilnik
+      number: Barvna številka
+      box: Celo polje
+      "off": Brez barve
+  graphs:
+    eyebrow: Grafi
+    h2: Šest grafov, ki nastajajo med tekom.
+    text: Vsak se začne na štartu in raste s tvojim tekom, obarvan glede na napor.
+    names:
+      GRAPH_ELEVATION: Višina
+      GRAPH_HEART: Srčni utrip
+      GRAPH_SPLITS: Delni časi
+      GRAPH_PACE: Tempo
+      GRAPH_CADENCE: Kadenca
+      GRAPH_ZONES: Čas v conah
+    each:
+      GRAPH_ELEVATION: Dosedanji hribi, obarvani glede na strmino
+      GRAPH_HEART: Tvoj srčni utrip, obarvan po conah
+      GRAPH_SPLITS: Stolpec za vsak km ali miljo, višji pri hitrejšem teku
+      GRAPH_PACE: Tempo po kratkih odsekih, za intervale in pospeševanja
+      GRAPH_CADENCE: Vsaka meritev kot pika, v Garminovih barvah za kadenco
+      GRAPH_ZONES: Minute v vsaki srčni coni
+  scrub:
+    eyebrow: Preizkusi
+    h2: Zapelji skozi tek.
+    text: To je izmišljen tek, izračunan tako, kot bi ga tvoja ura. Grafi rastejo, obroči se polnijo in številke menjajo barvo, ko je to pomembno.
+    label: Trenutek teka
+    value: "{distance} v {time}"
+  fields:
+    eyebrow: Polja
+    h2: Vsaka številka, ki si jo tekač lahko želi.
+    text: Vsaka ima svojo ikono in vsako lahko postaviš na katero koli mesto.
+  layouts:
+    eyebrow: Postavitve
+    h2: Od dveh ogromnih številk do devetih.
+    text: Velikosti so izračunane v milimetrih za tvojo uro, zato so številke tako velike, kot je le mogoče. Tapni postavitev in začni z njo.
+  details:
+    eyebrow: Podrobnosti
+    h2: Drobnarije, narejene, kot je treba.
+    cards:
+      - title: Nič se nikoli ne dotika
+        text: Besedilo, ikone in obroči v vsaki postavitvi ohranijo razmik. Ko se številka podaljša, se beseda ali merilnik umakne.
+      - title: Umirjen tempo
+        text: Povpreči tempo, srčni utrip in kadenco čez toliko sekund, kolikor želiš, da številke ne skačejo več.
+      - title: Tvoje cone
+        text: Barve srčnega utripa uporabljajo cone, ki so že na tvoji uri. Če raje, spremeni katero koli mejo.
+      - title: Krogi, ki se ujemajo
+        text: Ob oznaki pritisni gumb za krog in Runner Pro lahko razdaljo premakne na najbližji km ali miljo.
+      - title: Časi v cilju
+        text: Poglej, kdaj bi pri trenutnem tempu pretekel 5K, 10K, polmaraton in več.
+      - title: Kode, ki vedno delujejo
+        text: Nastavitvena koda se odpre v vsaki različici Runner Pro, starejši ali novejši, zato jo lahko shraniš in deliš.
+  faq:
+    eyebrow: Vprašanja
+    h2: Dobro je vedeti.
+    items:
+      - q: Ga lahko uporabljam že zdaj?
+        a: Urejevalnik že. Sam Runner Pro pride kmalu v trgovino Connect IQ Store. Kode, ki jih ustvariš zdaj, bodo delovale, ko bo na voljo.
+      - q: Kako eno podatkovno polje prikaže cel zaslon?
+        a: Dodaš zaslon z Garminovo postavitvijo z enim poljem in vanj vstaviš Runner Pro. Ta vse nariše znotraj tega prostora.
+      - q: Kilometri ali milje?
+        a: Oboje. Runner Pro upošteva enote na tvoji uri ali pa jih izbereš po svoje.
+      - q: Potrebujem račun?
+        a: Ne, in oglasov ni. Tvoje zasnove ostanejo v tvojem brskalniku in v kodah, ki jih kopiraš.
+  watches_q: Na katerih urah deluje?
+  watches_a: Na 86 urah Garmin, od fēnix 6 Pro in Forerunner 255 do najnovejših modelov.
+  end:
+    h2: Uredi si ga, še preden izide.
+    text: Urejevalnik že deluje. Sestavi svoje zaslone zdaj in shrani kodo.
+help:
+  title: "Pomoč za Runner Pro: polje za tekače na urah Garmin"
+  description: Kako k teku na uri Garmin dodaš podatkovno polje Runner Pro, prilepiš nastavitveno kodo in menjaš zaslone, ter odgovori na pogosta vprašanja.
+  h1: Pomoč
+  intro: Kako spraviš Runner Pro na uro in ga urediš po svoje.
+  coming: Runner Pro pride kmalu v trgovino Connect IQ Store. Zaslone lahko oblikuješ že zdaj, spodnji koraki pa bodo uporabni, ko bo na voljo.
+  code_h2: Prenesi zasnovo na uro
+  code_steps:
+    - Oblikuj zaslone in pritisni Kopiraj kodo.
+    - Na telefonu odpri aplikacijo Connect IQ Store in izberi Moja naprava, nato Runner Pro, nato Nastavitve.
+    - Prilepi kodo v polje „Setup code“ namesto stare in shrani.
+    - Novi zasloni te čakajo, ko naslednjič odpreš tek. Če oblikuješ na računalniku, z gumbom Pošlji na telefon odpreš isto stran še tam.
+  add_h2: Dodaj ga k teku
+  add_steps:
+    - Na uri odpri nastavitve aktivnosti Tek in izberi Podatkovni zasloni.
+    - Dodaj nov zaslon ali uredi obstoječega in izberi postavitev z enim poljem.
+    - Za to polje izberi Connect IQ, nato Runner Pro.
+    - Pritisni start in teci. Uporabi postavitev z enim poljem, da Runner Pro dobi cel zaslon.
+  add_note: Imena teh menijev se med urami nekoliko razlikujejo.
+  faq_h2: Vprašanja
+  faq:
+    - q: Kako vidim druge zaslone?
+      a: Menjajo se sami, vsakih 10 sekund, če ne izbereš drugega časa. Izbereš lahko tudi zaslon, ki se pokaže ob koncu kroga ali med vzponom. Na nekaterih urah z zaslonom na dotik dotik pokaže naslednjega.
+    - q: Bo moja koda delovala še naprej?
+      a: Da. Koda se odpre v vsaki različici aplikacije Runner Pro in tega spletnega mesta, starejši ali novejši. Če starejša aplikacija naleti na kaj, česar ne pozna, prikaže vse drugo in te opozori, da je na voljo posodobitev.
+    - q: Od kod so srčne cone?
+      a: Iz tvoje ure. Predogled tukaj uporablja izmišljene cone. Če v urejevalniku nastaviš svoje meje, se uporabijo te.
+    - q: S čim se primerja tempo?
+      a: S tvojim dosedanjim povprečjem ali s ciljnim tempom, če ga nastaviš. Pri moči je enako.
+    - q: Zakaj polje prikazuje dve črtici?
+      a: Ura zanj nima podatka. Moč potrebuje uro ali senzor, ki jo meri, vreme pride iz telefona, polja za progo pa potrebujejo progo.
+    - q: Zakaj je izginila beseda ali merilnik?
+      a: Številke imajo prednost. Ko je zaslon prepoln, Runner Pro najprej izpusti merilnik, nato besedo zamenja z ikono, da številke ostanejo berljive.
+    - q: Moja ura ima oglat zaslon. Bo delovalo?
+      a: Da, na urah Venu Sq 2 in Venu X1. Predogled tukaj riše le okrogle ure, na tvoji pa se obroč spremeni v trak na vrhu.
+    - q: Kaj veš o meni?
+      a: Nič. Urejevalnik teče v tvojem brskalniku in tvoji zasloni so shranjeni samo tam.
+setup:
+  title: Zasloni za tekače na uri Garmin | Runner Pro
+  app_name: Urejevalnik Runner Pro
+  description: Brezplačno v brskalniku oblikuj podatkovne zaslone za tek na uri Garmin. Začni s predlogo, tapni uro za spremembe in kopiraj nastavitveno kodo.
+  h1: Oblikuj svoje zaslone
+  intro: Tapni katero koli številko na uri in jo spremeni. Ko ti je videz všeč, na telefonu prilepi kodo v nastavitve Runner Pro.
+  coming: Aplikacija pride kmalu. Shrani kodo do takrat.
+  noscript: Urejevalnik potrebuje JavaScript.
+  groups_label: Vrsta teka
+  templates_label: Predloge
+  screens_label: Tvoji zasloni
+  panel_label: Nastavitve
+  groups:
+    everyday: Vsak dan
+    easy: Lahek tek
+    long: Dolgi tek
+    progression: Stopnjevanje
+    tempo: Tempo tek
+    intervals: Intervali
+    hills: Hribi in trail
+    treadmill: Tekalna steza
+    form: Tehnika in moč
+  templates:
+    everyday: Vsak dan
+    everyday-simple: Čim preprosteje
+    everyday-seven: Sedem na en pogled
+    everyday-sun: Močno sonce
+    everyday-weather: Pozor na vreme
+    everyday-everything: Daj mi vse
+    easy-simple: Čim preprosteje
+    easy-zone: Ostani v coni
+    easy-time: Samo čas
+    long-simple: Čim preprosteje
+    long-pace: V ospredju tempo
+    long-heart: V ospredju srce
+    long-finish: Kdaj bom na cilju?
+    long-dark: Doma pred temo
+    long-everything: Daj mi vse
+    progression-simple: Čim preprosteje
+    progression-splits: Vsakič hitreje
+    tempo-hold: Drži tempo
+    tempo-power: Tempo in moč
+    tempo-rings: Obroča za srce in tempo
+    intervals-workout: Sledi treningu
+    intervals-simple: Čim preprosteje
+    intervals-track: Krogi na stezi
+    intervals-walk: Tek in hoja
+    hills-climb: Za vzpone
+    hills-route: Sledi poti
+    hills-everything: Daj mi vse
+    treadmill-simple: Čim preprosteje
+    treadmill-pass: Za krajši čas
+    form-cadence: Kadenca
+    form-power: Tek po moči
+  runs:
+    easy: Lahek tek
+    steady: Enakomeren tek
+    fast: Hiter tek
+    treadmill: Steza
+    hills: Hribovit tek
+  steps:
+    template: Začni s predlogo
+    watch: Tvoja ura
+    layout: Postavitev
+    fields: Polja
+    look: Videz
+    look_sub: Privzeto za vsa polja
+    ring: Obroč in trak
+    ring_sub: Na en pogled vidiš, kako ti gre
+    change: Več zaslonov
+    change_sub: Kdaj se menjajo in njihov vrstni red
+    fine: Fine nastavitve
+    fine_sub: Enote, glajenje, belo ozadje
+  device_note: Zaslon meri {mm} mm v premeru.
+  places:
+    top: Zgoraj
+    bottom: Spodaj
+    middle: V sredini
+    row: Vrstica {number}
+    graph: Graf
+    left: levo
+    centre: na sredini
+    right: desno
+    both: "{down}, {across}"
+  one_screen: En zaslon
+  own_short: Ima svoj slog
+  field_of: "{number} od {count} · {where}"
+  tab_field: Polje
+  tab_style: Slog
+  popular: Priljubljena
+  previous: Prejšnje polje
+  next: Naslednje polje
+  use_code: Uporabi to kodo
+  default_is: "Privzeto: {value}."
+  screen: Zaslon {number}
+  screens:
+    one: "{count} zaslon"
+    two: "{count} zaslona"
+    few: "{count} zasloni"
+    other: "{count} zaslonov"
+  add_screen: Dodaj zaslon
+  play: Predvajaj
+  stop: Ustavi
+  shake: Stresaj
+  still: Umiri
+  actual: Prava velikost
+  enlarged: Povečano
+  undo: Razveljavi
+  size_help: Prisloni uro k zaslonu in vleci, dokler se zaslona ne ujemata. Ta meri {mm} mm v premeru.
+  sample: Vzorčni tek
+  read: Najmanjša glavna številka je na tej uri visoka {mm} mm, {verdict}.
+  verdicts:
+    any: lahko berljiva pri vsakem tempu
+    most: dovolj dobra za večino tekov
+    easy: primernejša za lahkoten tek
+    hard: težko berljiva med gibanjem
+  dropped: Nekaj besed ali merilnikov je izpuščenih, da so številke lahko velike.
+  change_place: "Spremeni: {name}"
+  change_own: "Spremeni: {name} (ima svoj slog)"
+  graph_shows: Ta graf prikazuje
+  numbers_only: Samo številke
+  with_graph: Z grafom
+  graph_hint: Višina, srčni utrip, tempo, delni časi, kadenca ali čas v conah.
+  defaults_all:
+    one: Kar izbereš tukaj, velja za vsa polja na tvojem zaslonu. Če naj bo katero drugačno, ga tapni na uri.
+    two: Kar izbereš tukaj, velja za vsa polja na zaslonih (skupaj {count}). Če naj bo katero drugačno, ga tapni na uri.
+    few: Kar izbereš tukaj, velja za vsa polja na vseh {count} zaslonih. Če naj bo katero drugačno, ga tapni na uri.
+    other: Kar izbereš tukaj, velja za vsa polja na vseh {count} zaslonih. Če naj bo katero drugačno, ga tapni na uri.
+  own_fields:
+    one: 1 polje ima svoj slog in se ne bo spremenilo
+    two: "{count} polji imata svoj slog in se ne bosta spremenili"
+    few: "{count} polja imajo svoj slog in se ne bodo spremenila"
+    other: "{count} polj ima svoj slog in se ne bo spremenilo"
+  on_screen: "{name}, zaslon {number}"
+  match:
+    one: Ponastavi ga na privzeto
+    two: Ponastavi obe na privzeto
+    few: Ponastavi vsa na privzeto
+    other: Ponastavi vsa na privzeto
+  looks:
+    colour: Barve
+    words: Besede
+    bold: Krepko
+    icons: Ikone
+    daylight: Dnevni
+    plain: Preprosto
+  look_notes:
+    colour: Ikone, besede in merilniki
+    words: Brez ikon
+    bold: Cela polja menjajo barvo
+    icons: Večje številke
+    daylight: Temno na belem
+    plain: Bele črte, brez barv
+  beside_each: Ob vsaki številki
+  shows:
+    both: Oboje
+    icon: Ikona
+    word: Beseda
+    none: Nič
+  shows_default:
+    both: ikona in beseda
+    icon: ikona
+    word: beseda
+    none: nič
+  auto_as: Samodejna barva kot
+  autos:
+    gauge: Merilnik
+    number: Številka
+    box: Celo polje
+    "off": Brez
+  autos_default:
+    gauge: merilnik
+    number: številka
+    box: celo polje
+    "off": brez
+  lines_h: Črte med razdelki
+  lines:
+    none: Brez
+    grey: Sive
+    white: Bele
+    blue: Modre
+  lines_light:
+    none: Brez
+    grey: Sive
+    white: Črne
+    blue: Modre
+  lines_hint: Črta se izpusti, kjer bi potekala ob obarvanem polju.
+  fine_tune: Fine nastavitve
+  width_h: Debelina črt
+  widths:
+    thin: Tanke
+    medium: Srednje
+    thick: Debele
+  light: Belo ozadje
+  light_note: Za močno sonce
+  icon_colours: Barvne ikone
+  icon_colours_note: Izklopi za enobarvne ikone
+  show_units: Prikaži enote
+  show_units_note: km, m in W za številko
+  safe: Barve za barvno slepe
+  safe_note: Rdečo in zeleno zamenjajo barve, ki jih lažje ločiš
+  units_h: Razdalja in tempo v
+  units:
+    watch: Kot na uri
+    km: Kilometri
+    miles: Milje
+  smoothing_h: Glajenje
+  smooth:
+    pace: Tempo
+    heart: Srčni utrip
+    cadence: Kadenca
+  smooth_none: Brez
+  smooth_seconds: "{count} s"
+  correct: Gumb za krog popravi razdaljo
+  correct_note: Ko pri oznaki pritisneš gumb za krog, jo premakne na najbližji km ali miljo
+  ring_h: Obroč ob robu
+  ring_kinds:
+    none: Brez
+    one: En obroč
+    two: Dve polovici
+  ring_shows: Obroč prikazuje
+  ring_left: Leva polovica prikazuje
+  ring_right: Desna polovica prikazuje
+  thick: Debel obroč
+  thick_note: Bolje viden, vzame malo prostora
+  thick_no: Pri osmih ali devetih poljih ostane tanek, da je zanje dovolj prostora
+  bar_h: Trak čez sredino
+  goals_h: Cilji
+  goal_distance: Razdalja, km
+  goal_time: Čas, minute
+  goal_pace: Ciljni tempo na km ali miljo, glede na enote tvoje ure
+  goal_pace_empty: Tvoje povprečje
+  goal_power: Ciljna moč v vatih
+  every_h: Preklop na naslednji zaslon vsakih
+  never: Nikoli
+  seconds: "{count} s"
+  tap: Menjava z dotikom
+  tap_note: Na zaslonih na dotik, ki dotike posredujejo podatkovnim poljem
+  jump_lap: Skok ob koncu kroga, za 10 sekund
+  jump_climb: Skok med vzpenjanjem
+  jump_none: Brez skoka
+  stop_averages: Povprečja, ko se ustaviš
+  stop_note: Tempo, srčni utrip, kadenca in moč kažejo povprečje, dokler se spet ne premakneš
+  earlier: Premakni prej
+  later: Premakni pozneje
+  copy_screen: Podvoji
+  remove: Odstrani
+  follows: To polje upošteva privzete nastavitve za vsa polja.
+  has_own: To polje ima svoj slog.
+  reset: Ponastavi na privzeto
+  change_defaults: Spremeni privzeto
+  draw: Graf
+  find: Išči med vsemi polji ({count})
+  find_label: Iskanje polj
+  find_none: Nobeno polje ne ustreza
+  beside_it: Ob številki
+  default: Privzeto
+  colour_h: Barva
+  automatic: Samodejno
+  more_colours: Več barv
+  colour_name: Barva {number}
+  colour_as: Barvo prikaži kot
+  graph_colour: Barve
+  colour_limits: Prilagodi meje barv
+  colour_from: "{colour} od"
+  limits_note: Veljajo za vsa polja s tem barvnim pravilom.
+  limits_reset: Ponastavi meje
+  colours:
+    white: Bela
+    grey: Siva
+    blue: Modra
+    green: Zelena
+    yellow: Rumena
+    orange: Oranžna
+    red: Rdeča
+    deepred: Temno rdeča
+    purple: Vijolična
+  rules:
+    heart: Udarci na minuto. Dokler tega ne spremeniš, ura uporablja tvoje srčne cone.
+    cadence: Koraki na minuto, po Garminovih objavljenih območjih kadence.
+    pace: Sekunde počasneje (+) ali hitreje (−) od ciljnega tempa oziroma od povprečja, če cilj ni nastavljen.
+    power: Odstotki nad (+) ali pod (−) ciljno močjo oziroma povprečjem, če cilj ni nastavljen.
+    slope: Odstotki, blizu Garminovim barvam za vzpone.
+    effect: Garminova lestvica od 0 do 5.
+    body: Od 100.
+    charge: Odstotki.
+    warmth: Stopinje Celzija.
+    rain: Odstotki.
+    daylight: Minute do sončnega zahoda.
+  code_h: Tvoja nastavitvena koda
+  code_length: "{count} od {most} znakov"
+  copy: Kopiraj kodo
+  copied: Kopirano
+  copy_failed: Kopiranje ni uspelo. Izberi kodo in jo kopiraj.
+  phone: Pošlji na telefon
+  phone_h: Narejeno na računalniku?
+  phone_text: Vanjo usmeri kamero telefona. Tam se odpre ista zasnova, pripravljena za kopiranje.
+  copy_link: Kopiraj povezavo
+  open_h: Odpri nastavitveno kodo
+  open_text: Prilepi kodo ali povezavo in nadaljuj tam, kjer se konča. To lahko razveljaviš.
+  open_label: Nastavitvena koda ali povezava
+  open_do: Odpri
+  open_bad: To ni cela nastavitvena koda. Kopiraj jo znova, od RP do konca.
+  open_newer: To kodo je ustvarila novejša različica te strani in nekaterih delov tukaj ni mogoče prikazati. Znova naloži stran, da dobiš najnovejšo različico.
+  open_done: Zasloni so odprti.
+  close: Zapri
+  how_help: Vsi koraki, s pomočjo
+names:
+  groups:
+    Time and laps: Čas in krogi
+    Distance: Razdalja
+    Pace and speed: Tempo in hitrost
+    Goals and finish times: Cilji in ciljni časi
+    Heart rate: Srčni utrip
+    Cadence and stride: Kadenca in korak
+    Power: Moč
+    Effort: Napor
+    Hills: Hribi
+    Navigation: Navigacija
+    Weather: Vreme
+    Workout: Trening
+    Watch: Ura
+  fields:
+    CLOCK: Ura dneva
+    TIMER: Štoparica
+    ELAPSED: Pretečeni čas (s premori)
+    MOVING_TIME: Čas gibanja
+    STOPPED_TIME: Čas mirovanja
+    LAP_COUNT: Številka kroga
+    LAP_TIME: Čas kroga
+    LAST_LAP_TIME: Čas zadnjega kroga
+    DISTANCE: Razdalja
+    LAP_DISTANCE: Razdalja kroga
+    LAST_LAP_DISTANCE: Razdalja zadnjega kroga
+    PACE: Tempo
+    AVG_PACE: Povprečni tempo
+    LAP_PACE: Tempo kroga
+    LAST_LAP_PACE: Tempo zadnjega kroga
+    ROLLING_PACE: Tempo zadnjega km ali milje
+    MOVING_PACE: Povprečni tempo v gibanju
+    BEST_PACE: Najboljši tempo
+    GRADE_PACE: Tempo, prilagojen naklonu
+    LAP_GRADE_PACE: Tempo kroga, prilagojen naklonu
+    SPEED: Hitrost
+    AVG_SPEED: Povprečna hitrost
+    LAP_SPEED: Hitrost kroga
+    MAX_SPEED: Največja hitrost
+    TO_GO: Preostala razdalja do tvojega cilja
+    AHEAD_TIME: Časovna prednost ali zaostanek za ciljnim tempom
+    AHEAD_DISTANCE: Prednost ali zaostanek v razdalji za ciljnim tempom
+    FINISH_5K: Čas na 5K
+    FINISH_5M: Čas na 5 miljah
+    FINISH_10K: Čas na 10K
+    FINISH_15K: Čas na 15K
+    FINISH_10M: Čas na 10 miljah
+    FINISH_HALF: Čas polmaratona
+    FINISH_30K: Čas na 30K
+    FINISH_MARATHON: Čas maratona
+    FINISH_50K: Čas na 50K
+    FINISH_50M: Čas na 50 miljah
+    FINISH_100K: Čas na 100K
+    HEART_RATE: Srčni utrip
+    HR_ZONE: Srčna cona (4.3 je tretjina poti skozi cono 4)
+    HR_PERCENT_MAX: Srčni utrip, % največjega
+    HR_PERCENT_RESERVE: Srčni utrip, % rezerve
+    AVG_HR: Povprečni srčni utrip
+    MAX_HR: Največji srčni utrip
+    LAP_HR: Povprečni srčni utrip kroga
+    LAST_LAP_HR: Povprečni srčni utrip zadnjega kroga
+    TIME_IN_ZONE: Čas v tej srčni coni
+    BEATS_PER_UNIT: Srčni utripi na km ali miljo
+    CADENCE: Kadenca
+    AVG_CADENCE: Povprečna kadenca
+    LAP_CADENCE: Povprečna kadenca kroga
+    MAX_CADENCE: Največja kadenca
+    STRIDE: Dolžina koraka
+    POWER: Moč
+    POWER_3S: Moč, povprečje 3 sekund
+    POWER_10S: Moč, povprečje 10 sekund
+    POWER_30S: Moč, povprečje 30 sekund
+    AVG_POWER: Povprečna moč
+    LAP_POWER: Povprečna moč kroga
+    LAST_LAP_POWER: Povprečna moč zadnjega kroga
+    MAX_POWER: Največja moč
+    POWER_PER_KG: Moč na kg tvoje teže
+    CALORIES: Kalorije
+    CALORIES_PER_HOUR: Kalorije na uro
+    TRAINING_EFFECT: Aerobni učinek vadbe
+    BODY_BATTERY: Body Battery
+    RESPIRATION: Vdihi na minuto
+    ELEVATION: Nadmorska višina
+    ASCENT: Skupni vzpon
+    DESCENT: Skupni spust
+    LAP_ASCENT: Vzpon kroga
+    LAP_DESCENT: Spust kroga
+    GRADE: Naklon (%)
+    VERTICAL_SPEED: Hitrost vzpenjanja na uro
+    MAX_ELEVATION: Najvišja točka
+    DIST_TO_DEST: Razdalja do konca proge
+    DIST_TO_NEXT: Razdalja do naslednje točke na progi
+    TIME_TO_DEST: Čas do konca proge
+    ETA_DEST: Ura prihoda na konec proge
+    OFF_COURSE: Odmik od proge
+    HEADING: Smer
+    DIST_FROM_START: Zračna razdalja do štarta
+    DIR_TO_START: Smer proti štartu
+    WEATHER_TEMP: Temperatura (s telefona)
+    CONDITIONS: Vreme (s telefona)
+    WIND: Hitrost in smer vetra (s telefona)
+    RAIN_CHANCE: Verjetnost dežja (s telefona)
+    RAIN_AHEAD: Ure do verjetnega dežja (s telefona)
+    SUN_NEXT: Naslednji sončni vzhod ali zahod
+    DAYLIGHT_LEFT: Preostala dnevna svetloba
+    WORKOUT_STEP: Korak treninga in ponovitev
+    STEP_LEFT: Preostali čas ali razdalja v koraku
+    BATTERY: Baterija
+    GPS: Signal GPS
+  layouts:
+    TWO: Dve
+    THREE: Tri
+    HERO: Ena velika, dve mali
+    FOUR: Štiri
+    SQUARE: Štiri v kvadratu
+    FIVE: Pet
+    FIVE_TOP: Pet, ena na vrhu
+    SIX: Šest
+    PAIRS: Trije pari
+    SEVEN: Sedem
+    SEVEN_ACROSS: Sedem, tri v vrsti
+    EIGHT: Osem
+    NINE: Devet
+    THREE_GRAPH: Tri in graf
+    FOUR_GRAPH: Štiri in graf
+    SIX_GRAPH: Šest in graf
+  graphs:
+    GRAPH_ELEVATION: Višina, obarvana po naklonu
+    GRAPH_HEART: Srčni utrip, obarvan po conah
+    GRAPH_PACE: Tempo, stolpec na vsakih 200 m ali osmino milje
+    GRAPH_SPLITS: Tempo, stolpec za vsak km ali miljo
+    GRAPH_CADENCE: Kadenca
+    GRAPH_ZONES: Čas v vsaki srčni coni
+  rings:
+    NOTHING: Nič
+    HEART: Srčne cone
+    CADENCE: Kadenca
+    PACE: Tempo glede na cilj
+    SLOPE: Naklon
+    DISTANCE: Ciljna razdalja
+    TIME: Ciljni čas
+    LAP: Ta km ali milja
+    STEP: Korak treninga
+    ZONES: Čas v vsaki srčni coni
+    CHARGE: Baterija ure

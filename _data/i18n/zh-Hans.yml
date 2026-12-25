@@ -1,0 +1,618 @@
+# 简体中文, from en.yml: see Languages in the README
+common:
+  app: Runner Pro
+  skip: 跳到正文
+  menu_label: 主导航
+  menu_open: 菜单
+  brand: Runner
+  brand_pro: Pro
+  nav:
+    more: 功能
+    fields: 字段
+    layouts: 布局
+    help: 帮助
+    setup: 设计你的屏幕
+    setup_short: 设计
+    language: 语言
+  coming: 即将上架 Connect IQ Store
+  sharing_picture: 一块 Garmin 手表显示着配速、距离、时间、心率和步频，旁边写着“Your run. Your screens.”。
+  footer_label: 页脚
+  languages_label: 语言
+  footer_by: 作者
+  footer_walker: Walker Pro，为步行者打造
+  footer_garmin: Runner Pro 并非由 Garmin 制作或认可。Garmin、Connect IQ、fēnix、Forerunner、epix、Venu 和 Body Battery 是 Garmin Ltd. 或其子公司的商标。
+home:
+  title: Runner Pro：Garmin 手表的跑步数据字段
+  description: 一个 Garmin 数据字段，任意跑步屏幕。94 个字段、16 种布局、实时图表、圆环和区间配色。在浏览器里设计好，再复制到你的手表上。
+  eyebrow: Garmin 数据字段 · 每一种跑步
+  h1: 你的跑步，
+  h1_glow: 你的屏幕。
+  intro: Runner Pro 能把一个 Garmin 数据字段变成你想得到的任何跑步屏幕。数字又大又清楚，还会自动变色；图表随着你的脚步延伸；最多六个屏幕自动轮换。
+  start: 设计你的屏幕
+  picture: 天刚亮时，一位戴着头灯的跑者站在山脊上，远处是雾蒙蒙的蓝色群山
+  facts:
+    fields: 个字段
+    layouts: 种布局
+    screens: 个屏幕合一
+    watches: 款 Garmin 手表
+  pitch:
+    eyebrow: 不用再折腾手表菜单
+    h2: 在浏览器里设计你的屏幕。
+    text: Garmin 的设置界面做不了这种事。在这里，点一下想改的数字，马上就能在你那款手表的图样上看到效果。
+    cta: 打开设计器
+  steps:
+    - title: 从模板开始
+      text: 先选跑步类型，再挑最合你口味的那一个。
+    - title: 点数字就能改
+      text: 任何字段，放在任何位置，最多六个屏幕。
+    - title: 在手机上粘贴代码
+      text: 整套设计就是一小段文字。Runner Pro 读取后，屏幕就到了你的手表上。
+  templates:
+    eyebrow: 模板
+    h2: 今天跑什么？
+    text: "{templates} 套现成的屏幕方案，从两个超大数字到“全都要”。可以直接用，也可以打开后随意改。"
+  more:
+    eyebrow: 不只是数字
+    h2: 不用细看，就知道跑得怎么样。
+    text: 圆环、横条和颜色帮你代劳，余光一扫就够。
+    cards:
+      - title: 屏幕边缘的圆环
+        text: 沿着表盘边缘显示心率区间、配速、步频、距离或训练步骤。也可以一分为二，左右各一项。
+      - title: 整框点亮
+        text: 数字背后的方框会变成当前区间的颜色，余光一瞥就知道。
+      - title: 屏幕自动切换
+        text: 可以定时切换、一圈结束时切换，或在路开始上坡时切换。跑到一半不用按任何键。
+      - title: 深色或日光
+        text: 烈日下用白底黑字，其他时候用黑底白字；如果你是色盲，还有容易分辨的配色。
+  colour:
+    h2: 每种颜色都有含义。
+    text: 心率、配速、步频、功率、坡度等会自动变色。拖动滑块，再决定颜色要多醒目。
+    label: 心率
+    ways:
+      gauge: 小仪表
+      number: 彩色数字
+      box: 整框变色
+      "off": 不上色
+  graphs:
+    eyebrow: 图表
+    h2: 六种图表，边跑边画。
+    text: 每张图都从起跑线开始，随着你的脚步延伸，并按强度上色。
+    names:
+      GRAPH_ELEVATION: 海拔
+      GRAPH_HEART: 心率
+      GRAPH_SPLITS: 分段
+      GRAPH_PACE: 配速
+      GRAPH_CADENCE: 步频
+      GRAPH_ZONES: 区间时间
+    each:
+      GRAPH_ELEVATION: 一路跑过的起伏，按陡峭程度上色
+      GRAPH_HEART: 你的心率，按区间上色
+      GRAPH_SPLITS: 每公里或每英里一根柱，越快越高
+      GRAPH_PACE: 短距离分段配速，适合间歇和加速
+      GRAPH_CADENCE: 每次读数是一个点，沿用 Garmin 的步频配色
+      GRAPH_ZONES: 每个心率区间各跑了多少分钟
+  scrub:
+    eyebrow: 试一试
+    h2: 拖动看完一次跑步。
+    text: 这是一次虚构的跑步，按手表的算法推算。图表延伸，圆环填满，数字在关键时刻变色。
+    label: 跑步中的时刻
+    value: 用时 {time}，跑了 {distance}
+  fields:
+    eyebrow: 字段
+    h2: 跑者想看的数字，这里都有。
+    text: 每个字段都有专属图标，可以放在任何位置。
+  layouts:
+    eyebrow: 布局
+    h2: 从两个超大数字到九个。
+    text: 字号按你手表的实际毫米尺寸计算，让数字尽可能大。点任意一种，从它开始设计。
+  details:
+    eyebrow: 细节
+    h2: 小地方，也做到位。
+    cards:
+      - title: 元素绝不相碰
+        text: 任何布局里，文字、图标和圆环都互不挤压。数字变长时，文字标签或仪表会主动让位。
+      - title: 配速更平稳
+        text: 配速、心率和步频可以按你想要的秒数取平均，数字不再跳来跳去。
+      - title: 用你自己的区间
+        text: 心率配色沿用手表里已有的区间。想改哪个界限都可以。
+      - title: 圈距对得上
+        text: 在路标处按下计圈键，Runner Pro 可以把距离校正到最近的整公里或整英里。
+      - title: 完赛时间
+        text: 按当前配速，看看 5K、10K、半马等距离要多久跑完。
+      - title: 代码长期有效
+        text: 设置代码在 Runner Pro 的任何版本里都能打开，无论新旧，所以可以放心保存和分享。
+  faq:
+    eyebrow: 常见问题
+    h2: 先了解一下。
+    items:
+      - q: 现在能用了吗？
+        a: 设计器可以用了。Runner Pro 本身即将上架 Connect IQ Store。你现在生成的代码，到时候可以直接用。
+      - q: 一个数据字段怎么能显示整屏内容？
+        a: 你用 Garmin 的单字段布局添加一个屏幕，把 Runner Pro 放进去，它就在这块区域里绘制全部内容。
+      - q: 用公里还是英里？
+        a: 都行。Runner Pro 默认跟随手表的单位，你也可以自己选。
+      - q: 需要注册账户吗？
+        a: 不需要，也没有广告。你的设计只保存在你的浏览器和你复制的代码里。
+  watches_q: 支持哪些手表？
+  watches_a: 86 款 Garmin 手表，从 fēnix 6 Pro、Forerunner 255 到最新机型。
+  end:
+    h2: 还没发布，就先调成你的样子。
+    text: 设计器已经可以用了。现在就搭好屏幕，把代码存起来。
+help:
+  title: Runner Pro 帮助：设置 Garmin 跑步数据字段
+  description: 如何在 Garmin 手表的跑步活动中添加 Runner Pro 数据字段、粘贴设置代码、切换屏幕，以及常见问题的解答，跑者照着做就能上手。
+  h1: 帮助
+  intro: 把 Runner Pro 装到手表上，再调成你想要的样子。
+  coming: Runner Pro 即将上架 Connect IQ Store。你现在就可以设计屏幕，下面的步骤等上架后使用。
+  code_h2: 把设计放到手表上
+  code_steps:
+    - 设计好屏幕，点击“复制代码”。
+    - 在手机上打开 Connect IQ Store 应用，依次选择“我的设备”、Runner Pro、“设置”。
+    - 把代码粘贴到“Setup code”框里，替换原来的代码，然后保存。
+    - 下次打开跑步活动时，新屏幕就在那里了。如果是在电脑上设计的，用“发送到手机”在手机上打开同样的页面。
+  add_h2: 添加到跑步活动
+  add_steps:
+    - 在手表上打开“跑步”活动的设置，选择“数据屏幕”。
+    - 添加一个新屏幕或编辑现有屏幕，选择单字段布局。
+    - 在这个字段中选择 Connect IQ，然后选择 Runner Pro。
+    - 按开始键开跑。请使用单字段布局，这样 Runner Pro 才能占满整个屏幕。
+  add_note: 不同手表上，这些菜单的名称略有差别。
+  faq_h2: 常见问题
+  faq:
+    - q: 怎么查看其他屏幕？
+      a: 它们会自动切换，默认每 10 秒一次，间隔可以自己改。还可以指定在一圈结束时或爬坡时显示哪个屏幕。部分触屏手表点一下就能切到下一屏。
+    - q: 我的代码以后还能用吗？
+      a: 能。代码在 Runner Pro 和本网站的任何版本里都能打开，无论新旧。如果旧版应用遇到不认识的内容，它会照常显示其余部分，并提示你有更新。
+    - q: 心率区间从哪里来？
+      a: 来自你的手表。这里的预览用的是虚构区间。如果你在设计器里设了自己的界限，就以你设的为准。
+    - q: 配速是和什么比较的？
+      a: 和你到目前为止的平均值比较；如果设了目标配速，就和目标比较。功率也是一样。
+    - q: 为什么某个字段只显示两条横杠？
+      a: 说明手表没有这项读数。功率需要能测功率的手表或传感器，天气来自手机，路线类字段则需要先加载路线。
+    - q: 为什么文字标签或仪表不见了？
+      a: 数字优先。屏幕太挤时，Runner Pro 会先去掉小仪表，再用图标代替文字，保证数字看得清。
+    - q: 我的手表是方屏的，能用吗？
+      a: 能，支持 Venu Sq 2 和 Venu X1。这里的预览只画圆形手表，在你的手表上，圆环会变成顶部的一条横带。
+    - q: 你们掌握了我的哪些信息？
+      a: 什么都没有。设计器在你的浏览器里运行，你的方案也只保存在那里。
+setup:
+  title: 设计 Garmin 跑步数据屏幕 | Runner Pro 跑者工具
+  app_name: Runner Pro 设计器
+  description: 免费在浏览器里为 Garmin 手表设计跑步数据屏幕。从模板开始，点按手表图样即可修改，满意后复制设置代码，粘贴到手机上的应用里。
+  h1: 设计你的屏幕
+  intro: 点手表上的任意数字就能修改。满意了，就把代码粘贴到手机上 Runner Pro 的设置里。
+  coming: 应用即将推出。先把代码存好，到时候用。
+  noscript: 设计器需要启用 JavaScript。
+  groups_label: 跑步类型
+  templates_label: 模板
+  screens_label: 你的屏幕
+  panel_label: 设置
+  groups:
+    everyday: 日常
+    easy: 轻松跑
+    long: 长距离
+    progression: 渐加速
+    tempo: 节奏跑
+    intervals: 间歇跑
+    hills: 坡道与越野
+    treadmill: 跑步机
+    form: 跑姿与功率
+  templates:
+    everyday: 日常
+    everyday-simple: 简简单单
+    everyday-seven: 七项一眼看
+    everyday-sun: 烈日
+    everyday-weather: 盯着天气
+    everyday-everything: 全都要
+    easy-simple: 简简单单
+    easy-zone: 守住区间
+    easy-time: 只看时间
+    long-simple: 简简单单
+    long-pace: 专注配速
+    long-heart: 专注心率
+    long-finish: 几时跑完
+    long-dark: 天黑前到家
+    long-everything: 全都要
+    progression-simple: 简简单单
+    progression-splits: 一段快过一段
+    tempo-hold: 稳住配速
+    tempo-power: 配速与功率
+    tempo-rings: 心率配速双环
+    intervals-workout: 跟着训练走
+    intervals-simple: 简简单单
+    intervals-track: 场地圈
+    intervals-walk: 跑走结合
+    hills-climb: 爬坡屏
+    hills-route: 沿路线跑
+    hills-everything: 全都要
+    treadmill-simple: 简简单单
+    treadmill-pass: 消磨时间
+    form-cadence: 步频
+    form-power: 按功率跑
+  runs:
+    easy: 轻松跑
+    steady: 匀速跑
+    fast: 快速跑
+    treadmill: 跑步机
+    hills: 起伏路
+  steps:
+    template: 从模板开始
+    watch: 你的手表
+    layout: 布局
+    fields: 字段
+    look: 外观
+    look_sub: 所有字段的默认样式
+    ring: 圆环与横条
+    ring_sub: 一眼看出跑得怎么样
+    change: 多个屏幕
+    change_sub: 何时切换，按什么顺序
+    fine: 微调
+    fine_sub: 单位、平滑、白色背景
+  device_note: 屏幕宽 {mm} 毫米。
+  places:
+    top: 顶部
+    bottom: 底部
+    middle: 中部
+    row: 第 {number} 行
+    graph: 图表
+    left: 左侧
+    centre: 中间
+    right: 右侧
+    both: "{down}，{across}"
+  one_screen: 一个屏幕
+  own_short: 单独样式
+  field_of: 第 {number} 个，共 {count} 个 · {where}
+  tab_field: 字段
+  tab_style: 样式
+  popular: 常用
+  previous: 上一个字段
+  next: 下一个字段
+  use_code: 使用此代码
+  default_is: 默认为{value}。
+  screen: 屏幕 {number}
+  screens:
+    other: "{count} 个屏幕"
+  add_screen: 添加屏幕
+  play: 播放
+  stop: 停止
+  shake: 晃动
+  still: 停止晃动
+  actual: 实际大小
+  enlarged: 放大显示
+  undo: 撤销
+  size_help: 把手表贴在屏幕上，拖动到两个表盘大小一致。这块表盘宽 {mm} 毫米。
+  sample: 示例跑步
+  read: 在这块手表上，最小的主数字高 {mm} 毫米，{verdict}。
+  verdicts:
+    any: 任何配速下都看得清
+    most: 多数跑步够用
+    easy: 更适合轻松跑
+    hard: 跑动中很难看清
+  dropped: 为了让数字保持够大，部分文字标签或仪表已省略。
+  change_place: 更改“{name}”
+  change_own: 更改“{name}”（单独样式）
+  graph_shows: 这张图表显示
+  numbers_only: 只看数字
+  with_graph: 带图表
+  graph_hint: 海拔、心率、配速、分段、步频或区间时间。
+  defaults_all:
+    other: 这里的选择会用于全部 {count} 个屏幕上的所有字段。想让某个字段与众不同，就在手表上点它。
+  own_fields:
+    other: "{count} 个字段有单独样式，不会跟着改变"
+  on_screen: “{name}”，屏幕 {number}
+  match:
+    other: 全部恢复为默认样式
+  looks:
+    colour: 彩色
+    words: 文字
+    bold: 醒目
+    icons: 图标
+    daylight: 日光
+    plain: 素净
+  look_notes:
+    colour: 图标、文字和仪表
+    words: 不带图标
+    bold: 整框变色
+    icons: 数字更大
+    daylight: 白底深字
+    plain: 白色线条，不上色
+  beside_each: 每个数字旁显示
+  shows:
+    both: 两者
+    icon: 图标
+    word: 文字
+    none: 无
+  shows_default:
+    both: 图标和文字
+    icon: 图标
+    word: 文字
+    none: 不显示
+  auto_as: 自动颜色显示为
+  autos:
+    gauge: 仪表
+    number: 数字
+    box: 整框
+    "off": 关
+  autos_default:
+    gauge: 仪表
+    number: 数字
+    box: 整框
+    "off": 关闭
+  lines_h: 分区线
+  lines:
+    none: 无
+    grey: 灰色
+    white: 白色
+    blue: 蓝色
+  lines_light:
+    none: 无
+    grey: 灰色
+    white: 黑色
+    blue: 蓝色
+  lines_hint: 紧挨彩色方框的地方不画线。
+  fine_tune: 微调
+  width_h: 线条粗细
+  widths:
+    thin: 细
+    medium: 中
+    thick: 粗
+  light: 白色背景
+  light_note: 适合烈日下
+  icon_colours: 彩色图标
+  icon_colours_note: 关闭后图标为单色
+  show_units: 显示单位
+  show_units_note: 在数字后显示 km、m 和 W
+  safe: 色盲友好配色
+  safe_note: 红和绿换成容易区分的颜色
+  units_h: 距离和配速单位
+  units:
+    watch: 跟随手表
+    km: 公里
+    miles: 英里
+  smoothing_h: 数据平滑
+  smooth:
+    pace: 配速
+    heart: 心率
+    cadence: 步频
+  smooth_none: 关
+  smooth_seconds: "{count} 秒"
+  correct: 计圈键校正距离
+  correct_note: 在路标处按计圈键时，距离校正到最近的整公里或整英里
+  ring_h: 边缘圆环
+  ring_kinds:
+    none: 无
+    one: 单环
+    two: 左右两半
+  ring_shows: 圆环显示
+  ring_left: 左半环显示
+  ring_right: 右半环显示
+  thick: 加粗圆环
+  thick_note: 更容易看清，但略占空间
+  thick_no: 有八个或九个字段时保持细环，给字段留出空间
+  bar_h: 中间横条
+  goals_h: 目标
+  goal_distance: 距离（公里）
+  goal_time: 时间（分钟）
+  goal_pace: 目标配速（每公里或每英里，以手表单位为准）
+  goal_pace_empty: 你的平均值
+  goal_power: 目标功率（瓦）
+  every_h: 每隔多久换下一屏
+  never: 从不
+  seconds: "{count} 秒"
+  tap: 点按切换
+  tap_note: 适用于会把点按传给数据字段的触屏手表
+  jump_lap: 一圈结束时跳转，停留 10 秒
+  jump_climb: 爬坡时跳转
+  jump_none: 不跳转
+  stop_averages: 停下时显示平均值
+  stop_note: 配速、心率、步频和功率显示平均值，直到你重新跑起来
+  earlier: 前移
+  later: 后移
+  copy_screen: 复制此屏
+  remove: 删除此屏
+  follows: 此字段沿用所有字段的默认样式。
+  has_own: 此字段有单独样式。
+  reset: 恢复默认
+  change_defaults: 更改默认样式
+  draw: 图表
+  find: 搜索全部 {count} 个字段
+  find_label: 搜索字段
+  find_none: 没有匹配的字段
+  beside_it: 旁边显示
+  default: 默认
+  colour_h: 颜色
+  automatic: 自动
+  more_colours: 更多颜色
+  colour_name: 颜色 {number}
+  colour_as: 颜色显示方式
+  graph_colour: 配色
+  colour_limits: 微调颜色
+  colour_from: "{colour}起点"
+  limits_note: 适用于所有使用这一配色规则的字段。
+  limits_reset: 恢复默认界限
+  colours:
+    white: 白色
+    grey: 灰色
+    blue: 蓝色
+    green: 绿色
+    yellow: 黄色
+    orange: 橙色
+    red: 红色
+    deepred: 深红色
+    purple: 紫色
+  rules:
+    heart: 单位为次/分钟。在你修改之前，手表使用你自己的心率区间。
+    cadence: 单位为步/分钟，按 Garmin 公布的步频分段。
+    pace: 比目标配速慢 (+) 或快 (−) 的秒数；未设目标时与平均配速比较。
+    power: 高于 (+) 或低于 (−) 目标功率的百分比；未设目标时与平均功率比较。
+    slope: 百分比，接近 Garmin 的爬坡配色。
+    effect: Garmin 的 0 到 5 分制。
+    body: 满分 100。
+    charge: 百分比。
+    warmth: 摄氏度。
+    rain: 百分比。
+    daylight: 距日落的分钟数。
+  code_h: 你的设置代码
+  code_length: "{count}/{most} 个字符"
+  copy: 复制代码
+  copied: 已复制
+  copy_failed: 复制失败。请选中代码后手动复制。
+  phone: 发送到手机
+  phone_h: 在电脑上做的？
+  phone_text: 用手机相机对准它。同样的设计会在手机上打开，可以直接复制。
+  copy_link: 复制链接
+  open_h: 打开设置代码
+  open_text: 粘贴代码或链接，接着往下改。此操作可以撤销。
+  open_label: 设置代码或链接
+  open_do: 打开
+  open_bad: 这不是完整的设置代码。请重新复制，从 RP 一直到末尾。
+  open_newer: 这个代码由本页面的较新版本生成，部分内容无法在这里显示。请刷新页面获取最新版本。
+  open_done: 方案已打开。
+  close: 关闭
+  how_help: 查看完整步骤和帮助
+names:
+  groups:
+    Time and laps: 时间与计圈
+    Distance: 距离
+    Pace and speed: 配速与速度
+    Goals and finish times: 目标与完赛时间
+    Heart rate: 心率
+    Cadence and stride: 步频与步幅
+    Power: 功率
+    Effort: 强度
+    Hills: 坡道
+    Navigation: 导航
+    Weather: 天气
+    Workout: 训练
+    Watch: 手表
+  fields:
+    CLOCK: 当前时间
+    TIMER: 计时器
+    ELAPSED: 经过时间（含暂停）
+    MOVING_TIME: 移动时间
+    STOPPED_TIME: 停止时间
+    LAP_COUNT: 圈数
+    LAP_TIME: 单圈时间
+    LAST_LAP_TIME: 上一圈时间
+    DISTANCE: 距离
+    LAP_DISTANCE: 单圈距离
+    LAST_LAP_DISTANCE: 上一圈距离
+    PACE: 配速
+    AVG_PACE: 平均配速
+    LAP_PACE: 单圈配速
+    LAST_LAP_PACE: 上一圈配速
+    ROLLING_PACE: 最近一公里或一英里配速
+    MOVING_PACE: 移动平均配速
+    BEST_PACE: 最佳配速
+    GRADE_PACE: 坡度校正配速
+    LAP_GRADE_PACE: 单圈坡度校正配速
+    SPEED: 速度
+    AVG_SPEED: 平均速度
+    LAP_SPEED: 单圈速度
+    MAX_SPEED: 最大速度
+    TO_GO: 距离目标剩余距离
+    AHEAD_TIME: 比目标配速领先或落后的时间
+    AHEAD_DISTANCE: 比目标配速领先或落后的距离
+    FINISH_5K: 5K 完赛时间
+    FINISH_5M: 5 英里完赛时间
+    FINISH_10K: 10K 完赛时间
+    FINISH_15K: 15K 完赛时间
+    FINISH_10M: 10 英里完赛时间
+    FINISH_HALF: 半马完赛时间
+    FINISH_30K: 30K 完赛时间
+    FINISH_MARATHON: 全马完赛时间
+    FINISH_50K: 50K 完赛时间
+    FINISH_50M: 50 英里完赛时间
+    FINISH_100K: 100K 完赛时间
+    HEART_RATE: 心率
+    HR_ZONE: 心率区间（4.3 表示处于区间 4 的约三分之一处）
+    HR_PERCENT_MAX: 心率占最大值 %
+    HR_PERCENT_RESERVE: 心率占储备 %
+    AVG_HR: 平均心率
+    MAX_HR: 最大心率
+    LAP_HR: 单圈平均心率
+    LAST_LAP_HR: 上一圈平均心率
+    TIME_IN_ZONE: 当前心率区间内时间
+    BEATS_PER_UNIT: 每公里或每英里心跳次数
+    CADENCE: 步频
+    AVG_CADENCE: 平均步频
+    LAP_CADENCE: 单圈平均步频
+    MAX_CADENCE: 最大步频
+    STRIDE: 步幅
+    POWER: 功率
+    POWER_3S: 3 秒平均功率
+    POWER_10S: 10 秒平均功率
+    POWER_30S: 30 秒平均功率
+    AVG_POWER: 平均功率
+    LAP_POWER: 单圈平均功率
+    LAST_LAP_POWER: 上一圈平均功率
+    MAX_POWER: 最大功率
+    POWER_PER_KG: 每公斤体重功率
+    CALORIES: 卡路里
+    CALORIES_PER_HOUR: 每小时卡路里
+    TRAINING_EFFECT: 有氧训练效果
+    BODY_BATTERY: Body Battery
+    RESPIRATION: 呼吸频率
+    ELEVATION: 海拔
+    ASCENT: 总爬升
+    DESCENT: 总下降
+    LAP_ASCENT: 单圈爬升
+    LAP_DESCENT: 单圈下降
+    GRADE: 坡度 (%)
+    VERTICAL_SPEED: 每小时爬升速度
+    MAX_ELEVATION: 最高海拔
+    DIST_TO_DEST: 距路线终点距离
+    DIST_TO_NEXT: 距下一路线点距离
+    TIME_TO_DEST: 到路线终点所需时间
+    ETA_DEST: 预计到达终点时刻
+    OFF_COURSE: 偏离路线距离
+    HEADING: 前进方向
+    DIST_FROM_START: 距起点直线距离
+    DIR_TO_START: 起点方向
+    WEATHER_TEMP: 气温（来自手机）
+    CONDITIONS: 天气（来自手机）
+    WIND: 风速和风向（来自手机）
+    RAIN_CHANCE: 降雨概率（来自手机）
+    RAIN_AHEAD: 距可能下雨的小时数（来自手机）
+    SUN_NEXT: 下一次日出或日落
+    DAYLIGHT_LEFT: 剩余日照
+    WORKOUT_STEP: 训练步骤和轮次
+    STEP_LEFT: 此步骤剩余时间或距离
+    BATTERY: 电量
+    GPS: GPS 信号
+  layouts:
+    TWO: 两项
+    THREE: 三项
+    HERO: 一大两小
+    FOUR: 四项
+    SQUARE: 四宫格
+    FIVE: 五项
+    FIVE_TOP: 五项，顶部一项
+    SIX: 六项
+    PAIRS: 三组双项
+    SEVEN: 七项
+    SEVEN_ACROSS: 七项，横排三项
+    EIGHT: 八项
+    NINE: 九项
+    THREE_GRAPH: 三项加图表
+    FOUR_GRAPH: 四项加图表
+    SIX_GRAPH: 六项加图表
+  graphs:
+    GRAPH_ELEVATION: 海拔，按坡度上色
+    GRAPH_HEART: 心率，按区间上色
+    GRAPH_PACE: 配速，每 200 m 或八分之一英里一根柱
+    GRAPH_SPLITS: 配速，每公里或每英里一根柱
+    GRAPH_CADENCE: 步频
+    GRAPH_ZONES: 各心率区间时间
+  rings:
+    NOTHING: 无
+    HEART: 心率区间
+    CADENCE: 步频
+    PACE: 配速对比目标
+    SLOPE: 坡度
+    DISTANCE: 距离目标
+    TIME: 时间目标
+    LAP: 当前这一公里或英里
+    STEP: 训练步骤
+    ZONES: 各心率区间时间
+    CHARGE: 手表电量

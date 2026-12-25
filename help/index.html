@@ -1,15 +1,6 @@
 ---
-layout: default
-lang: en
+layout: help
+lang: "en"
 strings: help
 root: "../"
 ---
-{%- assign t = site.data.i18n[page.lang].help -%}{%- assign home = site.data.i18n[page.lang].home -%}
-<main id="content" class="wrap prose">
-<div class="page-head"><h1>{{ t.h1 }}</h1><p>{{ t.intro }}</p></div>
-<p class="notice">{{ t.coming }}</p>
-<h2>{{ t.code_h2 }}</h2><ol class="steps">{% for step in t.code_steps %}<li><div><span>{{ step }}</span></div></li>{% endfor %}</ol>
-<a class="button primary" href="../setup/">{{ home.start }}</a>
-<h2>{{ t.add_h2 }}</h2><ol class="steps">{% for step in t.add_steps %}<li><div><span>{{ step }}</span></div></li>{% endfor %}</ol><p class="muted">{{ t.add_note }}</p>
-<h2>{{ t.faq_h2 }}</h2><div class="faq">{% for item in t.faq %}<details><summary>{{ item.q }}</summary><p>{{ item.a }}</p></details>{% endfor %}</div>
-</main>

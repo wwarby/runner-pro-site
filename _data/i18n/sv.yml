@@ -1,0 +1,622 @@
+# Svenska, from en.yml: see Languages in the README
+common:
+  app: Runner Pro
+  skip: Hoppa till innehållet
+  menu_label: Huvudmeny
+  menu_open: Meny
+  brand: Runner
+  brand_pro: Pro
+  nav:
+    more: Funktioner
+    fields: Fält
+    layouts: Layouter
+    help: Hjälp
+    setup: Designa dina skärmar
+    setup_short: Designa
+    language: Språk
+  coming: Kommer snart till Connect IQ Store
+  sharing_picture: En Garmin-klocka som visar tempo, distans, tid, puls och kadens, bredvid orden ”Your run. Your screens.”
+  footer_label: Sidfot
+  languages_label: Språk
+  footer_by: av
+  footer_walker: Walker Pro, för dig som går
+  footer_garmin: Runner Pro är varken tillverkad eller godkänd av Garmin. Garmin, Connect IQ, fēnix, Forerunner, epix, Venu och Body Battery är varumärken som tillhör Garmin Ltd. eller dess dotterbolag.
+home:
+  title: "Runner Pro: datafält för löpare med Garmin-klocka"
+  description: Ett Garmin-datafält, alla löpskärmar. 94 fält, 16 layouter, live-diagram, ringar och zonfärger. Designa i webbläsaren och kopiera till klockan.
+  eyebrow: Datafält för Garmin · Alla slags löppass
+  h1: Ditt pass.
+  h1_glow: Dina skärmar.
+  intro: Runner Pro gör ett enda Garmin-datafält till vilken löpskärm du än kan tänka dig. Stora, tydliga siffror som färgar sig själva, diagram som växer medan du springer och upp till sex skärmar som byts av sig själva.
+  start: Designa dina skärmar
+  picture: En löpare med pannlampa på en bergsrygg i gryningen, med disiga blå kullar i bakgrunden
+  facts:
+    fields: fält
+    layouts: layouter
+    screens: skärmar i ett
+    watches: Garmin-klockor
+  pitch:
+    eyebrow: Inget pill i klockans menyer
+    h2: Designa skärmarna i webbläsaren.
+    text: Garmins inställningsvyer är inte byggda för det här. Här trycker du på siffran du vill ändra och ser resultatet direkt, på en bild av just din klocka.
+    cta: Öppna designverktyget
+  steps:
+    - title: Börja med en mall
+      text: Välj typ av pass och sedan den mall som passar dig bäst.
+    - title: Tryck på en siffra för att ändra
+      text: Valfritt fält, på valfri plats, på upp till sex skärmar.
+    - title: Klistra in koden i mobilen
+      text: Hela designen är en kort textsnutt. Runner Pro läser den och så finns skärmarna på klockan.
+  templates:
+    eyebrow: Mallar
+    h2: Vad springer du i dag?
+    text: "{templates} färdiga uppsättningar, från två jättesiffror till ”Ge mig allt”. Använd en som den är, eller öppna den och ändra vad du vill."
+  more:
+    eyebrow: Mer än siffror
+    h2: Se hur det går utan att läsa något.
+    text: Ringar, staplar och färg gör jobbet i ögonvrån.
+    cards:
+      - title: Ringar längs kanten
+        text: Pulszoner, tempo, kadens, distans eller passteg runt urtavlans kant. Eller dela ringen i två, en på varje sida.
+      - title: Hela rutor som lyser upp
+        text: Rutan bakom en siffra får din zons färg, så du ser läget i ögonvrån.
+      - title: Skärmar som byts själva
+        text: Med en timer, när ett varv tar slut eller när det börjar gå uppför. Inga knapptryck mitt i passet.
+      - title: Mörkt eller ljust
+        text: Svart på vitt i stark sol, vitt på svart annars, och färger som går att skilja åt även om du är färgblind.
+  colour:
+    h2: Färg som säger något.
+    text: Puls, tempo, kadens, effekt, lutning med mera färgar sig själva. Dra i reglaget och välj hur mycket färgen ska synas.
+    label: Puls
+    ways:
+      gauge: Liten mätare
+      number: Färgad siffra
+      box: Hela rutan
+      "off": Ingen färg
+  graphs:
+    eyebrow: Diagram
+    h2: Sex diagram som ritas medan du springer.
+    text: Alla börjar vid startlinjen och växer med passet, färgade efter ansträngning.
+    names:
+      GRAPH_ELEVATION: Höjd
+      GRAPH_HEART: Puls
+      GRAPH_SPLITS: Splittider
+      GRAPH_PACE: Tempo
+      GRAPH_CADENCE: Kadens
+      GRAPH_ZONES: Tid i zoner
+    each:
+      GRAPH_ELEVATION: Backarna hittills, färgade efter hur branta de var
+      GRAPH_HEART: Din puls, färgad efter zon
+      GRAPH_SPLITS: En stapel för varje km eller mile, högre ju snabbare
+      GRAPH_PACE: Tempo i korta avsnitt, för intervaller och ryck
+      GRAPH_CADENCE: Varje mätvärde som en punkt, i Garmins kadensfärger
+      GRAPH_ZONES: Minuter i varje pulszon
+  scrub:
+    eyebrow: Testa
+    h2: Dra dig genom ett pass.
+    text: Det här är ett påhittat pass, uträknat så som klockan skulle göra. Diagram växer, ringar fylls och siffror byter färg när det spelar roll.
+    label: Tidpunkt i passet
+    value: "{distance} på {time}"
+  fields:
+    eyebrow: Fält
+    h2: Varje siffra en löpare kan önska sig.
+    text: Alla har en egen ikon, och vilken som helst får plats var du vill.
+  layouts:
+    eyebrow: Layouter
+    h2: Från två jättesiffror till nio.
+    text: Storlekarna räknas ut i millimeter för just din klocka, så siffrorna blir så stora det går. Tryck på en layout för att utgå från den.
+  details:
+    eyebrow: Detaljer
+    h2: Småsaker, gjorda ordentligt.
+    cards:
+      - title: Inget krockar
+        text: Text, ikoner och ringar håller avstånd i alla layouter. När en siffra blir lång får ordet eller mätaren ge plats.
+      - title: Jämnt tempo
+        text: Jämna ut tempo, puls och kadens över så många sekunder du vill, så slutar siffrorna att hoppa runt.
+      - title: Dina egna zoner
+        text: Pulsfärgerna följer zonerna som redan finns i klockan. Ändra gränserna om du hellre vill det.
+      - title: Varv som stämmer
+        text: Tryck på varv vid en markering så kan Runner Pro justera distansen till närmaste km eller mile.
+      - title: Sluttider
+        text: Se när du går i mål på 5K, 10K, halvmaran och längre i det tempo du håller.
+      - title: Koder som håller
+        text: En inställningskod går att öppna i alla versioner av Runner Pro, äldre som nyare, så du kan spara och dela dina koder.
+  faq:
+    eyebrow: Frågor
+    h2: Bra att veta.
+    items:
+      - q: Kan jag använda det nu?
+        a: Designverktyget, ja. Själva Runner Pro kommer snart till Connect IQ Store. Koderna du gör nu fungerar när det väl finns där.
+      - q: Hur kan ett datafält visa en hel skärm?
+        a: Du lägger till en skärm med Garmins layout med ett fält och väljer Runner Pro där. Sedan ritar det allt inom den ytan.
+      - q: Kilometer eller miles?
+        a: Båda går. Runner Pro följer klockans enheter, eller så väljer du själv.
+      - q: Behövs ett konto?
+        a: Nej, och det finns ingen reklam. Din design stannar i webbläsaren och i koderna du kopierar.
+  watches_q: Vilka klockor fungerar det på?
+  watches_a: 86 Garmin-klockor, från fēnix 6 Pro och Forerunner 255 till de senaste modellerna.
+  end:
+    h2: Sätt din prägel på den redan före lanseringen.
+    text: Designverktyget fungerar redan. Bygg dina skärmar nu och spara koden.
+help:
+  title: "Hjälp med Runner Pro: Garmin-datafält för löpare"
+  description: Så lägger du till datafältet Runner Pro för löpning på din Garmin-klocka, klistrar in en inställningskod och byter skärm, plus svar på vanliga frågor.
+  h1: Hjälp
+  intro: Så får du in Runner Pro i klockan och får det att se ut som du vill.
+  coming: Runner Pro kommer snart till Connect IQ Store. Du kan designa dina skärmar redan nu, och stegen nedan gäller när det finns där.
+  code_h2: Få över din design till klockan
+  code_steps:
+    - Designa dina skärmar och tryck på Kopiera kod.
+    - Öppna appen Connect IQ Store i mobilen och välj Min enhet, sedan Runner Pro och sedan Inställningar.
+    - Klistra in koden i rutan ”Setup code”, i stället för den gamla, och spara.
+    - Dina nya skärmar finns där nästa gång du öppnar ett löppass. Om du designade på en dator kan du använda Skicka till mobil för att få upp samma sida där.
+  add_h2: Lägg till fältet i ditt löppass
+  add_steps:
+    - Öppna inställningarna för aktiviteten Löpning på klockan och välj Dataskärmar.
+    - Lägg till en ny skärm, eller ändra en, och välj layouten med ett fält.
+    - Välj Connect IQ för det fältet och sedan Runner Pro.
+    - Tryck på start och spring. Använd layouten med ett fält så får Runner Pro hela skärmen.
+  add_note: Vad menyerna heter varierar lite mellan olika klockor.
+  faq_h2: Frågor
+  faq:
+    - q: Hur ser jag mina andra skärmar?
+      a: De byts av sig själva, var 10:e sekund om du inte väljer en annan tid. Du kan också välja en skärm som visas när ett varv tar slut eller när du springer uppför. På vissa klockor med pekskärm visar ett tryck nästa skärm.
+    - q: Kommer min kod att fortsätta fungera?
+      a: Ja. En kod går att öppna i alla versioner av Runner Pro och av den här webbplatsen, äldre som nyare. Om en äldre app stöter på något den inte känner igen visar den allt annat och säger att det finns en uppdatering.
+    - q: Var kommer pulszonerna ifrån?
+      a: Från din klocka. Förhandsvisningen här använder påhittade zoner. Ställer du in egna gränser i designverktyget används de i stället.
+    - q: Vad jämförs tempot med?
+      a: Med ditt snitt hittills, eller med ett måltempo om du ställer in ett. Effekt fungerar på samma sätt.
+    - q: Varför visar ett fält två streck?
+      a: Klockan har inget värde för det. Effekt kräver en klocka eller sensor som mäter den, vädret kommer från mobilen och banfälten kräver att du följer en bana.
+    - q: Varför försvann ett ord eller en mätare?
+      a: Siffrorna har företräde. När en skärm blir för full tar Runner Pro bort den lilla mätaren och byter sedan ordet mot en ikon, så att siffrorna går att läsa.
+    - q: Min klocka har fyrkantig skärm. Fungerar det?
+      a: Ja, på Venu Sq 2 och Venu X1. Förhandsvisningen här ritar bara runda klockor, och på din blir ringen en remsa längs överkanten.
+    - q: Vad vet du om mig?
+      a: Ingenting. Designverktyget körs i din webbläsare och dina uppsättningar sparas bara där.
+setup:
+  title: Designa dataskärmar för löpare på Garmin | Runner Pro
+  app_name: Runner Pros designverktyg
+  description: Designa dataskärmar för löpning på din Garmin-klocka, gratis i webbläsaren. Börja med en mall, tryck på klockan för att ändra och kopiera din kod.
+  h1: Designa dina skärmar
+  intro: Tryck på en siffra på klockan för att ändra den. När det ser bra ut klistrar du in koden i Runner Pros inställningar i mobilen.
+  coming: Appen kommer snart. Spara koden tills den är här.
+  noscript: Designverktyget kräver JavaScript.
+  groups_label: Typ av pass
+  templates_label: Mallar
+  screens_label: Dina skärmar
+  panel_label: Inställningar
+  groups:
+    everyday: Vardag
+    easy: Lugnt pass
+    long: Långpass
+    progression: Fartökning
+    tempo: Tempo
+    intervals: Intervaller
+    hills: Backar och trail
+    treadmill: Löpband
+    form: Teknik och effekt
+  templates:
+    everyday: Vardag
+    everyday-simple: Håll det enkelt
+    everyday-seven: Sju på en blick
+    everyday-sun: Stark sol
+    everyday-weather: Koll på vädret
+    everyday-everything: Ge mig allt
+    easy-simple: Håll det enkelt
+    easy-zone: Stanna i zonen
+    easy-time: Bara tiden
+    long-simple: Håll det enkelt
+    long-pace: Fokus på tempo
+    long-heart: Fokus på pulsen
+    long-finish: När går jag i mål?
+    long-dark: Hemma före mörkret
+    long-everything: Ge mig allt
+    progression-simple: Håll det enkelt
+    progression-splits: Snabbare för varje gång
+    tempo-hold: Håll tempot
+    tempo-power: Tempo och effekt
+    tempo-rings: Puls- och temporingar
+    intervals-workout: Följ passet
+    intervals-simple: Håll det enkelt
+    intervals-track: Banvarv
+    intervals-walk: Spring och gå
+    hills-climb: Stigningsskärm
+    hills-route: Följ en bana
+    hills-everything: Ge mig allt
+    treadmill-simple: Håll det enkelt
+    treadmill-pass: Få tiden att gå
+    form-cadence: Kadens
+    form-power: Spring på effekt
+  runs:
+    easy: Lugnt pass
+    steady: Jämnt pass
+    fast: Snabbt pass
+    treadmill: Löpband
+    hills: Backigt pass
+  steps:
+    template: Börja med en mall
+    watch: Din klocka
+    layout: Layout
+    fields: Fält
+    look: Utseende
+    look_sub: Standardval för alla fält
+    ring: Ring och stapel
+    ring_sub: Se hur passet går med en blick
+    change: Flera skärmar
+    change_sub: När de byts och i vilken ordning
+    fine: Finjustera
+    fine_sub: Enheter, utjämning, vit bakgrund
+  device_note: Skärmen är {mm} mm bred.
+  places:
+    top: Överst
+    bottom: Nederst
+    middle: Mitten
+    row: Rad {number}
+    graph: Diagram
+    left: vänster
+    centre: mitten
+    right: höger
+    both: "{down}, {across}"
+  one_screen: En skärm
+  own_short: Har egen stil
+  field_of: "{number} av {count} · {where}"
+  tab_field: Fält
+  tab_style: Stil
+  popular: Populära
+  previous: Föregående fält
+  next: Nästa fält
+  use_code: Använd koden
+  default_is: Standardvalet är {value}.
+  screen: Skärm {number}
+  screens:
+    other: "{count} skärmar"
+    one: "{count} skärm"
+  add_screen: Lägg till skärm
+  play: Spela upp
+  stop: Stoppa
+  shake: Skaka
+  still: Håll still
+  actual: Verklig storlek
+  enlarged: Förstorad
+  undo: Ångra
+  size_help: Håll klockan mot bildskärmen och dra tills de två displayerna är lika stora. Den här är {mm} mm bred.
+  sample: Exempelpass
+  read: Den minsta huvudsiffran är {mm} mm hög på den här klockan, {verdict}.
+  verdicts:
+    any: lätt att läsa i vilket tempo som helst
+    most: bra för de flesta pass
+    easy: bäst för lugn löpning
+    hard: svår att läsa i farten
+  dropped: Vissa ord eller mätare har tagits bort så att siffrorna förblir stora.
+  change_place: Ändra {name}
+  change_own: Ändra {name}, som har egen stil
+  graph_shows: Diagrammet visar
+  numbers_only: Bara siffror
+  with_graph: Med diagram
+  graph_hint: Höjd, puls, tempo, splittider, kadens eller tid i zoner.
+  defaults_all:
+    other: Det du väljer här gäller alla fält på alla {count} skärmar. Vill du att ett fält ska vara annorlunda trycker du på det på klockan.
+    one: Det du väljer här gäller alla fält på din skärm. Vill du att ett fält ska vara annorlunda trycker du på det på klockan.
+  own_fields:
+    other: "{count} fält har egen stil och ändras inte"
+    one: 1 fält har egen stil och ändras inte
+  on_screen: "{name}, skärm {number}"
+  match:
+    other: Återställ alla till standardvalen
+    one: Återställ det till standardvalen
+  looks:
+    colour: Färg
+    words: Ord
+    bold: Kraftig
+    icons: Ikoner
+    daylight: Dagsljus
+    plain: Enkel
+  look_notes:
+    colour: Ikoner, ord och mätare
+    words: Inga ikoner
+    bold: Hela rutor byter färg
+    icons: Större siffror
+    daylight: Mörkt på vitt
+    plain: Vita linjer, ingen färg
+  beside_each: Bredvid varje siffra
+  shows:
+    both: Båda
+    icon: Ikon
+    word: Ord
+    none: Inget
+  shows_default:
+    both: ikon och ord
+    icon: ikon
+    word: ord
+    none: inget
+  auto_as: Automatisk färg visas som
+  autos:
+    gauge: Mätare
+    number: Siffra
+    box: Hela rutan
+    "off": Av
+  autos_default:
+    gauge: mätare
+    number: siffra
+    box: hela rutan
+    "off": av
+  lines_h: Linjer mellan delarna
+  lines:
+    none: Inga
+    grey: Grå
+    white: Vita
+    blue: Blå
+  lines_light:
+    none: Inga
+    grey: Grå
+    white: Svarta
+    blue: Blå
+  lines_hint: En linje utelämnas där den skulle löpa längs en färgad ruta.
+  fine_tune: Finjustera
+  width_h: Linjetjocklek
+  widths:
+    thin: Tunn
+    medium: Medel
+    thick: Tjock
+  light: Vit bakgrund
+  light_note: För stark sol
+  icon_colours: Färgade ikoner
+  icon_colours_note: Stäng av för enfärgade ikoner
+  show_units: Visa enheter
+  show_units_note: km, m och W efter siffran
+  safe: Färgblindvänliga färger
+  safe_note: Rött och grönt byts mot färger som går att skilja åt
+  units_h: Distans och tempo i
+  units:
+    watch: Som klockan
+    km: Kilometer
+    miles: Miles
+  smoothing_h: Utjämning
+  smooth:
+    pace: Tempo
+    heart: Puls
+    cadence: Kadens
+  smooth_none: Av
+  smooth_seconds: "{count} sekunder"
+  correct: Varvknappen rättar distansen
+  correct_note: Flyttar den till närmaste km eller mile när du trycker på varv vid en markering
+  ring_h: Ring längs kanten
+  ring_kinds:
+    none: Ingen
+    one: En ring
+    two: Två halvor
+  ring_shows: Ringen visar
+  ring_left: Vänster halva visar
+  ring_right: Höger halva visar
+  thick: Tjock ring
+  thick_note: Syns bättre, tar lite plats
+  thick_no: Förblir tunn med åtta eller nio fält, så att de får plats
+  bar_h: Stapel tvärs över mitten
+  goals_h: Mål
+  goal_distance: Distans, km
+  goal_time: Tid, minuter
+  goal_pace: Måltempo per km eller mile, det din klocka använder
+  goal_pace_empty: Ditt snitt
+  goal_power: Måleffekt i watt
+  every_h: Automatiskt byte till nästa skärm
+  never: Aldrig
+  seconds: "{count} s"
+  tap: Tryck för att byta
+  tap_note: På pekskärmar som skickar tryck vidare till datafält
+  jump_lap: Hoppa till när ett varv tar slut, i 10 sekunder
+  jump_climb: Hoppa till i uppförsbackar
+  jump_none: Hoppa inte
+  stop_averages: Snittvärden när du stannar
+  stop_note: Tempo, puls, kadens och effekt visar sina snitt tills du rör dig igen
+  earlier: Flytta tidigare
+  later: Flytta senare
+  copy_screen: Kopiera den
+  remove: Ta bort den
+  follows: Det här fältet följer standardvalen för alla fält.
+  has_own: Det här fältet har en egen stil.
+  reset: Återställ standard
+  change_defaults: Ändra standardvalen
+  draw: Diagram
+  find: Sök bland alla {count} fält
+  find_label: Sök fält
+  find_none: Inget fält matchar det
+  beside_it: Bredvid
+  default: Standard
+  colour_h: Färg
+  automatic: Automatisk
+  more_colours: Fler färger
+  colour_name: Färg {number}
+  colour_as: Visa färgen som
+  graph_colour: Färger
+  colour_limits: Finjustera färgerna
+  colour_from: "{colour} från"
+  limits_note: De gäller alla fält med den här färgregeln.
+  limits_reset: Återställ gränserna
+  colours:
+    white: Vit
+    grey: Grå
+    blue: Blå
+    green: Grön
+    yellow: Gul
+    orange: Orange
+    red: Röd
+    deepred: Mörkröd
+    purple: Lila
+  rules:
+    heart: Slag per minut. Tills du ändrar dem använder klockan dina egna pulszoner.
+    cadence: Steg per minut, enligt Garmins publicerade kadensintervall.
+    pace: Sekunder långsammare (+) eller snabbare (−) än ditt måltempo, eller än ditt snitt om du inte har ställt in något.
+    power: Procent över (+) eller under (−) din måleffekt, eller ditt snitt om du inte har ställt in någon.
+    slope: Procent, nära Garmins färger för stigningar.
+    effect: Garmins skala från 0 till 5.
+    body: Av 100.
+    charge: Procent.
+    warmth: Grader Celsius.
+    rain: Procent.
+    daylight: Minuter till solnedgången.
+  code_h: Din inställningskod
+  code_length: "{count} av {most} tecken"
+  copy: Kopiera kod
+  copied: Kopierad
+  copy_failed: Det gick inte att kopiera. Markera koden och kopiera den.
+  phone: Skicka till mobil
+  phone_h: Gjorde du den på en dator?
+  phone_text: Rikta mobilkameran hit. Samma design öppnas där, redo att kopieras.
+  copy_link: Kopiera länk
+  open_h: Öppna en inställningskod
+  open_text: Klistra in en kod eller länk för att fortsätta med den. Du kan ångra det.
+  open_label: Inställningskod eller länk
+  open_do: Öppna
+  open_bad: Det där är inte en hel inställningskod. Kopiera den igen, från RP till slutet.
+  open_newer: Koden gjordes med en nyare version av den här sidan och en del av den kan inte visas här. Ladda om sidan för att få den senaste versionen.
+  open_done: Uppsättningen har öppnats.
+  close: Stäng
+  how_help: Alla steg, med hjälp
+names:
+  groups:
+    Time and laps: Tid och varv
+    Distance: Distans
+    Pace and speed: Tempo och fart
+    Goals and finish times: Mål och sluttider
+    Heart rate: Puls
+    Cadence and stride: Kadens och steg
+    Power: Effekt
+    Effort: Ansträngning
+    Hills: Backar
+    Navigation: Navigering
+    Weather: Väder
+    Workout: Träningspass
+    Watch: Klockan
+  fields:
+    CLOCK: Klockslag
+    TIMER: Tidtagning
+    ELAPSED: Förfluten tid (med pauser)
+    MOVING_TIME: Tid i rörelse
+    STOPPED_TIME: Stillastående tid
+    LAP_COUNT: Varvnummer
+    LAP_TIME: Varvtid
+    LAST_LAP_TIME: Senaste varvets tid
+    DISTANCE: Distans
+    LAP_DISTANCE: Varvdistans
+    LAST_LAP_DISTANCE: Senaste varvets distans
+    PACE: Tempo
+    AVG_PACE: Snittempo
+    LAP_PACE: Varvtempo
+    LAST_LAP_PACE: Senaste varvets tempo
+    ROLLING_PACE: Tempo senaste km eller mile
+    MOVING_PACE: Snittempo i rörelse
+    BEST_PACE: Bästa tempo
+    GRADE_PACE: Lutningsjusterat tempo
+    LAP_GRADE_PACE: Varvets lutningsjusterade tempo
+    SPEED: Hastighet
+    AVG_SPEED: Snitthastighet
+    LAP_SPEED: Varvhastighet
+    MAX_SPEED: Maxhastighet
+    TO_GO: Distans kvar till distansmålet
+    AHEAD_TIME: Tid före eller efter måltempot
+    AHEAD_DISTANCE: Distans före eller efter måltempot
+    FINISH_5K: Tid på 5K
+    FINISH_5M: Tid på 5 miles
+    FINISH_10K: Tid på 10K
+    FINISH_15K: Tid på 15K
+    FINISH_10M: Tid på 10 miles
+    FINISH_HALF: Halvmaratontid
+    FINISH_30K: Tid på 30K
+    FINISH_MARATHON: Maratontid
+    FINISH_50K: Tid på 50K
+    FINISH_50M: Tid på 50 miles
+    FINISH_100K: Tid på 100K
+    HEART_RATE: Puls
+    HR_ZONE: Pulszon (4.3 är en tredjedel in i zon 4)
+    HR_PERCENT_MAX: Puls, % av max
+    HR_PERCENT_RESERVE: Puls, % av reserv
+    AVG_HR: Snittpuls
+    MAX_HR: Maxpuls
+    LAP_HR: Varvets snittpuls
+    LAST_LAP_HR: Senaste varvets snittpuls
+    TIME_IN_ZONE: Tid i den här pulszonen
+    BEATS_PER_UNIT: Hjärtslag per km eller mile
+    CADENCE: Kadens
+    AVG_CADENCE: Snittkadens
+    LAP_CADENCE: Varvets snittkadens
+    MAX_CADENCE: Maxkadens
+    STRIDE: Steglängd
+    POWER: Effekt
+    POWER_3S: Effekt, snitt 3 sekunder
+    POWER_10S: Effekt, snitt 10 sekunder
+    POWER_30S: Effekt, snitt 30 sekunder
+    AVG_POWER: Snitteffekt
+    LAP_POWER: Varvets snitteffekt
+    LAST_LAP_POWER: Senaste varvets snitteffekt
+    MAX_POWER: Maxeffekt
+    POWER_PER_KG: Effekt per kg kroppsvikt
+    CALORIES: Kalorier
+    CALORIES_PER_HOUR: Kalorier per timme
+    TRAINING_EFFECT: Aerob träningseffekt
+    BODY_BATTERY: Body Battery
+    RESPIRATION: Andetag per minut
+    ELEVATION: Höjd
+    ASCENT: Total stigning
+    DESCENT: Total nedstigning
+    LAP_ASCENT: Varvets stigning
+    LAP_DESCENT: Varvets nedstigning
+    GRADE: Lutning (%)
+    VERTICAL_SPEED: Stigningshastighet, per timme
+    MAX_ELEVATION: Högsta punkten
+    DIST_TO_DEST: Distans till banans slut
+    DIST_TO_NEXT: Distans till nästa banpunkt
+    TIME_TO_DEST: Tid till banans slut
+    ETA_DEST: Klockslag när du når slutet
+    OFF_COURSE: Avstånd från banan
+    HEADING: Kurs
+    DIST_FROM_START: Avstånd till start, fågelvägen
+    DIR_TO_START: Riktning till starten
+    WEATHER_TEMP: Temperatur (från mobilen)
+    CONDITIONS: Väder (från mobilen)
+    WIND: Vindstyrka och riktning (från mobilen)
+    RAIN_CHANCE: Risk för regn (från mobilen)
+    RAIN_AHEAD: Timmar till troligt regn (från mobilen)
+    SUN_NEXT: Nästa soluppgång eller solnedgång
+    DAYLIGHT_LEFT: Dagsljus kvar
+    WORKOUT_STEP: Passteg och runda
+    STEP_LEFT: Tid eller distans kvar i steget
+    BATTERY: Batteri
+    GPS: GPS-signal
+  layouts:
+    TWO: Två
+    THREE: Tre
+    HERO: Ett stort, två små
+    FOUR: Fyra
+    SQUARE: Fyra i kvadrat
+    FIVE: Fem
+    FIVE_TOP: Fem, ett överst
+    SIX: Sex
+    PAIRS: Tre par
+    SEVEN: Sju
+    SEVEN_ACROSS: Sju, tre i bredd
+    EIGHT: Åtta
+    NINE: Nio
+    THREE_GRAPH: Tre och diagram
+    FOUR_GRAPH: Fyra och diagram
+    SIX_GRAPH: Sex och diagram
+  graphs:
+    GRAPH_ELEVATION: Höjd, färgad efter lutning
+    GRAPH_HEART: Puls, färgad efter zon
+    GRAPH_PACE: Tempo, en stapel per 200 m eller åttondels mile
+    GRAPH_SPLITS: Tempo, en stapel per km eller mile
+    GRAPH_CADENCE: Kadens
+    GRAPH_ZONES: Tid i varje pulszon
+  rings:
+    NOTHING: Inget
+    HEART: Pulszoner
+    CADENCE: Kadens
+    PACE: Tempo mot ditt mål
+    SLOPE: Lutning
+    DISTANCE: Distansmål
+    TIME: Tidsmål
+    LAP: Aktuell km eller mile
+    STEP: Passteg
+    ZONES: Tid i varje pulszon
+    CHARGE: Klockans batteri

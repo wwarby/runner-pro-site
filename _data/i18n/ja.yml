@@ -1,0 +1,618 @@
+# 日本語, from en.yml: see Languages in the README
+common:
+  app: Runner Pro
+  skip: 本文へスキップ
+  menu_label: メイン
+  menu_open: メニュー
+  brand: Runner
+  brand_pro: Pro
+  nav:
+    more: 機能
+    fields: 項目
+    layouts: レイアウト
+    help: ヘルプ
+    setup: 画面をデザイン
+    setup_short: デザイン
+    language: 言語
+  coming: Connect IQ Storeで近日公開
+  sharing_picture: ペース、距離、タイム、心拍数、ケイデンスを表示したGarmin時計と、その横の「Your run. Your screens.」という言葉
+  footer_label: フッター
+  languages_label: 言語一覧
+  footer_by: 制作
+  footer_walker: 歩く人にはWalker Pro
+  footer_garmin: Runner ProはGarmin製ではなく、Garminの推奨を受けたものでもありません。Garmin、Connect IQ、fēnix、Forerunner、epix、VenuおよびBody Batteryは、Garmin Ltd.またはその子会社の商標です。
+home:
+  title: Runner Pro：Garminのランナー向けデータ項目
+  description: Garminのデータ項目ひとつで、多彩なランニング画面に。94項目、16レイアウト、ライブグラフ、リング、ゾーン色分け。ブラウザでデザインして時計へコピー。
+  eyebrow: Garminデータ項目 · どんなランにも
+  h1: あなたの走り。
+  h1_glow: あなたの画面。
+  intro: Runner Proなら、Garminのデータ項目ひとつが、思いつく限りのランニング画面になります。自動で色が変わる大きくて見やすい数字、走るほど伸びていくグラフ、ひとりでに切り替わる最大六つの画面。
+  start: 画面をデザインする
+  picture: ヘッドライトをつけて夜明けの尾根を走るランナーと、その向こうに青くかすむ山々
+  facts:
+    fields: 項目
+    layouts: レイアウト
+    screens: 画面をひとつに
+    watches: 対応Garmin時計
+  pitch:
+    eyebrow: 時計の面倒なメニュー操作は不要
+    h2: 画面のデザインは、ブラウザで。
+    text: Garminの設定画面は、こういう細かい作業には向いていません。ここなら、変えたい数字をタップするだけ。お使いの時計の絵で、すぐに仕上がりを確認できます。
+    cta: デザインツールを開く
+  steps:
+    - title: テンプレートから始める
+      text: ランの種類を選んで、自分の好みにいちばん近いものを選びます。
+    - title: 数字をタップして変える
+      text: どの項目も、好きな場所に。画面は最大六つまで。
+    - title: スマートフォンでコードを貼る
+      text: デザインはまるごと短いテキストひとつになります。Runner Proがそれを読み取ると、時計に画面が表示されます。
+  templates:
+    eyebrow: テンプレート
+    h2: 今日はどんなランですか？
+    text: 大きな数字が二つのシンプルなものから全部盛りまで、完成済みの画面セットが{templates}種類。そのまま使っても、開いて自由に変えてもOKです。
+  more:
+    eyebrow: 数字だけじゃない
+    h2: 何も読まなくても、調子がわかります。
+    text: リング、バー、色のおかげで、視界の端でちらっと見るだけで伝わります。
+    cards:
+      - title: 画面の縁を囲むリング
+        text: 心拍ゾーン、ペース、ケイデンス、距離、ワークアウトのステップを縁にぐるりと表示。左右に分けて二つ表示することもできます。
+      - title: 枠ごと色がつく
+        text: 数字の背景の枠がゾーンの色に変わるので、視界の端でもすぐにわかります。
+      - title: ひとりでに切り替わる画面
+        text: 一定の時間ごと、ラップの終わり、道が上りになったときに切り替わります。走りながらボタンを押す必要はありません。
+      - title: ダークでも、明るい白地でも
+        text: 強い日差しには白地に黒、それ以外は黒地に白。色覚に配慮した、見分けやすい配色も選べます。
+  colour:
+    h2: 意味のある色づかい。
+    text: 心拍数、ペース、ケイデンス、パワー、勾配などは自動で色がつきます。スライダーを動かして、色の目立ち具合も選んでみてください。
+    label: 心拍数
+    ways:
+      gauge: 小さなゲージ
+      number: 数字に色
+      box: 枠全体
+      "off": 色なし
+  graphs:
+    eyebrow: グラフ
+    h2: 走りながら描かれる、六種類のグラフ。
+    text: どれもスタート地点から始まり、走るにつれて伸びていき、頑張り具合で色分けされます。
+    names:
+      GRAPH_ELEVATION: 高度
+      GRAPH_HEART: 心拍数
+      GRAPH_SPLITS: スプリット
+      GRAPH_PACE: ペース
+      GRAPH_CADENCE: ケイデンス
+      GRAPH_ZONES: ゾーン別時間
+    each:
+      GRAPH_ELEVATION: ここまでの起伏を、傾斜のきつさで色分け
+      GRAPH_HEART: 心拍数を、ゾーンで色分け
+      GRAPH_SPLITS: キロまたはマイルごとの棒グラフ。速いほど高くなります
+      GRAPH_PACE: 短い区間ごとのペース。インターバルやペースアップに
+      GRAPH_CADENCE: 測定値をすべて点で表示。色はGarminのケイデンスカラー
+      GRAPH_ZONES: 各心拍ゾーンで過ごした時間（分）
+  scrub:
+    eyebrow: お試し
+    h2: ドラッグしてランをたどる。
+    text: これは架空のランを、時計と同じ方法で計算したものです。グラフが伸び、リングが満ちて、大事な場面では数字の色が変わります。
+    label: ラン中の時点
+    value: "{time}で{distance}"
+  fields:
+    eyebrow: 項目
+    h2: ランナーが欲しい数字を、すべて。
+    text: どれも専用のアイコン付きで、どの場所にも置けます。
+  layouts:
+    eyebrow: レイアウト
+    h2: 大きな数字二つから、九つまで。
+    text: サイズはお使いの時計に合わせてミリ単位で計算するので、数字は目いっぱい大きくなります。タップすると、そのレイアウトから始められます。
+  details:
+    eyebrow: こだわり
+    h2: 細かいところまで、きちんと。
+    cards:
+      - title: 重ならないデザイン
+        text: どのレイアウトでも、文字、アイコン、リングの間にはちゃんと余白があります。数字の桁が増えると、ラベルやゲージが場所を譲ります。
+      - title: 安定したペース表示
+        text: 平均ペース、心拍数、ケイデンスは好きな秒数で平均できるので、数字がせわしなく跳ねません。
+      - title: 自分のゾーンで
+        text: 心拍数の色分けには、時計に設定済みのゾーンを使います。お好みで境目の値を変えることもできます。
+      - title: ずれないラップ
+        text: 距離の目印でラップボタンを押すと、Runner Proが距離を最も近いkmまたはマイルに合わせられます。
+      - title: 予測ゴールタイム
+        text: 今のペースなら5K、10K、ハーフなどを何分でゴールできるかがわかります。
+      - title: ずっと使えるコード
+        text: セットアップコードは、新旧どのバージョンのRunner Proでも開けます。保存も共有も安心です。
+  faq:
+    eyebrow: よくある質問
+    h2: 知っておくと便利。
+    items:
+      - q: もう使えますか？
+        a: デザインツールは使えます。Runner Pro本体はConnect IQ Storeで近日公開です。今作ったコードは、公開後もそのまま使えます。
+      - q: データ項目ひとつで、どうやって画面全体を表示するのですか？
+        a: Garminの一項目レイアウトで画面を追加し、そこにRunner Proを入れます。そのスペースの中に、すべてを描きます。
+      - q: キロですか、マイルですか？
+        a: どちらでも使えます。Runner Proは時計の単位設定に合わせますが、自分で選ぶこともできます。
+      - q: アカウントは必要ですか？
+        a: いりません。広告もありません。デザインは、お使いのブラウザとコピーしたコードの中だけに残ります。
+  watches_q: どの時計で使えますか？
+  watches_a: fēnix 6 ProやForerunner 255から最新モデルまで、86機種のGarmin時計で使えます。
+  end:
+    h2: 公開前に、自分仕様に。
+    text: デザインツールはもう使えます。今のうちに画面を作って、コードを保存しておきましょう。
+help:
+  title: Runner Proヘルプ：Garminランナー向け設定ガイド
+  description: Garmin時計のランにRunner Proのデータ項目を追加する方法、セットアップコードの貼り付け方、画面の切り替え方、よくある質問への回答をまとめています。
+  h1: ヘルプ
+  intro: Runner Proを時計に入れて、好みの見た目にするまでをご案内します。
+  coming: Runner ProはConnect IQ Storeで近日公開です。画面のデザインは今すぐできます。下の手順は公開後にご利用ください。
+  code_h2: デザインを時計に入れる
+  code_steps:
+    - 画面をデザインして、「コードをコピー」を押します。
+    - スマートフォンでConnect IQ Storeアプリを開き、「マイデバイス」、「Runner Pro」、「設定」の順に選びます。
+    - 「Setup code」欄の古いコードを、新しいコードに貼り替えて保存します。
+    - 次にランを開くと、新しい画面になっています。パソコンでデザインした場合は、「スマホに送る」で同じページをスマートフォンに開けます。
+  add_h2: ランに追加する
+  add_steps:
+    - 時計でランのアクティビティ設定を開き、「データ画面」を選びます。
+    - 新しい画面を追加するか、既存の画面を編集して、一項目のレイアウトを選びます。
+    - その項目で「Connect IQ」を選び、続いて「Runner Pro」を選びます。
+    - スタートを押して走りましょう。Runner Proで画面全体を使えるように、一項目のレイアウトにしてください。
+  add_note: メニューの名前は、時計によって少し異なります。
+  faq_h2: よくある質問
+  faq:
+    - q: ほかの画面はどうやって見ますか？
+      a: 自動で切り替わります。間隔は、ほかの時間を選ばなければ10秒ごとです。ラップの終わりや上りの途中に表示する画面も指定できます。一部のタッチスクリーン時計では、タップすると次の画面に切り替わります。
+    - q: コードはこの先も使えますか？
+      a: はい。コードは、新旧どのバージョンのRunner Proでも、このサイトでも開けます。古いアプリが知らない内容に出会った場合は、それ以外をすべて表示して、アップデートがあることをお知らせします。
+    - q: 心拍ゾーンは何を使っていますか？
+      a: 時計のゾーンを使います。このサイトのプレビューは仮のゾーンです。デザインツールで境目の値を自分で設定した場合は、その値が使われます。
+    - q: ペースは何と比べていますか？
+      a: ここまでの平均と比べます。目標ペースを設定していれば、目標と比べます。パワーも同じです。
+    - q: 項目に「--」が表示されるのはなぜですか？
+      a: 時計にそのデータがないためです。パワーには測定できる時計かセンサーが必要で、天気はスマートフォンから取得し、コースの項目にはコースが必要です。
+    - q: ラベルやゲージが消えたのはなぜですか？
+      a: 数字が最優先だからです。画面がいっぱいになると、Runner Proはまず小さなゲージを省き、次にラベルをアイコンに置き換えて、数字の読みやすさを保ちます。
+    - q: 四角い画面の時計でも使えますか？
+      a: はい、Venu Sq 2とVenu X1で使えます。このサイトのプレビューは丸型のみですが、四角い画面ではリングが上端の帯になります。
+    - q: 私の情報は何か集めていますか？
+      a: 何も集めていません。デザインツールはブラウザの中で動き、作った設定もそこにだけ保存されます。
+setup:
+  title: Garminランナー向けデータ画面作成 | Runner Pro
+  app_name: Runner Proデザインツール
+  description: Garmin時計のランニング用データ画面を、ブラウザで無料でデザイン。テンプレートから始めて、時計の絵をタップして調整し、セットアップコードをコピーするだけです。
+  h1: 画面をデザイン
+  intro: 時計の数字をタップすると変更できます。仕上がったら、スマートフォンでRunner Proの設定にコードを貼り付けてください。
+  coming: アプリは近日公開です。公開まで、コードを保存しておいてください。
+  noscript: デザインツールを使うにはJavaScriptが必要です。
+  groups_label: ランの種類
+  templates_label: テンプレート
+  screens_label: あなたの画面
+  panel_label: 設定
+  groups:
+    everyday: ふだん
+    easy: ジョグ
+    long: ロング走
+    progression: ビルドアップ
+    tempo: テンポ走
+    intervals: インターバル
+    hills: 坂道とトレイル
+    treadmill: トレッドミル
+    form: フォームとパワー
+  templates:
+    everyday: ふだん使い
+    everyday-simple: シンプルに
+    everyday-seven: ひと目で七つ
+    everyday-sun: 強い日差し
+    everyday-weather: お天気チェック
+    everyday-everything: 全部盛り
+    easy-simple: シンプルに
+    easy-zone: ゾーンをキープ
+    easy-time: 時間だけ
+    long-simple: シンプルに
+    long-pace: ペース重視
+    long-heart: 心拍重視
+    long-finish: 何時にゴール？
+    long-dark: 日没前に帰る
+    long-everything: 全部盛り
+    progression-simple: シンプルに
+    progression-splits: どんどん速く
+    tempo-hold: ペースを維持
+    tempo-power: ペースとパワー
+    tempo-rings: 心拍とペースのリング
+    intervals-workout: ワークアウト通り
+    intervals-simple: シンプルに
+    intervals-track: トラック周回
+    intervals-walk: 走って歩いて
+    hills-climb: 上り用画面
+    hills-route: コースをたどる
+    hills-everything: 全部盛り
+    treadmill-simple: シンプルに
+    treadmill-pass: 退屈しのぎ
+    form-cadence: ケイデンス
+    form-power: パワーで走る
+  runs:
+    easy: ジョグ
+    steady: 一定ペース走
+    fast: スピード走
+    treadmill: トレッドミル
+    hills: 坂道ラン
+  steps:
+    template: テンプレートから始める
+    watch: お使いの時計
+    layout: レイアウト
+    fields: 項目
+    look: 見た目
+    look_sub: 全項目の共通設定
+    ring: リングとバー
+    ring_sub: ランの調子がひと目でわかります
+    change: 複数の画面
+    change_sub: 切り替えのタイミングと順番
+    fine: 微調整
+    fine_sub: 単位、平滑化、白い背景
+  device_note: 画面の幅は{mm} mmです。
+  places:
+    top: 上
+    bottom: 下
+    middle: 中
+    row: "{number}段目"
+    graph: グラフ
+    left: 左
+    centre: 中央
+    right: 右
+    both: "{down}・{across}"
+  one_screen: 一画面
+  own_short: 個別スタイルあり
+  field_of: "{number} / {count} · {where}"
+  tab_field: 項目
+  tab_style: スタイル
+  popular: 人気
+  previous: 前の項目
+  next: 次の項目
+  use_code: このコードを使う
+  default_is: 共通設定は「{value}」です。
+  screen: 画面{number}
+  screens:
+    other: "{count}画面"
+  add_screen: 画面を追加
+  play: 再生
+  stop: 停止
+  shake: 揺らす
+  still: 止める
+  actual: 実寸
+  enlarged: 拡大
+  undo: 元に戻す
+  size_help: 時計を画面に当てて、両方の表示が同じ大きさになるまでドラッグしてください。この時計の画面の幅は{mm} mmです。
+  sample: サンプルラン
+  read: この時計では、いちばん小さいメインの数字の高さは{mm} mmで、{verdict}。
+  verdicts:
+    any: どんなペースでも読みやすい大きさです
+    most: たいていのランでは十分な大きさです
+    easy: ゆっくり走るとき向きの大きさです
+    hard: 走りながら読むのは難しい大きさです
+  dropped: 数字を大きく保つため、一部のラベルやゲージを省いています。
+  change_place: 「{name}」を変更
+  change_own: 「{name}」を変更（個別スタイルあり）
+  graph_shows: このグラフの内容
+  numbers_only: 数字のみ
+  with_graph: グラフあり
+  graph_hint: 高度、心拍数、ペース、スプリット、ケイデンス、ゾーン別時間から選べます。
+  defaults_all:
+    other: ここで選んだ内容は、全{count}画面のすべての項目に使われます。ひとつの項目だけ変えたいときは、時計の上でその項目をタップしてください。
+  own_fields:
+    other: "{count}個の項目は個別スタイルなので、変わりません"
+  on_screen: "{name}（画面{number}）"
+  match:
+    other: すべて共通設定に戻す
+  looks:
+    colour: カラー
+    words: ラベル
+    bold: くっきり
+    icons: アイコン
+    daylight: 日なた
+    plain: 無地
+  look_notes:
+    colour: アイコン、ラベル、ゲージ
+    words: アイコンなし
+    bold: 枠全体の色が変化
+    icons: 数字がより大きく
+    daylight: 白地に黒
+    plain: 白い線のみ、色なし
+  beside_each: 数字の横の表示
+  shows:
+    both: 両方
+    icon: アイコン
+    word: ラベル
+    none: なし
+  shows_default:
+    both: アイコンとラベル
+    icon: アイコン
+    word: ラベル
+    none: なし
+  auto_as: 自動カラーの表示方法
+  autos:
+    gauge: ゲージ
+    number: 数字
+    box: 枠全体
+    "off": オフ
+  autos_default:
+    gauge: ゲージ
+    number: 数字
+    box: 枠全体
+    "off": オフ
+  lines_h: 区切り線
+  lines:
+    none: なし
+    grey: グレー
+    white: 白
+    blue: 青
+  lines_light:
+    none: なし
+    grey: グレー
+    white: 黒
+    blue: 青
+  lines_hint: 色付きの枠に沿う部分の線は省かれます。
+  fine_tune: 微調整
+  width_h: 線の太さ
+  widths:
+    thin: 細い
+    medium: 普通
+    thick: 太い
+  light: 白い背景
+  light_note: 強い日差し向け
+  icon_colours: カラーアイコン
+  icon_colours_note: オフにすると、アイコンが単色になります
+  show_units: 単位を表示
+  show_units_note: 数字の後ろにkm、m、Wを表示
+  safe: 色覚に配慮した配色
+  safe_note: 赤と緑を、見分けやすい色に置き換えます
+  units_h: 距離とペースの単位
+  units:
+    watch: 時計の設定
+    km: キロ
+    miles: マイル
+  smoothing_h: 平滑化
+  smooth:
+    pace: ペース
+    heart: 心拍数
+    cadence: ケイデンス
+  smooth_none: オフ
+  smooth_seconds: "{count}秒"
+  correct: ラップボタンで距離を補正
+  correct_note: 距離の目印でラップボタンを押すと、最も近いkmまたはマイルに合わせます
+  ring_h: 縁のリング
+  ring_kinds:
+    none: なし
+    one: 一本
+    two: 左右半分
+  ring_shows: リングの内容
+  ring_left: 左半分の内容
+  ring_right: 右半分の内容
+  thick: 太いリング
+  thick_note: 見やすい分、少し場所をとります
+  thick_no: 項目が八つか九つのときは、場所を確保するため細いままになります
+  bar_h: 中央のバー
+  goals_h: 目標
+  goal_distance: 距離（km）
+  goal_time: タイム（分）
+  goal_pace: 目標ペース（時計の設定に応じてキロまたはマイルあたり）
+  goal_pace_empty: 自分の平均
+  goal_power: 目標パワー（ワット）
+  every_h: 次の画面に切り替える間隔
+  never: しない
+  seconds: "{count}秒"
+  tap: タップで切り替え
+  tap_note: タップがデータ項目に伝わるタッチスクリーン機種のみ
+  jump_lap: ラップ終了時に10秒間だけ表示
+  jump_climb: 上りの間に表示
+  jump_none: 指定なし
+  stop_averages: 停止中は平均を表示
+  stop_note: ペース、心拍数、ケイデンス、パワーは、再び動き出すまで平均値を表示します
+  earlier: 前へ移動
+  later: 後へ移動
+  copy_screen: 複製
+  remove: 削除
+  follows: この項目は、全項目の共通設定に従います。
+  has_own: この項目には個別スタイルがあります。
+  reset: 共通設定に戻す
+  change_defaults: 共通設定を変更
+  draw: グラフ
+  find: 全{count}項目から検索
+  find_label: 項目を検索
+  find_none: 一致する項目はありません
+  beside_it: 横の表示
+  default: 共通
+  colour_h: 色
+  automatic: 自動
+  more_colours: ほかの色
+  colour_name: 色{number}
+  colour_as: 色の表示方法
+  graph_colour: 配色
+  colour_limits: 色の境目を調整
+  colour_from: "{colour}の開始値"
+  limits_note: この色分けルールを使うすべての項目に反映されます。
+  limits_reset: 境目を元に戻す
+  colours:
+    white: 白
+    grey: グレー
+    blue: 青
+    green: 緑
+    yellow: 黄
+    orange: オレンジ
+    red: 赤
+    deepred: 濃い赤
+    purple: 紫
+  rules:
+    heart: 毎分の拍数です。変更するまでは、時計に設定した自分の心拍ゾーンが使われます。
+    cadence: 毎分の歩数です。区分はGarmin公表のケイデンス帯に基づきます。
+    pace: 目標ペースより遅い（+）か速い（−）かを秒で表します。目標がないときは平均ペースと比べます。
+    power: 目標パワーより上（+）か下（−）かをパーセントで表します。目標がないときは平均と比べます。
+    slope: パーセント表示です。Garminの上りの配色に近い色です。
+    effect: Garminの0から5までの指標です。
+    body: 100点満点です。
+    charge: パーセント表示です。
+    warmth: 摂氏（℃）です。
+    rain: パーセント表示です。
+    daylight: 日没までの分数です。
+  code_h: あなたのセットアップコード
+  code_length: "{count} / {most}文字"
+  copy: コードをコピー
+  copied: コピーしました
+  copy_failed: コピーできませんでした。コードを選択してコピーしてください。
+  phone: スマホに送る
+  phone_h: パソコンで作りましたか？
+  phone_text: スマートフォンのカメラをここに向けてください。同じデザインが開き、すぐにコピーできます。
+  copy_link: リンクをコピー
+  open_h: セットアップコードを開く
+  open_text: コードかリンクを貼り付けると、続きから編集できます。元に戻すこともできます。
+  open_label: セットアップコードまたはリンク
+  open_do: 開く
+  open_bad: セットアップコード全体ではないようです。RPから最後まで、もう一度コピーしてください。
+  open_newer: このコードは、このページの新しいバージョンで作られたもので、一部を表示できません。ページを再読み込みして最新版にしてください。
+  open_done: セットアップを開きました。
+  close: 閉じる
+  how_help: 全手順とヘルプ
+names:
+  groups:
+    Time and laps: 時間とラップ
+    Distance: 距離
+    Pace and speed: ペースと速度
+    Goals and finish times: 目標と予測タイム
+    Heart rate: 心拍数
+    Cadence and stride: ケイデンスと歩幅
+    Power: パワー
+    Effort: 運動負荷
+    Hills: 坂道
+    Navigation: ナビ
+    Weather: 天気
+    Workout: ワークアウト
+    Watch: 時計
+  fields:
+    CLOCK: 時刻
+    TIMER: タイマー
+    ELAPSED: 経過時間（停止込み）
+    MOVING_TIME: 移動時間
+    STOPPED_TIME: 停止時間
+    LAP_COUNT: ラップ数
+    LAP_TIME: ラップタイム
+    LAST_LAP_TIME: 前回ラップタイム
+    DISTANCE: 距離
+    LAP_DISTANCE: ラップ距離
+    LAST_LAP_DISTANCE: 前回ラップ距離
+    PACE: ペース
+    AVG_PACE: 平均ペース
+    LAP_PACE: ラップペース
+    LAST_LAP_PACE: 前回ラップペース
+    ROLLING_PACE: 直近のキロ/マイルのペース
+    MOVING_PACE: 移動中の平均ペース
+    BEST_PACE: ベストペース
+    GRADE_PACE: 勾配補正ペース
+    LAP_GRADE_PACE: ラップ勾配補正ペース
+    SPEED: 速度
+    AVG_SPEED: 平均速度
+    LAP_SPEED: ラップ速度
+    MAX_SPEED: 最高速度
+    TO_GO: 目標距離までの残り
+    AHEAD_TIME: 目標ペースとの時間差
+    AHEAD_DISTANCE: 目標ペースとの距離差
+    FINISH_5K: 5Kタイム
+    FINISH_5M: 5マイルタイム
+    FINISH_10K: 10Kタイム
+    FINISH_15K: 15Kタイム
+    FINISH_10M: 10マイルタイム
+    FINISH_HALF: ハーフマラソンタイム
+    FINISH_30K: 30Kタイム
+    FINISH_MARATHON: マラソンタイム
+    FINISH_50K: 50Kタイム
+    FINISH_50M: 50マイルタイム
+    FINISH_100K: 100Kタイム
+    HEART_RATE: 心拍数
+    HR_ZONE: 心拍ゾーン（4.3はゾーン4の三分の一の位置）
+    HR_PERCENT_MAX: 心拍数（最大心拍の%）
+    HR_PERCENT_RESERVE: 心拍数（予備心拍の%）
+    AVG_HR: 平均心拍数
+    MAX_HR: 最大心拍数
+    LAP_HR: ラップ平均心拍数
+    LAST_LAP_HR: 前回ラップ平均心拍数
+    TIME_IN_ZONE: 現在の心拍ゾーンにいる時間
+    BEATS_PER_UNIT: キロまたはマイルあたりの心拍数
+    CADENCE: ケイデンス
+    AVG_CADENCE: 平均ケイデンス
+    LAP_CADENCE: ラップ平均ケイデンス
+    MAX_CADENCE: 最大ケイデンス
+    STRIDE: ストライド長
+    POWER: パワー
+    POWER_3S: パワー（3秒平均）
+    POWER_10S: パワー（10秒平均）
+    POWER_30S: パワー（30秒平均）
+    AVG_POWER: 平均パワー
+    LAP_POWER: ラップ平均パワー
+    LAST_LAP_POWER: 前回ラップ平均パワー
+    MAX_POWER: 最大パワー
+    POWER_PER_KG: 体重キロあたりのパワー
+    CALORIES: カロリー
+    CALORIES_PER_HOUR: 時間あたりのカロリー
+    TRAINING_EFFECT: 有酸素トレーニング効果
+    BODY_BATTERY: Body Battery
+    RESPIRATION: 毎分の呼吸数
+    ELEVATION: 高度
+    ASCENT: 累積上昇
+    DESCENT: 累積下降
+    LAP_ASCENT: ラップ上昇
+    LAP_DESCENT: ラップ下降
+    GRADE: 勾配（%）
+    VERTICAL_SPEED: 上昇速度（時速）
+    MAX_ELEVATION: 最高地点
+    DIST_TO_DEST: コースの終点までの距離
+    DIST_TO_NEXT: 次のコースポイントまでの距離
+    TIME_TO_DEST: コースの終点までの時間
+    ETA_DEST: 終点への到着時刻
+    OFF_COURSE: コースからのずれ
+    HEADING: 進行方向
+    DIST_FROM_START: スタート地点までの直線距離
+    DIR_TO_START: スタート地点の方角
+    WEATHER_TEMP: 気温（スマートフォンから）
+    CONDITIONS: 天気（スマートフォンから）
+    WIND: 風速と風向（スマートフォンから）
+    RAIN_CHANCE: 降水確率（スマートフォンから）
+    RAIN_AHEAD: 雨が降りそうになるまでの時間（スマートフォンから）
+    SUN_NEXT: 次の日の出または日の入り
+    DAYLIGHT_LEFT: 残りの日照時間
+    WORKOUT_STEP: ワークアウトのステップと回数
+    STEP_LEFT: このステップの残り時間/距離
+    BATTERY: バッテリー
+    GPS: GPS信号
+  layouts:
+    TWO: 二分割
+    THREE: 三分割
+    HERO: 大一つと小二つ
+    FOUR: 四分割
+    SQUARE: 田の字
+    FIVE: 五分割
+    FIVE_TOP: 五分割（上に一つ）
+    SIX: 六分割
+    PAIRS: 二つずつ三段
+    SEVEN: 七分割
+    SEVEN_ACROSS: 七分割（横三列）
+    EIGHT: 八分割
+    NINE: 九分割
+    THREE_GRAPH: 三項目とグラフ
+    FOUR_GRAPH: 四項目とグラフ
+    SIX_GRAPH: 六項目とグラフ
+  graphs:
+    GRAPH_ELEVATION: 高度（傾斜で色分け）
+    GRAPH_HEART: 心拍数（ゾーンで色分け）
+    GRAPH_PACE: ペース（200 mか八分の一マイルごと）
+    GRAPH_SPLITS: ペース（キロかマイルごと）
+    GRAPH_CADENCE: ケイデンス
+    GRAPH_ZONES: 心拍ゾーンごとの時間
+  rings:
+    NOTHING: なし
+    HEART: 心拍ゾーン
+    CADENCE: ケイデンス
+    PACE: 目標ペースとの差
+    SLOPE: 傾斜
+    DISTANCE: 距離の目標
+    TIME: タイムの目標
+    LAP: 現在のkm/マイル
+    STEP: ワークアウトのステップ
+    ZONES: 心拍ゾーンごとの時間
+    CHARGE: 時計のバッテリー

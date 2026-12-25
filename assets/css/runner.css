@@ -125,6 +125,7 @@ input[type="range"]::-moz-range-thumb { width: 28px; height: 28px; border: 0; bo
 .tick input::after { content: ""; position: absolute; top: 3px; inset-inline-start: 3px; width: 20px; height: 20px; border-radius: 50%; background: #c6cfd8; transition: transform 0.15s ease; }
 .tick input:checked { background: linear-gradient(135deg, var(--accent-2), var(--accent)); border-color: transparent; }
 .tick input:checked::after { transform: translateX(18px); background: #fff; }
+[dir="rtl"] .tick input:checked::after { transform: translateX(-18px); }
 .pick { display: grid; grid-template-columns: minmax(0, 1fr) 150px; gap: 14px; align-items: center; margin-top: 10px; font-size: 0.92rem; font-weight: 600; line-height: 1.3; }
 .row { display: flex; gap: 12px; }
 .row label, .wide { flex: 1; display: grid; gap: 7px; font-size: 0.9rem; font-weight: 600; }
@@ -237,3 +238,6 @@ input[type="range"]::-moz-range-thumb { width: 28px; height: 28px; border: 0; bo
 @media (max-width: 359px) { #templates:empty { min-height: 546px; } }
 @media (min-width: 640px) and (max-width: 999px) { #templates:empty { min-height: 171px; } }
 .site-footer nav a { display: inline-flex; align-items: center; min-height: 32px; }
+
+/* Beside the watch, the labels are placed by side, so their words find their own direction */
+.map-button .place, .map-button .name { unicode-bidi: plaintext; }

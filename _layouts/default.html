@@ -1,12 +1,19 @@
 {%- assign text = site.data.i18n[page.lang] -%}{%- assign own = text[page.strings] -%}{%- assign c = text.common -%}{%- assign root = page.root -%}
+{%- assign lang = site.data.languages | where: "code", page.lang | first -%}
+{%- comment -%} base: this language's home page. path: this page within its language {%- endcomment -%}
+{%- assign base = '../' -%}{%- assign path = page.strings | append: '/' -%}
+{%- if page.strings == 'home' -%}{%- assign base = '' -%}{%- assign path = '' -%}{%- elsif page.strings == 'notfound' -%}{%- assign base = '/' -%}{%- assign path = '' -%}{%- endif -%}
 <!DOCTYPE html>
-<html lang="{{ page.lang }}">
+<html lang="{{ lang.hreflang }}" dir="{{ lang.dir }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{ own.title | escape }}</title>
+{% if page.strings != 'notfound' %}{% include language-choice.html %}{% endif %}
 {% if own.description %}<meta name="description" content="{{ own.description | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
+{% for l in site.data.languages %}<link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ site.url }}/{% if l.slug != '' %}{{ l.slug }}/{% endif %}{{ path }}">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ site.url }}/{{ path }}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ c.app }}">
 <meta property="og:title" content="{{ own.title | escape }}">
@@ -16,7 +23,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{{ c.sharing_picture | escape }}">
-<meta property="og:locale" content="en_GB">
+<meta property="og:locale" content="{{ lang.locale }}">
 <meta name="robots" content="max-image-preview:large">
 <meta name="twitter:card" content="summary_large_image">{% else %}<meta name="robots" content="noindex">{% endif %}
 <meta name="theme-color" content="#07090c">
@@ -28,30 +35,46 @@
 <link rel="preload" href="{{ root }}assets/fonts/roboto-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ root }}assets/css/site.css">
 <link rel="stylesheet" href="{{ root }}assets/css/runner.css">
-{% for module in page.modules %}<link rel="modulepreload" href="{{ root }}assets/js/{{ module }}.js">
+{% for module in layout.modules %}<link rel="modulepreload" href="{{ root }}assets/js/{{ module }}.js">
 {% endfor %}<script type="module" src="{{ root }}assets/js/page.js"></script>
-{% if page.script %}<script type="module" src="{{ root }}assets/js/{{ page.script }}.js"></script>{% endif %}
+{% if layout.script %}<script type="module" src="{{ root }}assets/js/{{ layout.script }}.js"></script>{% endif %}
 {% if own.description %}{% include structured-data.html %}{% endif %}
 </head>
 <body class="{{ page.strings }}-page" data-address="{{ page.url | absolute_url }}">
 <a class="skip" href="#content">{{ c.skip }}</a>
 <div id="sprite" aria-hidden="true"></div>
 <header class="site-header"><div class="wrap">
-<a class="brand" href="{{ root }}./"><img src="{{ root }}assets/img/icon-96.png" width="36" height="36" alt=""><span>{{ c.brand }} <span class="pro">{{ c.brand_pro }}</span></span></a>
+<a class="brand" href="{{ base }}./"><img src="{{ root }}assets/img/icon-96.png" width="36" height="36" alt=""><span>{{ c.brand }} <span class="pro">{{ c.brand_pro }}</span></span></a>
 <nav class="nav" aria-label="{{ c.menu_label }}">
-<a href="{{ root }}./#more">{{ c.nav.more }}</a>
-<a href="{{ root }}./#fields">{{ c.nav.fields }}</a>
-<a href="{{ root }}./#layouts">{{ c.nav.layouts }}</a>
-<a href="{{ root }}help/"{% if page.strings == 'help' %} aria-current="page"{% endif %}>{{ c.nav.help }}</a>
-<a class="button primary small" href="{{ root }}setup/"{% if page.strings == 'setup' %} aria-current="page"{% endif %}><span class="label-full">{{ c.nav.setup }}</span><span class="label-short">{{ c.nav.setup_short }}</span></a>
+<a href="{{ base }}./#more">{{ c.nav.more }}</a>
+<a href="{{ base }}./#fields">{{ c.nav.fields }}</a>
+<a href="{{ base }}./#layouts">{{ c.nav.layouts }}</a>
+<a href="{{ base }}help/"{% if page.strings == 'help' %} aria-current="page"{% endif %}>{{ c.nav.help }}</a>
+<a class="button primary small" href="{{ base }}setup/"{% if page.strings == 'setup' %} aria-current="page"{% endif %}><span class="label-full">{{ c.nav.setup }}</span><span class="label-short">{{ c.nav.setup_short }}</span></a>
+{% include language-menu.html kind="menu" %}
 </nav>
+{% include language-menu.html kind="nav" %}
 <button class="menu-toggle" type="button" aria-label="{{ c.menu_open }}" aria-expanded="false"><svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
 </div></header>
+{%- comment -%} One row in every language: before the first paint, and when the width or fonts change, parts give way while it would overflow {%- endcomment %}
+<script>(function () {
+  var header = document.querySelector('.site-header'), row = header.querySelector('.wrap'), phone = matchMedia('(max-width: 760px)');
+  function fit() {
+    var steps = phone.matches ? ['cta-short', 'cta-none'] : ['cta-short', 'lang-compact', 'cta-none', 'no-links'];
+    header.classList.remove('cta-short', 'cta-none', 'lang-compact', 'no-links');
+    for (var i = 0; i < steps.length && row.scrollWidth > row.clientWidth; i++) header.classList.add(steps[i]);
+  }
+  fit();
+  addEventListener('resize', fit);
+  if (document.fonts) document.fonts.ready.then(fit);
+})();</script>
 {{ content }}
 <footer class="site-footer"><div class="wrap">
 <div><div><strong>{{ c.app }}</strong> {{ c.footer_by }} <a href="https://wwarby.com">William Warby</a></div><div>{{ c.footer_garmin }}</div></div>
-<nav aria-label="{{ c.footer_label }}"><a href="{{ root }}setup/">{{ c.nav.setup }}</a><a href="{{ root }}help/">{{ c.nav.help }}</a><a href="https://walker-pro.wwarby.com">{{ c.footer_walker }}</a></nav>
+<nav aria-label="{{ c.footer_label }}"><a href="{{ base }}setup/">{{ c.nav.setup }}</a><a href="{{ base }}help/">{{ c.nav.help }}</a><a href="https://walker-pro.wwarby.com">{{ c.footer_walker }}</a></nav>
+<nav class="languages" aria-label="{{ c.languages_label }}">{% for l in site.data.languages %}<a href="{{ root }}./{% if l.slug != '' %}{{ l.slug }}/{% endif %}{{ path }}" hreflang="{{ l.hreflang }}" lang="{{ l.hreflang }}" dir="{{ l.dir }}" data-language="{{ l.code }}"{% if l.code == page.lang %} aria-current="true"{% endif %}>{{ l.name }}</a>{% endfor %}</nav>
 </div></footer>
-{% if page.script %}<script type="application/json" id="text">{{ own | jsonify | replace: '</', '<\/' }}</script>{% endif %}
+{% if layout.script %}{% if text.names %}<script type="application/json" id="names">{{ text.names | jsonify | replace: '</', '<\/' }}</script>
+{% endif %}<script type="application/json" id="text">{{ own | jsonify | replace: '</', '<\/' }}</script>{% endif %}
 </body>
 </html>

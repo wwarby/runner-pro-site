@@ -1,0 +1,24 @@
+{%- comment -%}
+  Sends a visitor to their language: the one they picked from a menu before, or on a first visit to an English page the
+  first of their browser's languages the site has. What follows the address (a setup code, say) goes along. Search
+  engines and link previews stay where they are: they find the other languages through the links above.
+{%- endcomment -%}
+{%- assign codes = site.data.languages | map: 'code' -%}{%- assign slugs = site.data.languages | map: 'slug' -%}
+<script>(function () {
+  var codes = {{ codes | jsonify }}, slugs = {{ slugs | jsonify }}, here = {{ page.lang | jsonify }}, wanted = null;
+  if (/bot|crawl|spider|slurp|preview|facebookexternalhit|embedly|lighthouse/i.test(navigator.userAgent)) return;
+  try { wanted = localStorage.getItem('lang'); } catch (e) { /* storage is off: go by the browser */ }
+  if (codes.indexOf(wanted) < 0) {
+    if (here !== 'en') return;
+    var also = { nb: 'no', nn: 'no', iw: 'he', 'in': 'id' }, list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+    for (var i = 0, tag, base; i < list.length; i++) {
+      tag = String(list[i]).toLowerCase(); base = tag.split(/[-_]/)[0];
+      wanted = base === 'zh' ? (/hant|tw|hk|mo/.test(tag) ? 'zh-Hant' : 'zh-Hans') : also[base] || base;
+      if (codes.indexOf(wanted) >= 0) break;
+      wanted = here;
+    }
+  }
+  if (wanted === here) return;
+  var slug = slugs[codes.indexOf(wanted)];
+  location.replace({{ root | append: './' | jsonify }} + (slug ? slug + '/' : '') + {{ path | jsonify }} + location.search + location.hash);
+})();</script>

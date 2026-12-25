@@ -94,10 +94,15 @@ p { margin: 0 0 1em; text-wrap: pretty; }
   .nav { gap: 2px; }
   .nav a:not(.button) { padding: 8px 9px; font-size: 0.92rem; }
   .nav .button { margin-inline-start: 4px; }
+  .site-header .lang--nav select { max-width: 6.5em; }
 }
 /* When the header row would overflow (the script after the header checks, in every language): the main button's
    short label first, then on tablets the language menu shrinks to its globe, and on phones the main button leaves
-   the row (it is always in the menu) */
+   the row (it is always in the menu). With very large text the links go too: they're in the page and the footer */
+.site-header.no-links .nav a:not(.button) { display: none; }
+@media (min-width: 761px) { .site-header.cta-none .nav .button { display: none; } }
+.site-header.lang-compact .lang--nav { width: 40px; padding: 0; justify-content: center; }
+.site-header.lang-compact .lang--nav select { position: absolute; inset: 0; width: 100%; max-width: none; opacity: 0; }
 .label-short { display: none; }
 .site-header.cta-short:not(.open) .label-short { display: inline; }
 .site-header.cta-short:not(.open) .nav .button { padding-inline: 14px; }
@@ -126,6 +131,35 @@ p { margin: 0 0 1em; text-wrap: pretty; }
   /* Beside the menu button when it fits, except on the page it opens; always in the open menu */
   .site-header:not(.open) .nav .button[aria-current], .site-header.cta-none:not(.open) .nav .button { display: none; }
 }
+
+/* The language menu: in the header's row, or at the foot of a phone's open menu */
+.lang { position: relative; display: inline-flex; align-items: center; gap: 7px; flex: none; padding: 0 12px; min-height: 38px;
+  border-radius: 999px; color: var(--soft); box-shadow: inset 0 0 0 1px var(--line); background: rgba(255, 255, 255, 0.03); transition: color 0.15s ease, box-shadow 0.15s ease; }
+.lang:hover { color: var(--text); box-shadow: inset 0 0 0 1px var(--line-2); }
+.lang:focus-within { outline: 2px solid var(--accent-2); outline-offset: 3px; }
+.lang svg { flex: none; }
+.lang select { width: auto; min-height: 0; border: 0; border-radius: 0; padding: 8px 0; padding-inline: 0 2px; background: transparent; color: inherit; font: 600 0.9rem/1.2 var(--font); }
+.lang select:focus { box-shadow: none; }
+.lang--nav select { max-width: 9.5em; field-sizing: content; }
+.lang--menu { display: none; }
+@media (max-width: 760px) {
+  .site-header .lang--nav { display: none; }
+  .site-header.open .nav .lang--menu { display: flex; margin-top: 12px; min-height: 50px; padding: 0 16px; border-radius: 14px; gap: 10px; }
+  .lang--menu select { flex: 1; min-height: 44px; font-size: 16px; } /* 16px: no zoom on iPhone */
+}
+
+/* Other languages: long compound words break with a hyphen rather than overflow. Alphabets the site's font doesn't have
+   use the system's own, without the tight spacing made for Latin letters */
+html:not([lang="en"]) :is(h1, h2, h3, p, li, summary, label, figcaption, .button, .name, .place) { hyphens: auto; overflow-wrap: break-word; }
+:lang(el), :lang(ru), :lang(he), :lang(th), :lang(ja), :lang(ko), :lang(zh) { --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif; font-family: var(--font); }
+html:is(:lang(el), :lang(ru), :lang(he), :lang(th), :lang(ja), :lang(ko), :lang(zh)) :is(h1, h2, h3, .button, .eyebrow, .place, .label, .count) { letter-spacing: normal; word-spacing: normal; }
+html:is(:lang(th), :lang(ja), :lang(zh)) :is(h1, h2, h3) { line-height: 1.25; }
+html:lang(ko) body { word-break: keep-all; }
+html:lang(ja) body { word-break: auto-phrase; }
+
+/* The watch and setup codes read left to right in every language (SVG text anchors flip in right-to-left pages) */
+svg, .watch, .code-box, .quick-code code, #open-text { direction: ltr; }
+[dir="rtl"] .picker-nav svg, [dir="rtl"] #undo svg { transform: scaleX(-1); }
 
 /* Buttons */
 .button {
@@ -370,6 +404,9 @@ section .eyebrow::before, .page-head .eyebrow::before { content: ""; width: 6px;
 }
 .finale picture, .finale picture img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 75%; z-index: -2; }
 .finale::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(7, 9, 12, 0.94) 30%, rgba(7, 9, 12, 0.15) 75%); }
+/* Right to left, the words are on the picture's other side */
+[dir="rtl"] .finale picture img { transform: scaleX(-1); }
+@media (min-width: 761px) { [dir="rtl"] .finale::before { transform: scaleX(-1); } }
 .finale .amount { font-size: clamp(3.4rem, 9vw, 6rem); font-weight: 800; letter-spacing: -0.05em; line-height: 1; margin: 8px 0 12px; }
 .finale .amount small { font-size: 0.28em; font-weight: 600; color: var(--soft); letter-spacing: 0; }
 .finale ul { list-style: none; padding: 0; margin: 22px 0 32px; display: grid; gap: 10px; }
@@ -409,6 +446,9 @@ section .eyebrow::before, .page-head .eyebrow::before { content: ""; width: 6px;
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; }
 .site-footer a { color: var(--soft); }
 .site-footer a:hover { color: #fff; }
+.site-footer .languages { flex: 1 1 100%; gap: 4px 18px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.07); font: 500 0.88rem/1.4 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+.site-footer .languages a { padding-block: 5px; min-width: 24px; color: var(--muted); text-decoration: none; }
+.site-footer .languages a:hover, .site-footer .languages [aria-current] { color: #fff; }
 
 /* Form controls */
 select, input[type="text"], input[type="email"], input[type="search"], input[type="number"], textarea {
@@ -419,6 +459,8 @@ select {
   appearance: none; -webkit-appearance: none; padding-right: 38px; cursor: pointer; text-overflow: ellipsis;
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237cc4ff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") right 12px center / 16px no-repeat, var(--surface-2);
 }
+[dir="rtl"] select { padding-right: 13px; padding-left: 38px; background-position: left 12px center, 0 0; }
+[dir="rtl"] .lang select { padding-inline: 0 2px; }
 select:disabled { opacity: 0.55; cursor: not-allowed; }
 select option, select optgroup { background: var(--surface-2); color: var(--text); }
 input::placeholder { color: #828d9a; }

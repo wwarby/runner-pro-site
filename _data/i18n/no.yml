@@ -1,0 +1,622 @@
+# Norsk, from en.yml: see Languages in the README
+common:
+  app: Runner Pro
+  skip: Hopp til innholdet
+  menu_label: Hovedmeny
+  menu_open: Meny
+  brand: Runner
+  brand_pro: Pro
+  nav:
+    more: Funksjoner
+    fields: Felt
+    layouts: Oppsett
+    help: Hjelp
+    setup: Design skjermene dine
+    setup_short: Design
+    language: Språk
+  coming: Kommer snart til Connect IQ Store
+  sharing_picture: En Garmin-klokke som viser tempo, distanse, tid, puls og kadens, ved siden av ordene «Your run. Your screens.»
+  footer_label: Bunntekst
+  languages_label: Språk
+  footer_by: av
+  footer_walker: Walker Pro, for turgåere
+  footer_garmin: Runner Pro er ikke laget eller godkjent av Garmin. Garmin, Connect IQ, fēnix, Forerunner, epix, Venu og Body Battery er varemerker for Garmin Ltd. eller datterselskapene.
+home:
+  title: "Runner Pro: datafelt for løpere med Garmin-klokke"
+  description: Ett Garmin-datafelt, alle løpeskjermer. 94 felt, 16 oppsett, live-grafer, ringer og sonefarger. Design din egen i nettleseren og legg den over på klokka.
+  eyebrow: Datafelt for Garmin · Alle slags løpeturer
+  h1: Din løpetur.
+  h1_glow: Dine skjermer.
+  intro: Runner Pro gjør ett Garmin-datafelt om til akkurat den løpeskjermen du vil ha. Store, tydelige tall som fargelegger seg selv, grafer som vokser underveis, og opptil seks skjermer som bytter av seg selv.
+  start: Design skjermene dine
+  picture: En løper med hodelykt på en fjellrygg i grålysningen, med blå, disige åser bak
+  facts:
+    fields: felt
+    layouts: oppsett
+    screens: skjermer i ett
+    watches: Garmin-klokker
+  pitch:
+    eyebrow: Slipp knotete klokkemenyer
+    h2: Design skjermene i nettleseren.
+    text: Innstillingsmenyene til Garmin er ikke laget for dette. Her trykker du på tallet du vil endre og ser resultatet med en gang, på en tegning av din egen klokke.
+    cta: Åpne designverktøyet
+  steps:
+    - title: Start med en mal
+      text: Velg type løpetur, og så den som ligner mest på deg.
+    - title: Trykk på et tall for å endre det
+      text: Hvilket som helst felt, hvor som helst, på opptil seks skjermer.
+    - title: Lim inn koden på telefonen
+      text: Hele designet er én kort tekststreng. Runner Pro leser den, og skjermene er på klokka.
+  templates:
+    eyebrow: Maler
+    h2: Hva skal du løpe i dag?
+    text: "{templates} ferdige skjermsett, fra to digre tall til «gi meg alt». Bruk et av dem som det er, eller åpne det og endre hva du vil."
+  more:
+    eyebrow: Mer enn tall
+    h2: Se hvordan det går uten å lese noe.
+    text: Ringer, striper og farger gjør jobben i øyekroken.
+    cards:
+      - title: Ringer langs kanten
+        text: Pulssoner, tempo, kadens, distanse eller treningstrinn rundt kanten. Eller del ringen i to, med én verdi på hver side.
+      - title: Hele bokser som lyser opp
+        text: Boksen bak tallet får fargen til sonen din, så du ser det i øyekroken.
+      - title: Skjermer som bytter selv
+        text: Etter tid, når en runde er ferdig eller når det begynner å gå oppover. Ingen knapper å trykke på underveis.
+      - title: Mørk eller lys
+        text: Svart på hvitt i skarp sol, hvitt på svart ellers, og farger du kan skille selv om du er fargeblind.
+  colour:
+    h2: Farger som sier noe.
+    text: Puls, tempo, kadens, effekt, helning og mer fargelegges automatisk. Dra i glidebryteren, og velg hvor tydelig det skal være.
+    label: Puls
+    ways:
+      gauge: Liten måler
+      number: Farget tall
+      box: Hele boksen
+      "off": Ingen farge
+  graphs:
+    eyebrow: Grafer
+    h2: Seks grafer som tegnes mens du løper.
+    text: Alle begynner på startstreken og vokser med løpeturen, farget etter innsats.
+    names:
+      GRAPH_ELEVATION: Høyde
+      GRAPH_HEART: Puls
+      GRAPH_SPLITS: Splittider
+      GRAPH_PACE: Tempo
+      GRAPH_CADENCE: Kadens
+      GRAPH_ZONES: Tid i soner
+    each:
+      GRAPH_ELEVATION: Bakkene så langt, farget etter hvor bratte de var
+      GRAPH_HEART: Pulsen din, farget etter sone
+      GRAPH_SPLITS: En søyle for hver km eller mile, høyere jo raskere
+      GRAPH_PACE: Tempo i korte strekk, for intervaller og rykk
+      GRAPH_CADENCE: Hver måling som en prikk, i Garmins kadensfarger
+      GRAPH_ZONES: Minutter i hver pulssone
+  scrub:
+    eyebrow: Prøv selv
+    h2: Dra deg gjennom en løpetur.
+    text: Dette er en oppdiktet løpetur, regnet ut slik klokka di ville gjort det. Grafer vokser, ringer fylles og tall skifter farge når det betyr noe.
+    label: Tidspunkt i løpeturen
+    value: "{distance} på {time}"
+  fields:
+    eyebrow: Felt
+    h2: Alle tall en løper kan ønske seg.
+    text: Hvert av dem har sitt eget ikon, og alle kan plasseres hvor du vil.
+  layouts:
+    eyebrow: Oppsett
+    h2: Fra to digre tall til ni.
+    text: Størrelsene regnes ut i millimeter for akkurat din klokke, så tallene blir så store som mulig. Trykk på et oppsett for å starte med det.
+  details:
+    eyebrow: Detaljer
+    h2: Småting, gjort skikkelig.
+    cards:
+      - title: Ingenting kolliderer
+        text: Tekst, ikoner og ringer holder avstand i alle oppsett. Blir et tall langt, viker ordet eller måleren plass.
+      - title: Rolige tall
+        text: Snitt av tempo, puls og kadens over så mange sekunder du vil, så tallene slutter å hoppe.
+      - title: Dine egne soner
+        text: Pulsfargene bruker sonene som allerede ligger på klokka. Du kan også endre hver grense selv.
+      - title: Runder som stemmer
+        text: Trykk på rundeknappen ved en markør, så kan Runner Pro flytte distansen til nærmeste km eller mile.
+      - title: Sluttider
+        text: Se når du kommer i mål på 5K, 10K, halvmaraton og lengre i tempoet du holder.
+      - title: Koder som varer
+        text: En oppsettskode kan åpnes i alle versjoner av Runner Pro, eldre eller nyere, så du kan lagre og dele den.
+  faq:
+    eyebrow: Spørsmål
+    h2: Greit å vite.
+    items:
+      - q: Kan jeg bruke det nå?
+        a: Designverktøyet, ja. Selve Runner Pro kommer snart til Connect IQ Store. Kodene du lager nå, virker når den er der.
+      - q: Hvordan kan ett datafelt vise en hel skjerm?
+        a: Du legger til en skjerm med Garmins oppsett med ett felt og setter Runner Pro i det. Runner Pro tegner alt innenfor den plassen.
+      - q: Kilometer eller mile?
+        a: Begge deler. Runner Pro følger enhetene på klokka, eller du kan velge selv.
+      - q: Trenger jeg en konto?
+        a: Nei, og det er ingen annonser. Designene dine lagres bare i nettleseren og i kodene du kopierer.
+  watches_q: Hvilke klokker virker det på?
+  watches_a: 86 Garmin-klokker, fra fēnix 6 Pro og Forerunner 255 til de nyeste modellene.
+  end:
+    h2: Gjør den til din før den kommer.
+    text: Designverktøyet virker allerede. Bygg skjermene dine nå, og ta vare på koden.
+help:
+  title: "Runner Pro hjelp: Garmin-datafelt for løpere"
+  description: Slik legger du datafeltet Runner Pro til i en løpetur på Garmin-klokka, limer inn en oppsettskode og bytter skjerm, pluss svar på vanlige spørsmål.
+  h1: Hjelp
+  intro: Slik får du Runner Pro over på klokka, og får det til å se ut slik du vil.
+  coming: Runner Pro kommer snart til Connect IQ Store. Du kan designe skjermene dine nå, og trinnene nedenfor gjelder når appen er der.
+  code_h2: Få designet over på klokka
+  code_steps:
+    - Design skjermene dine og trykk på Kopier kode.
+    - Åpne Connect IQ Store-appen på telefonen og velg Min enhet, deretter Runner Pro og så Innstillinger.
+    - Lim inn koden i feltet «Setup code», i stedet for den gamle, og lagre.
+    - De nye skjermene er der neste gang du åpner en løpetur. Designet du på en datamaskin, kan du bruke Send til telefon for å få opp den samme siden der.
+  add_h2: Legg det til i løpeturen
+  add_steps:
+    - På klokka åpner du innstillingene for Løp-aktiviteten og velger Dataskjermer.
+    - Legg til en ny skjerm, eller endre en, og velg oppsettet med ett felt.
+    - Velg Connect IQ for det feltet, og så Runner Pro.
+    - Trykk på start og løp. Bruk oppsettet med ett felt, så Runner Pro får hele skjermen.
+  add_note: Navnene på disse menyene varierer litt fra klokke til klokke.
+  faq_h2: Spørsmål
+  faq:
+    - q: Hvordan ser jeg de andre skjermene mine?
+      a: De bytter av seg selv, hvert 10. sekund hvis du ikke velger noe annet. Du kan også velge en skjerm som vises når en runde er ferdig eller mens du klatrer. På noen klokker med berøringsskjerm kan du trykke for å se den neste.
+    - q: Vil koden min fortsette å virke?
+      a: Ja. En kode kan åpnes i alle versjoner av Runner Pro og av dette nettstedet, eldre eller nyere. Møter en eldre app noe den ikke kjenner, viser den alt det andre og sier fra om at det finnes en oppdatering.
+    - q: Hvor kommer pulssonene fra?
+      a: Fra klokka di. Forhåndsvisningen her bruker oppdiktede soner. Setter du egne grenser i designverktøyet, brukes de i stedet.
+    - q: Hva sammenlignes tempoet med?
+      a: Med snittet ditt så langt, eller med et måltempo hvis du har satt et. Effekt fungerer på samme måte.
+    - q: Hvorfor viser et felt to streker?
+      a: Klokka har ingen måling å vise. Effekt krever en klokke eller sensor som måler det, været kommer fra telefonen, og løypefelt krever en løype.
+    - q: Hvorfor forsvant et ord eller en måler?
+      a: Tallene kommer først. Blir skjermen for full, dropper Runner Pro den lille måleren og bytter deretter ordet med et ikon, så tallene fortsatt er lette å lese.
+    - q: Klokka mi har firkantet skjerm. Virker det?
+      a: Ja, på Venu Sq 2 og Venu X1. Forhåndsvisningen her tegner bare runde klokker, og på din blir ringen en stripe langs toppen.
+    - q: Hva vet dere om meg?
+      a: Ingenting. Designverktøyet kjører i nettleseren din, og oppsettene dine lagres bare der.
+setup:
+  title: Design Garmin-skjermene dine for løpere | Runner Pro
+  app_name: Runner Pro designverktøy
+  description: Design dataskjermer for løping på Garmin-klokka, gratis i nettleseren. Start med en mal, trykk på klokka for å endre den, og kopier oppsettskoden.
+  h1: Design skjermene dine
+  intro: Trykk på et tall på klokka for å endre det. Når det ser bra ut, limer du inn koden i Runner Pro-innstillingene på telefonen.
+  coming: Appen kommer snart. Ta vare på koden til den er her.
+  noscript: Designverktøyet trenger JavaScript.
+  groups_label: Type løpetur
+  templates_label: Maler
+  screens_label: Skjermene dine
+  panel_label: Innstillinger
+  groups:
+    everyday: Hverdag
+    easy: Rolig tur
+    long: Langtur
+    progression: Progressiv
+    tempo: Tempo
+    intervals: Intervaller
+    hills: Bakker og terreng
+    treadmill: Tredemølle
+    form: Teknikk og effekt
+  templates:
+    everyday: Hverdag
+    everyday-simple: Hold det enkelt
+    everyday-seven: Sju på et blikk
+    everyday-sun: Skarp sol
+    everyday-weather: Øye på været
+    everyday-everything: Gi meg alt
+    easy-simple: Hold det enkelt
+    easy-zone: Hold sonen
+    easy-time: Bare tiden
+    long-simple: Hold det enkelt
+    long-pace: Fokus på tempo
+    long-heart: Fokus på puls
+    long-finish: Når er jeg i mål?
+    long-dark: Hjem før mørket
+    long-everything: Gi meg alt
+    progression-simple: Hold det enkelt
+    progression-splits: Raskere hver gang
+    tempo-hold: Hold tempoet
+    tempo-power: Tempo og effekt
+    tempo-rings: Puls- og temporing
+    intervals-workout: Følg økten
+    intervals-simple: Hold det enkelt
+    intervals-track: Runder på bane
+    intervals-walk: Løp og gå
+    hills-climb: Klatreskjerm
+    hills-route: Følg en løype
+    hills-everything: Gi meg alt
+    treadmill-simple: Hold det enkelt
+    treadmill-pass: Få tiden til å gå
+    form-cadence: Kadens
+    form-power: Løp på effekt
+  runs:
+    easy: Rolig tur
+    steady: Jevn tur
+    fast: Rask tur
+    treadmill: Tredemølle
+    hills: Bakketur
+  steps:
+    template: Start med en mal
+    watch: Klokka di
+    layout: Oppsett
+    fields: Felt
+    look: Utseende
+    look_sub: Standardvalgene for alle felt
+    ring: Ring og stripe
+    ring_sub: Se hvordan turen går med et blikk
+    change: Flere skjermer
+    change_sub: Når de bytter, og rekkefølgen
+    fine: Finjuster
+    fine_sub: Enheter, utjevning, hvit bakgrunn
+  device_note: Skjermen er {mm} mm bred.
+  places:
+    top: Øverst
+    bottom: Nederst
+    middle: Midten
+    row: Rad {number}
+    graph: Graf
+    left: venstre
+    centre: midten
+    right: høyre
+    both: "{down}, {across}"
+  one_screen: Én skjerm
+  own_short: Har egen stil
+  field_of: "{number} av {count} · {where}"
+  tab_field: Felt
+  tab_style: Stil
+  popular: Populære
+  previous: Forrige felt
+  next: Neste felt
+  use_code: Bruk denne koden
+  default_is: Standard er {value}.
+  screen: Skjerm {number}
+  screens:
+    other: "{count} skjermer"
+    one: "{count} skjerm"
+  add_screen: Legg til skjerm
+  play: Spill av
+  stop: Stopp
+  shake: Rist
+  still: Hold i ro
+  actual: Faktisk størrelse
+  enlarged: Stor visning
+  undo: Angre
+  size_help: Hold klokka mot skjermen og dra til de to urskivene er like store. Denne er {mm} mm bred.
+  sample: Eksempeltur
+  read: Det minste hovedtallet er {mm} mm høyt på denne klokka, {verdict}.
+  verdicts:
+    any: lett å lese i alle tempo
+    most: greit på de fleste turer
+    easy: best egnet til rolig løping
+    hard: vanskelig å lese i fart
+  dropped: Noen ord eller målere er utelatt for at tallene skal holde seg store.
+  change_place: Endre {name}
+  change_own: Endre {name}, som har egen stil
+  graph_shows: Grafen viser
+  numbers_only: Bare tall
+  with_graph: Med graf
+  graph_hint: Høyde, puls, tempo, splittider, kadens eller tid i soner.
+  defaults_all:
+    other: Det du velger her, brukes av alle felt på alle {count} skjermene. Vil du gjøre ett felt annerledes, trykker du på det på klokka.
+    one: Det du velger her, brukes av alle felt på skjermen din. Vil du gjøre ett felt annerledes, trykker du på det på klokka.
+  own_fields:
+    other: "{count} felt har egen stil og endres ikke"
+    one: 1 felt har egen stil og endres ikke
+  on_screen: "{name}, skjerm {number}"
+  match:
+    other: Sett alle tilbake til standard
+    one: Sett det tilbake til standard
+  looks:
+    colour: Farger
+    words: Ord
+    bold: Kraftig
+    icons: Ikoner
+    daylight: Dagslys
+    plain: Enkel
+  look_notes:
+    colour: Ikoner, ord og målere
+    words: Ingen ikoner
+    bold: Hele bokser skifter farge
+    icons: Større tall
+    daylight: Mørkt på hvitt
+    plain: Hvite linjer, ingen farger
+  beside_each: Ved siden av hvert tall
+  shows:
+    both: Begge
+    icon: Ikon
+    word: Ord
+    none: Ingenting
+  shows_default:
+    both: ikon og ord
+    icon: ikon
+    word: ord
+    none: ingenting
+  auto_as: Automatisk farge vises som
+  autos:
+    gauge: Måler
+    number: Tall
+    box: Hel boks
+    "off": Av
+  autos_default:
+    gauge: måler
+    number: tall
+    box: hele boksen
+    "off": av
+  lines_h: Linjer mellom feltene
+  lines:
+    none: Ingen
+    grey: Grå
+    white: Hvite
+    blue: Blå
+  lines_light:
+    none: Ingen
+    grey: Grå
+    white: Svarte
+    blue: Blå
+  lines_hint: En linje utelates der den ville gått langs en farget boks.
+  fine_tune: Finjuster
+  width_h: Linjetykkelse
+  widths:
+    thin: Tynn
+    medium: Middels
+    thick: Tykk
+  light: Hvit bakgrunn
+  light_note: For skarp sol
+  icon_colours: Fargede ikoner
+  icon_colours_note: Slå av for ensfargede ikoner
+  show_units: Vis enheter
+  show_units_note: km, m og W etter tallet
+  safe: Fargeblindvennlige farger
+  safe_note: Rødt og grønt byttes med farger som er lette å skille
+  units_h: Distanse og tempo i
+  units:
+    watch: Som klokka
+    km: Kilometer
+    miles: Miles
+  smoothing_h: Utjevning
+  smooth:
+    pace: Tempo
+    heart: Puls
+    cadence: Kadens
+  smooth_none: Av
+  smooth_seconds: "{count} sekunder"
+  correct: Rundeknappen retter distansen
+  correct_note: Flytter den til nærmeste km eller mile når du trykker på rundeknappen ved en markør
+  ring_h: Ring langs kanten
+  ring_kinds:
+    none: Ingen
+    one: Én ring
+    two: To halvdeler
+  ring_shows: Ringen viser
+  ring_left: Venstre halvdel viser
+  ring_right: Høyre halvdel viser
+  thick: Tykk ring
+  thick_note: Lettere å se, tar litt plass
+  thick_no: Forblir tynn med åtte eller ni felt, så de får plass
+  bar_h: Stripe over midten
+  goals_h: Mål
+  goal_distance: Distanse, km
+  goal_time: Tid, minutter
+  goal_pace: Måltempo per km eller mile, alt etter hva klokka bruker
+  goal_pace_empty: Ditt snitt
+  goal_power: Måleffekt i watt
+  every_h: Bytt til neste skjerm hvert
+  never: Aldri
+  seconds: "{count} s"
+  tap: Trykk for å bytte
+  tap_note: På berøringsskjermer som sender trykk videre til datafelt
+  jump_lap: Hopp når en runde er ferdig, i 10 sekunder
+  jump_climb: Hopp mens du klatrer
+  jump_none: Ikke hopp
+  stop_averages: Snitt når du stopper
+  stop_note: Tempo, puls, kadens og effekt viser snittet til du er i bevegelse igjen
+  earlier: Flytt frem
+  later: Flytt bak
+  copy_screen: Kopier den
+  remove: Fjern den
+  follows: Dette feltet følger standardvalgene for alle felt.
+  has_own: Dette feltet har egen stil.
+  reset: Tilbakestill til standard
+  change_defaults: Endre standardvalgene
+  draw: Graf
+  find: Søk i alle {count} felt
+  find_label: Søk i felt
+  find_none: Ingen felt passer til søket
+  beside_it: Ved siden av
+  default: Standard
+  colour_h: Farge
+  automatic: Automatisk
+  more_colours: Flere farger
+  colour_name: Farge {number}
+  colour_as: Vis fargen som
+  graph_colour: Farger
+  colour_limits: Finjuster fargene
+  colour_from: "{colour} fra"
+  limits_note: Disse gjelder for alle felt med denne fargeregelen.
+  limits_reset: Tilbakestill grensene
+  colours:
+    white: Hvit
+    grey: Grå
+    blue: Blå
+    green: Grønn
+    yellow: Gul
+    orange: Oransje
+    red: Rød
+    deepred: Mørkerød
+    purple: Lilla
+  rules:
+    heart: Slag i minuttet. Til du endrer dem, bruker klokka dine egne pulssoner.
+    cadence: Skritt i minuttet, i kadenssonene Garmin har publisert.
+    pace: Sekunder saktere (+) eller raskere (−) enn måltempoet, eller enn snittet ditt hvis du ikke har satt et.
+    power: Prosent over (+) eller under (−) måleffekten, eller snittet ditt hvis du ikke har satt en.
+    slope: Prosent, omtrent som Garmins stigningsfarger.
+    effect: Garmins skala fra 0 til 5.
+    body: Av 100.
+    charge: Prosent.
+    warmth: Grader celsius.
+    rain: Prosent.
+    daylight: Minutter til solnedgang.
+  code_h: Oppsettskoden din
+  code_length: "{count} av {most} tegn"
+  copy: Kopier kode
+  copied: Kopiert
+  copy_failed: Kunne ikke kopiere. Merk koden og kopier den.
+  phone: Send til telefon
+  phone_h: Laget den på en datamaskin?
+  phone_text: Rett telefonkameraet mot denne koden. Samme design åpnes der, klart til å kopieres.
+  copy_link: Kopier lenke
+  open_h: Åpne en oppsettskode
+  open_text: Lim inn en kode eller lenke for å fortsette derfra. Du kan angre.
+  open_label: Oppsettskode eller lenke
+  open_do: Åpne
+  open_bad: Dette er ikke en hel oppsettskode. Kopier den på nytt, fra RP til slutten.
+  open_newer: Koden er laget med en nyere versjon av denne siden, og noe av den kan ikke vises her. Last inn siden på nytt for å få den nyeste versjonen.
+  open_done: Skjermsettet er åpnet.
+  close: Lukk
+  how_help: Alle trinnene, med hjelp
+names:
+  groups:
+    Time and laps: Tid og runder
+    Distance: Distanse
+    Pace and speed: Tempo og fart
+    Goals and finish times: Mål og sluttider
+    Heart rate: Puls
+    Cadence and stride: Kadens og steg
+    Power: Effekt
+    Effort: Innsats
+    Hills: Bakker
+    Navigation: Navigasjon
+    Weather: Vær
+    Workout: Treningsøkt
+    Watch: Klokka
+  fields:
+    CLOCK: Klokkeslett
+    TIMER: Tidtaker
+    ELAPSED: Medgått tid (med pauser)
+    MOVING_TIME: Tid i bevegelse
+    STOPPED_TIME: Stopptid
+    LAP_COUNT: Rundenummer
+    LAP_TIME: Rundetid
+    LAST_LAP_TIME: Tid forrige runde
+    DISTANCE: Distanse
+    LAP_DISTANCE: Rundedistanse
+    LAST_LAP_DISTANCE: Distanse forrige runde
+    PACE: Tempo
+    AVG_PACE: Snittempo
+    LAP_PACE: Rundetempo
+    LAST_LAP_PACE: Tempo forrige runde
+    ROLLING_PACE: Tempo siste km eller mile
+    MOVING_PACE: Snittempo i bevegelse
+    BEST_PACE: Beste tempo
+    GRADE_PACE: Stigningsjustert tempo
+    LAP_GRADE_PACE: Stigningsjustert rundetempo
+    SPEED: Fart
+    AVG_SPEED: Snittfart
+    LAP_SPEED: Rundefart
+    MAX_SPEED: Maks fart
+    TO_GO: Distanse igjen til distansemålet
+    AHEAD_TIME: Tid foran eller bak måltempoet
+    AHEAD_DISTANCE: Distanse foran eller bak måltempoet
+    FINISH_5K: 5K-tid
+    FINISH_5M: 5 mile-tid
+    FINISH_10K: 10K-tid
+    FINISH_15K: 15K-tid
+    FINISH_10M: 10 mile-tid
+    FINISH_HALF: Halvmaratontid
+    FINISH_30K: 30K-tid
+    FINISH_MARATHON: Maratontid
+    FINISH_50K: 50K-tid
+    FINISH_50M: 50 mile-tid
+    FINISH_100K: 100K-tid
+    HEART_RATE: Puls
+    HR_ZONE: Pulssone (4,3 er en tredel ut i sone 4)
+    HR_PERCENT_MAX: Puls, % av maks
+    HR_PERCENT_RESERVE: Puls, % av reserve
+    AVG_HR: Snittpuls
+    MAX_HR: Maks puls
+    LAP_HR: Snittpuls runde
+    LAST_LAP_HR: Snittpuls forrige runde
+    TIME_IN_ZONE: Tid i denne pulssonen
+    BEATS_PER_UNIT: Hjerteslag per km eller mile
+    CADENCE: Kadens
+    AVG_CADENCE: Snittkadens
+    LAP_CADENCE: Snittkadens runde
+    MAX_CADENCE: Maks kadens
+    STRIDE: Skrittlengde
+    POWER: Effekt
+    POWER_3S: Effekt, snitt 3 sekunder
+    POWER_10S: Effekt, snitt 10 sekunder
+    POWER_30S: Effekt, snitt 30 sekunder
+    AVG_POWER: Snitteffekt
+    LAP_POWER: Snitteffekt runde
+    LAST_LAP_POWER: Snitteffekt forrige runde
+    MAX_POWER: Maks effekt
+    POWER_PER_KG: Effekt per kg kroppsvekt
+    CALORIES: Kalorier
+    CALORIES_PER_HOUR: Kalorier per time
+    TRAINING_EFFECT: Aerob treningseffekt
+    BODY_BATTERY: Body Battery
+    RESPIRATION: Pust per minutt
+    ELEVATION: Høyde
+    ASCENT: Total stigning
+    DESCENT: Total nedstigning
+    LAP_ASCENT: Rundestigning
+    LAP_DESCENT: Rundenedstigning
+    GRADE: Helning (%)
+    VERTICAL_SPEED: Klatrefart, per time
+    MAX_ELEVATION: Høyeste punkt
+    DIST_TO_DEST: Distanse til enden av løypa
+    DIST_TO_NEXT: Distanse til neste løypepunkt
+    TIME_TO_DEST: Tid til enden av løypa
+    ETA_DEST: Klokkeslett når du er framme
+    OFF_COURSE: Avstand fra løypa
+    HEADING: Kurs
+    DIST_FROM_START: Avstand tilbake til start, i luftlinje
+    DIR_TO_START: Retning til start
+    WEATHER_TEMP: Temperatur (fra telefonen)
+    CONDITIONS: Vær (fra telefonen)
+    WIND: Vindstyrke og -retning (fra telefonen)
+    RAIN_CHANCE: Sjanse for regn (fra telefonen)
+    RAIN_AHEAD: Timer til det trolig regner (fra telefonen)
+    SUN_NEXT: Neste soloppgang eller solnedgang
+    DAYLIGHT_LEFT: Dagslys igjen
+    WORKOUT_STEP: Treningstrinn og repetisjon
+    STEP_LEFT: Tid eller distanse igjen i trinnet
+    BATTERY: Batteri
+    GPS: GPS-signal
+  layouts:
+    TWO: To
+    THREE: Tre
+    HERO: Ett stort, to små
+    FOUR: Fire
+    SQUARE: Fire i firkant
+    FIVE: Fem
+    FIVE_TOP: Fem, ett øverst
+    SIX: Seks
+    PAIRS: Tre par
+    SEVEN: Sju
+    SEVEN_ACROSS: Sju, tre i bredden
+    EIGHT: Åtte
+    NINE: Ni
+    THREE_GRAPH: Tre og graf
+    FOUR_GRAPH: Fire og graf
+    SIX_GRAPH: Seks og graf
+  graphs:
+    GRAPH_ELEVATION: Høyde, farget etter helning
+    GRAPH_HEART: Puls, farget etter sone
+    GRAPH_PACE: Tempo, en søyle hver 200 m eller åttendedels mile
+    GRAPH_SPLITS: Tempo, en søyle hver km eller mile
+    GRAPH_CADENCE: Kadens
+    GRAPH_ZONES: Tid i hver pulssone
+  rings:
+    NOTHING: Ingenting
+    HEART: Pulssoner
+    CADENCE: Kadens
+    PACE: Tempo mot målet ditt
+    SLOPE: Helning
+    DISTANCE: Distansemål
+    TIME: Tidsmål
+    LAP: Denne km/mile
+    STEP: Treningstrinn
+    ZONES: Tid i hver pulssone
+    CHARGE: Klokkebatteri

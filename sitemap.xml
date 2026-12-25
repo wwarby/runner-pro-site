@@ -1,6 +1,8 @@
 ---
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{% for page in site.pages %}{% if page.strings and page.strings != 'notfound' %}<url><loc>{{ page.url | absolute_url }}</loc></url>
-{% endif %}{% endfor %}</urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{% assign paths = ",setup/,help/" | split: "," %}{% for path in paths %}{% for lang in site.data.languages %}<url><loc>{{ site.url }}/{% if lang.slug != '' %}{{ lang.slug }}/{% endif %}{{ path }}</loc>{% for l in site.data.languages %}
+<xhtml:link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ site.url }}/{% if l.slug != '' %}{{ l.slug }}/{% endif %}{{ path }}"/>{% endfor %}
+<xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/{{ path }}"/></url>
+{% endfor %}{% endfor %}</urlset>

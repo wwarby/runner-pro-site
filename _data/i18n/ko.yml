@@ -1,0 +1,618 @@
+# 한국어, from en.yml: see Languages in the README
+common:
+  app: Runner Pro
+  skip: 본문으로 건너뛰기
+  menu_label: 메인
+  menu_open: 메뉴
+  brand: Runner
+  brand_pro: Pro
+  nav:
+    more: 기능
+    fields: 필드
+    layouts: 레이아웃
+    help: 도움말
+    setup: 화면 디자인하기
+    setup_short: 디자인
+    language: 언어
+  coming: Connect IQ Store 출시 예정
+  sharing_picture: 페이스, 거리, 시간, 심박수, 케이던스를 보여 주는 Garmin 시계와 그 옆의 “Your run. Your screens.” 문구
+  footer_label: 바닥글
+  languages_label: 언어
+  footer_by: "만든 사람:"
+  footer_walker: 걷는 분들을 위한 Walker Pro
+  footer_garmin: Runner Pro는 Garmin이 만들거나 보증한 제품이 아니에요. Garmin, Connect IQ, fēnix, Forerunner, epix, Venu, Body Battery는 Garmin Ltd. 또는 그 자회사의 상표예요.
+home:
+  title: "Runner Pro: Garmin 시계용 러너 데이터 필드"
+  description: Garmin 데이터 필드 하나로 원하는 러닝 화면을 만들어요. 94개 필드, 16개 레이아웃, 실시간 그래프, 링, 영역 색상. 브라우저에서 디자인해 시계에 담으세요.
+  eyebrow: Garmin 데이터 필드 · 어떤 러닝이든
+  h1: 내 러닝.
+  h1_glow: 내 화면.
+  intro: Runner Pro는 Garmin 데이터 필드 하나를 상상하는 어떤 러닝 화면으로든 바꿔 줘요. 스스로 색이 바뀌는 크고 선명한 숫자, 달릴수록 자라는 그래프, 알아서 넘어가는 최대 여섯 개의 화면까지.
+  start: 화면 디자인하기
+  picture: 동틀 무렵 헤드랜턴을 쓰고 능선을 달리는 러너와 그 너머의 안개 낀 푸른 산
+  facts:
+    fields: 필드
+    layouts: 레이아웃
+    screens: 화면을 한 필드에
+    watches: Garmin 시계
+  pitch:
+    eyebrow: 번거로운 시계 메뉴는 이제 그만
+    h2: 브라우저에서 화면을 디자인하세요.
+    text: Garmin의 설정 화면은 이런 작업을 하라고 만든 게 아니에요. 여기서는 바꾸고 싶은 숫자를 누르면 내 시계 그림에서 바로 확인할 수 있어요.
+    cta: 디자인 도구 열기
+  steps:
+    - title: 템플릿에서 시작하기
+      text: 러닝 종류를 고른 다음, 나에게 가장 잘 맞는 걸 고르세요.
+    - title: 숫자를 눌러 바꾸기
+      text: 어떤 필드든, 어떤 자리에든, 최대 여섯 개의 화면에 넣을 수 있어요.
+    - title: 휴대폰에 코드 붙여 넣기
+      text: 디자인 전체가 짧은 글자 한 줄에 담겨요. Runner Pro가 이걸 읽으면 시계에 내 화면이 나타나요.
+  templates:
+    eyebrow: 템플릿
+    h2: 오늘은 어떤 러닝을 하세요?
+    text: 큼직한 숫자 두 개부터 전부 다 보여 주는 화면까지, 완성된 구성이 {templates}개 있어요. 그대로 쓰거나 열어서 마음껏 바꾸세요.
+  more:
+    eyebrow: 숫자 그 이상
+    h2: 아무것도 읽지 않아도 흐름이 보여요.
+    text: 링, 바, 색상 덕분에 곁눈질만으로도 충분해요.
+    cards:
+      - title: 가장자리를 두른 링
+        text: 심박수 영역, 페이스, 케이던스, 거리, 운동 단계를 화면 테두리에 표시해요. 둘로 나눠 양쪽에 하나씩 둘 수도 있어요.
+      - title: 칸 전체에 들어오는 색
+        text: 숫자 뒤의 칸이 지금 영역의 색으로 바뀌어서, 곁눈으로도 알 수 있어요.
+      - title: 알아서 바뀌는 화면
+        text: 정해 둔 시간마다, 랩이 끝날 때, 또는 오르막이 시작될 때 바뀌어요. 달리는 중에 버튼을 누를 필요가 없어요.
+      - title: 어두운 화면과 밝은 화면
+        text: 강한 햇빛에는 흰 바탕에 검은 글씨, 그 밖에는 검은 바탕에 흰 글씨. 색각 이상이 있어도 잘 구분되는 색도 있어요.
+  colour:
+    h2: 의미가 있는 색.
+    text: 심박수, 페이스, 케이던스, 파워, 경사도 등이 알아서 색을 입어요. 슬라이더를 움직여 보고, 색을 얼마나 강하게 보여 줄지 고르세요.
+    label: 심박수
+    ways:
+      gauge: 작은 게이지
+      number: 색 숫자
+      box: 칸 전체
+      "off": 색 없음
+  graphs:
+    eyebrow: 그래프
+    h2: 달리는 동안 그려지는 여섯 가지 그래프.
+    text: 모두 출발선에서 시작해 러닝과 함께 자라고, 강도에 따라 색이 입혀져요.
+    names:
+      GRAPH_ELEVATION: 고도
+      GRAPH_HEART: 심박수
+      GRAPH_SPLITS: 스플릿
+      GRAPH_PACE: 페이스
+      GRAPH_CADENCE: 케이던스
+      GRAPH_ZONES: 영역별 시간
+    each:
+      GRAPH_ELEVATION: 지금까지 넘은 언덕을 가파른 정도에 따라 색으로
+      GRAPH_HEART: 영역별 색으로 보는 내 심박수
+      GRAPH_SPLITS: km 또는 마일마다 막대 하나, 빠를수록 높게
+      GRAPH_PACE: 인터벌과 가속을 위한 짧은 구간별 페이스
+      GRAPH_CADENCE: 모든 측정값을 Garmin 케이던스 색의 점으로
+      GRAPH_ZONES: 심박수 영역마다 머문 시간(분)
+  scrub:
+    eyebrow: 체험하기
+    h2: 러닝을 끌어서 넘겨 보세요.
+    text: 가상의 러닝을 시계가 계산하는 방식 그대로 보여 줘요. 그래프가 자라고, 링이 차오르고, 중요한 순간에 숫자 색이 바뀌어요.
+    label: 러닝 중의 시점
+    value: "{time} 동안 {distance}"
+  fields:
+    eyebrow: 필드
+    h2: 러너가 원할 만한 모든 숫자.
+    text: 저마다 고유한 아이콘이 있고, 어느 자리에든 넣을 수 있어요.
+  layouts:
+    eyebrow: 레이아웃
+    h2: 큼직한 숫자 두 개부터 아홉 개까지.
+    text: 내 시계에 맞춰 크기를 밀리미터 단위로 계산해서 숫자를 최대한 크게 보여 줘요. 하나를 눌러 거기서 시작해 보세요.
+  details:
+    eyebrow: 디테일
+    h2: 작은 것까지 제대로.
+    cards:
+      - title: 서로 닿는 법이 없어요
+        text: 어떤 레이아웃에서도 글자, 아이콘, 링이 간격을 유지해요. 숫자가 길어지면 글자나 게이지가 자리를 비켜 줘요.
+      - title: 흔들림 없는 페이스
+        text: 페이스, 심박수, 케이던스를 원하는 초 단위로 평균 내서 숫자가 정신없이 튀지 않아요.
+      - title: 나만의 영역
+        text: 심박수 색은 시계에 이미 설정된 영역을 따라요. 원하면 경계값을 바꿀 수 있어요.
+      - title: 딱 맞는 랩
+        text: 거리 표지판에서 랩 버튼을 누르면 Runner Pro가 거리를 가장 가까운 km 또는 마일로 맞춰 줘요.
+      - title: 완주 예상 기록
+        text: 지금 페이스라면 5K, 10K, 하프 등을 얼마 만에 완주할지 보여 줘요.
+      - title: 계속 쓸 수 있는 코드
+        text: 설정 코드는 이전 버전이든 새 버전이든 모든 Runner Pro에서 열려요. 마음 놓고 저장하고 공유하세요.
+  faq:
+    eyebrow: 질문
+    h2: 알아 두면 좋아요.
+    items:
+      - q: 지금 써 볼 수 있나요?
+        a: 디자인 도구는 지금 쓸 수 있어요. Runner Pro는 곧 Connect IQ Store에 출시돼요. 지금 만든 코드는 출시 후에 그대로 쓸 수 있어요.
+      - q: 데이터 필드 하나가 어떻게 화면 전체를 보여 주나요?
+        a: Garmin의 한 필드 레이아웃으로 화면을 추가하고 거기에 Runner Pro를 넣으면, 그 공간 안에 모든 걸 그려요.
+      - q: 킬로미터인가요, 마일인가요?
+        a: 둘 다 돼요. Runner Pro는 시계의 단위를 따르고, 직접 고를 수도 있어요.
+      - q: 계정이 필요한가요?
+        a: 아니요, 광고도 없어요. 디자인은 내 브라우저와 복사한 코드에만 남아요.
+  watches_q: 어떤 시계에서 쓸 수 있나요?
+  watches_a: fēnix 6 Pro와 Forerunner 255부터 최신 모델까지, Garmin 시계 86종에서 쓸 수 있어요.
+  end:
+    h2: 출시 전에 미리 내 화면을 만들어 두세요.
+    text: 디자인 도구는 벌써 작동해요. 지금 화면을 만들고 코드를 보관하세요.
+help:
+  title: "Runner Pro 도움말: Garmin 러너 데이터 필드 설정"
+  description: Garmin 시계의 러닝에 Runner Pro 데이터 필드를 추가하고, 설정 코드를 붙여 넣고, 화면을 넘기는 방법과 자주 묻는 질문의 답을 확인하세요.
+  h1: 도움말
+  intro: Runner Pro를 시계에 담고, 원하는 모습으로 꾸미는 방법이에요.
+  coming: Runner Pro는 곧 Connect IQ Store에 출시돼요. 화면은 지금 디자인할 수 있고, 아래 단계는 출시 후에 따라 하시면 돼요.
+  code_h2: 디자인을 시계에 담기
+  code_steps:
+    - 화면을 디자인하고 코드 복사를 누르세요.
+    - 휴대폰에서 Connect IQ Store 앱을 열고 내 기기, Runner Pro, 설정을 차례로 선택하세요.
+    - “Setup code” 칸에 있던 코드 대신 새 코드를 붙여 넣고 저장하세요.
+    - 다음에 러닝을 열면 새 화면이 나와요. 컴퓨터에서 디자인했다면 “휴대폰으로 보내기”로 휴대폰에서 같은 페이지를 여세요.
+  add_h2: 러닝에 추가하기
+  add_steps:
+    - 시계에서 러닝 활동의 설정을 열고 데이터 화면을 선택하세요.
+    - 새 화면을 추가하거나 기존 화면을 편집하고, 필드가 하나인 레이아웃을 고르세요.
+    - 그 필드에서 Connect IQ를 선택한 다음 Runner Pro를 선택하세요.
+    - 시작 버튼을 누르고 달리세요. 한 필드 레이아웃을 써야 Runner Pro가 화면 전체를 쓸 수 있어요.
+  add_note: 메뉴 이름은 시계마다 조금씩 달라요.
+  faq_h2: 자주 묻는 질문
+  faq:
+    - q: 다른 화면은 어떻게 보나요?
+      a: 알아서 넘어가요. 다른 시간을 고르지 않으면 10초마다 바뀌어요. 랩이 끝날 때나 오르막을 오를 때 보여 줄 화면도 고를 수 있어요. 일부 터치스크린 시계에서는 화면을 누르면 다음 화면이 나와요.
+    - q: 내 코드는 계속 쓸 수 있나요?
+      a: 네. 코드는 이전 버전이든 새 버전이든 모든 Runner Pro와 이 사이트에서 열려요. 이전 버전 앱이 모르는 항목을 만나면 나머지는 모두 보여 주고 업데이트가 있다고 알려 줘요.
+    - q: 심박수 영역은 어디에서 가져오나요?
+      a: 내 시계에서 가져와요. 이 페이지의 미리보기는 임의의 영역을 써요. 디자인 도구에서 경계값을 직접 정하면 그 값을 대신 써요.
+    - q: 페이스는 무엇과 비교하나요?
+      a: 지금까지의 평균과 비교해요. 목표 페이스를 정했다면 목표와 비교해요. 파워도 마찬가지예요.
+    - q: 필드에 왜 “--”만 보이나요?
+      a: 시계에 그 값이 없어서예요. 파워는 파워를 측정하는 시계나 센서가 필요하고, 날씨는 휴대폰에서 받아 오고, 코스 필드는 코스가 있어야 해요.
+    - q: 글자나 게이지가 왜 사라졌나요?
+      a: 숫자가 먼저예요. 화면이 꽉 차면 Runner Pro는 작은 게이지를 빼고, 그다음 글자를 아이콘으로 바꿔서 숫자가 잘 보이게 해요.
+    - q: 제 시계는 화면이 사각형이에요. 쓸 수 있나요?
+      a: 네, Venu Sq 2와 Venu X1에서 쓸 수 있어요. 여기 미리보기는 원형 시계만 그리는데, 사각형 시계에서는 링이 화면 위쪽의 띠로 바뀌어요.
+    - q: 저에 대해 무엇을 알게 되나요?
+      a: 아무것도 몰라요. 디자인 도구는 내 브라우저에서 실행되고, 만든 화면 구성도 거기에만 저장돼요.
+setup:
+  title: 러너를 위한 Garmin 데이터 화면 디자인 | Runner Pro
+  app_name: Runner Pro 디자인 도구
+  description: Garmin 시계의 러닝 데이터 화면을 브라우저에서 무료로 디자인하세요. 템플릿에서 시작해 시계를 눌러 바꾼 다음, 설정 코드를 복사하면 돼요.
+  h1: 화면 디자인하기
+  intro: 시계에서 바꾸고 싶은 숫자를 누르세요. 마음에 들면 휴대폰의 Runner Pro 설정에 코드를 붙여 넣으세요.
+  coming: 앱은 곧 출시돼요. 그때까지 코드를 보관해 두세요.
+  noscript: 디자인 도구를 쓰려면 JavaScript가 필요해요.
+  groups_label: 러닝 종류
+  templates_label: 템플릿
+  screens_label: 내 화면
+  panel_label: 설정
+  groups:
+    everyday: 데일리
+    easy: 이지 런
+    long: 롱런
+    progression: 빌드업
+    tempo: 템포
+    intervals: 인터벌
+    hills: 언덕과 트레일
+    treadmill: 트레드밀
+    form: 자세와 파워
+  templates:
+    everyday: 데일리
+    everyday-simple: 심플하게
+    everyday-seven: 한눈에 일곱 개
+    everyday-sun: 쨍한 햇빛
+    everyday-weather: 날씨 살피기
+    everyday-everything: 전부 다 보기
+    easy-simple: 심플하게
+    easy-zone: 영역 지키기
+    easy-time: 시간만
+    long-simple: 심플하게
+    long-pace: 페이스 중심
+    long-heart: 심박수 중심
+    long-finish: 언제 완주할까?
+    long-dark: 해 지기 전 귀가
+    long-everything: 전부 다 보기
+    progression-simple: 심플하게
+    progression-splits: 갈수록 빠르게
+    tempo-hold: 페이스 유지
+    tempo-power: 페이스와 파워
+    tempo-rings: 심박·페이스 링
+    intervals-workout: 운동 따라 하기
+    intervals-simple: 심플하게
+    intervals-track: 트랙 랩
+    intervals-walk: 달리고 걷기
+    hills-climb: 오르막 화면
+    hills-route: 코스 따라가기
+    hills-everything: 전부 다 보기
+    treadmill-simple: 심플하게
+    treadmill-pass: 지루함 달래기
+    form-cadence: 케이던스
+    form-power: 파워로 달리기
+  runs:
+    easy: 이지 런
+    steady: 지속주
+    fast: 빠른 러닝
+    treadmill: 트레드밀
+    hills: 언덕 러닝
+  steps:
+    template: 템플릿에서 시작
+    watch: 내 시계
+    layout: 레이아웃
+    fields: 필드
+    look: 스타일
+    look_sub: 모든 필드의 기본값
+    ring: 링과 바
+    ring_sub: 러닝 흐름을 한눈에 확인해요
+    change: 여러 화면
+    change_sub: 언제 바꿀지와 순서
+    fine: 세부 조정
+    fine_sub: 단위, 평균 내기, 흰 배경
+  device_note: 화면 지름은 {mm} mm예요.
+  places:
+    top: 위
+    bottom: 아래
+    middle: 가운데
+    row: "{number}번째 줄"
+    graph: 그래프
+    left: 왼쪽
+    centre: 가운데
+    right: 오른쪽
+    both: "{down}, {across}"
+  one_screen: 화면 하나
+  own_short: 개별 스타일
+  field_of: "{number}/{count} · {where}"
+  tab_field: 필드
+  tab_style: 스타일
+  popular: 인기
+  previous: 이전 필드
+  next: 다음 필드
+  use_code: 이 코드 사용
+  default_is: "기본값: {value}"
+  screen: 화면 {number}
+  screens:
+    other: 화면 {count}개
+  add_screen: 화면 추가
+  play: 재생
+  stop: 정지
+  shake: 흔들기
+  still: 멈추기
+  actual: 실제 크기
+  enlarged: 크게 보기
+  undo: 실행 취소
+  size_help: 시계를 모니터에 대고 두 화면의 크기가 같아질 때까지 드래그하세요. 이 시계의 화면은 {mm} mm예요.
+  sample: 예시 러닝
+  read: 이 시계에서 가장 작은 주요 숫자의 높이는 {mm} mm로, {verdict}.
+  verdicts:
+    any: 어떤 페이스에서도 읽기 쉬워요
+    most: 대부분의 러닝에 괜찮아요
+    easy: 가볍게 달릴 때 더 알맞아요
+    hard: 달리면서 읽기는 어려워요
+  dropped: 숫자를 크게 유지하려고 일부 글자나 게이지는 뺐어요.
+  change_place: “{name}” 바꾸기
+  change_own: “{name}” 바꾸기 (개별 스타일 적용 중)
+  graph_shows: 그래프 내용
+  numbers_only: 숫자만
+  with_graph: 그래프 포함
+  graph_hint: 고도, 심박수, 페이스, 스플릿, 케이던스 또는 영역별 시간.
+  defaults_all:
+    other: 여기서 고른 내용은 {count}개 화면의 모든 필드에 적용돼요. 한 필드만 다르게 하려면 시계에서 그 필드를 누르세요.
+  own_fields:
+    other: "{count}개 필드는 개별 스타일이 있어서 바뀌지 않아요"
+  on_screen: "{name}, 화면 {number}"
+  match:
+    other: 모두 기본값으로 되돌리기
+  looks:
+    colour: 컬러
+    words: 글자
+    bold: 강렬하게
+    icons: 아이콘
+    daylight: 햇빛용
+    plain: 담백하게
+  look_notes:
+    colour: 아이콘, 글자, 게이지
+    words: 아이콘 없음
+    bold: 칸 전체 색이 바뀜
+    icons: 더 큰 숫자
+    daylight: 흰 바탕에 검정
+    plain: 흰 선, 색 없음
+  beside_each: 숫자 옆 표시
+  shows:
+    both: 둘 다
+    icon: 아이콘
+    word: 글자
+    none: 없음
+  shows_default:
+    both: 아이콘과 글자
+    icon: 아이콘
+    word: 글자
+    none: 없음
+  auto_as: 자동 색상 표시 방식
+  autos:
+    gauge: 게이지
+    number: 숫자
+    box: 칸 전체
+    "off": 끔
+  autos_default:
+    gauge: 게이지
+    number: 숫자
+    box: 칸 전체
+    "off": 끔
+  lines_h: 구역 사이의 선
+  lines:
+    none: 없음
+    grey: 회색
+    white: 흰색
+    blue: 파란색
+  lines_light:
+    none: 없음
+    grey: 회색
+    white: 검정
+    blue: 파란색
+  lines_hint: 색이 채워진 칸을 따라가는 선은 그리지 않아요.
+  fine_tune: 세부 조정
+  width_h: 선 두께
+  widths:
+    thin: 얇게
+    medium: 보통
+    thick: 두껍게
+  light: 흰 배경
+  light_note: 강한 햇빛용
+  icon_colours: 컬러 아이콘
+  icon_colours_note: 끄면 아이콘이 한 가지 색이 돼요
+  show_units: 단위 표시
+  show_units_note: 숫자 뒤에 km, m, W 표시
+  safe: 색각 이상을 고려한 색
+  safe_note: 빨강과 초록을 잘 구분되는 색으로 바꿔요
+  units_h: 거리와 페이스 단위
+  units:
+    watch: 시계 설정
+    km: 킬로미터
+    miles: 마일
+  smoothing_h: 평균 내기
+  smooth:
+    pace: 페이스
+    heart: 심박수
+    cadence: 케이던스
+  smooth_none: 끔
+  smooth_seconds: "{count}초"
+  correct: 랩 버튼으로 거리 보정
+  correct_note: 거리 표지판에서 랩을 누르면 가장 가까운 km 또는 마일로 맞춰요
+  ring_h: 가장자리 링
+  ring_kinds:
+    none: 없음
+    one: 링 하나
+    two: 반쪽 두 개
+  ring_shows: 링에 표시할 항목
+  ring_left: 왼쪽 절반에 표시
+  ring_right: 오른쪽 절반에 표시
+  thick: 두꺼운 링
+  thick_note: 더 잘 보이지만 자리를 조금 차지해요
+  thick_no: 필드가 여덟 개나 아홉 개면 자리를 남기려고 얇게 유지해요
+  bar_h: 가운데를 가로지르는 바
+  goals_h: 목표
+  goal_distance: 거리, km
+  goal_time: 시간, 분
+  goal_pace: 목표 페이스 (시계 단위에 따라 km당 또는 마일당)
+  goal_pace_empty: 내 평균
+  goal_power: 목표 파워(와트)
+  every_h: 다음 화면으로 넘어가는 간격
+  never: 안 함
+  seconds: "{count}초"
+  tap: 눌러서 넘기기
+  tap_note: 데이터 필드에 터치를 전달하는 터치스크린 시계용
+  jump_lap: 랩이 끝나면 10초 동안 보여 줄 화면
+  jump_climb: 오르막에서 보여 줄 화면
+  jump_none: 안 바꿈
+  stop_averages: 멈추면 평균 표시
+  stop_note: 다시 움직일 때까지 페이스, 심박수, 케이던스, 파워를 평균값으로 보여 줘요
+  earlier: 앞으로 옮기기
+  later: 뒤로 옮기기
+  copy_screen: 복사
+  remove: 삭제
+  follows: 이 필드는 모든 필드의 기본값을 따라요.
+  has_own: 이 필드에는 개별 스타일이 있어요.
+  reset: 기본값으로 재설정
+  change_defaults: 기본값 바꾸기
+  draw: 그래프
+  find: 전체 {count}개 필드 검색
+  find_label: 필드 검색
+  find_none: 맞는 필드가 없어요
+  beside_it: 옆에 표시
+  default: 기본값
+  colour_h: 색상
+  automatic: 자동
+  more_colours: 다른 색상
+  colour_name: 색상 {number}
+  colour_as: 색상 표시 방식
+  graph_colour: 색상
+  colour_limits: 색상 세부 조정
+  colour_from: "{colour} 시작값"
+  limits_note: 이 색상 규칙을 쓰는 모든 필드에 적용돼요.
+  limits_reset: 경계값 되돌리기
+  colours:
+    white: 흰색
+    grey: 회색
+    blue: 파란색
+    green: 초록색
+    yellow: 노란색
+    orange: 주황색
+    red: 빨간색
+    deepred: 진빨강
+    purple: 보라색
+  rules:
+    heart: 분당 심박수(bpm)예요. 이 값을 바꾸기 전까지 시계는 내 심박수 영역을 써요.
+    cadence: 분당 걸음 수예요. Garmin이 공개한 케이던스 구간을 따라요.
+    pace: 목표 페이스보다 몇 초 느린지(+) 빠른지(−)예요. 목표를 정하지 않았다면 평균과 비교해요.
+    power: 목표 파워보다 몇 퍼센트 높은지(+) 낮은지(−)예요. 목표를 정하지 않았다면 평균과 비교해요.
+    slope: 퍼센트예요. Garmin의 오르막 색과 비슷해요.
+    effect: 0부터 5까지인 Garmin의 척도예요.
+    body: 100점 만점이에요.
+    charge: 퍼센트예요.
+    warmth: 섭씨온도예요.
+    rain: 퍼센트예요.
+    daylight: 일몰까지 남은 시간(분)이에요.
+  code_h: 내 설정 코드
+  code_length: "{most}자 중 {count}자"
+  copy: 코드 복사
+  copied: 복사했어요
+  copy_failed: 복사하지 못했어요. 코드를 선택해서 복사하세요.
+  phone: 휴대폰으로 보내기
+  phone_h: 컴퓨터에서 만들었나요?
+  phone_text: 휴대폰 카메라로 여기를 비추세요. 같은 디자인이 휴대폰에서 열리고 바로 복사할 수 있어요.
+  copy_link: 링크 복사
+  open_h: 설정 코드 열기
+  open_text: 코드나 링크를 붙여 넣으면 이어서 작업할 수 있어요. 실행 취소도 돼요.
+  open_label: 설정 코드 또는 링크
+  open_do: 열기
+  open_bad: 설정 코드 전체가 아니에요. RP부터 끝까지 다시 복사하세요.
+  open_newer: 이 페이지의 최신 버전에서 만든 코드라서 일부는 여기에 표시할 수 없어요. 페이지를 새로고침해 최신 버전을 받으세요.
+  open_done: 화면 구성을 열었어요.
+  close: 닫기
+  how_help: 전체 단계와 도움말
+names:
+  groups:
+    Time and laps: 시간과 랩
+    Distance: 거리
+    Pace and speed: 페이스와 속도
+    Goals and finish times: 목표와 완주 기록
+    Heart rate: 심박수
+    Cadence and stride: 케이던스와 보폭
+    Power: 파워
+    Effort: 운동 강도
+    Hills: 언덕
+    Navigation: 내비게이션
+    Weather: 날씨
+    Workout: 운동
+    Watch: 시계
+  fields:
+    CLOCK: 현재 시각
+    TIMER: 타이머
+    ELAPSED: 경과 시간(일시정지 포함)
+    MOVING_TIME: 이동 시간
+    STOPPED_TIME: 정지 시간
+    LAP_COUNT: 랩 번호
+    LAP_TIME: 랩 시간
+    LAST_LAP_TIME: 지난 랩 시간
+    DISTANCE: 거리
+    LAP_DISTANCE: 랩 거리
+    LAST_LAP_DISTANCE: 지난 랩 거리
+    PACE: 페이스
+    AVG_PACE: 평균 페이스
+    LAP_PACE: 랩 페이스
+    LAST_LAP_PACE: 지난 랩 페이스
+    ROLLING_PACE: 최근 km/마일 페이스
+    MOVING_PACE: 이동 중 평균 페이스
+    BEST_PACE: 최고 페이스
+    GRADE_PACE: 경사 보정 페이스
+    LAP_GRADE_PACE: 랩 경사 보정 페이스
+    SPEED: 속도
+    AVG_SPEED: 평균 속도
+    LAP_SPEED: 랩 속도
+    MAX_SPEED: 최고 속도
+    TO_GO: 목표 거리까지 남은 거리
+    AHEAD_TIME: 목표 페이스 대비 시간 차
+    AHEAD_DISTANCE: 목표 페이스 대비 거리 차
+    FINISH_5K: 5K 예상 기록
+    FINISH_5M: 5마일 예상 기록
+    FINISH_10K: 10K 예상 기록
+    FINISH_15K: 15K 예상 기록
+    FINISH_10M: 10마일 예상 기록
+    FINISH_HALF: 하프 예상 기록
+    FINISH_30K: 30K 예상 기록
+    FINISH_MARATHON: 마라톤 예상 기록
+    FINISH_50K: 50K 예상 기록
+    FINISH_50M: 50마일 예상 기록
+    FINISH_100K: 100K 예상 기록
+    HEART_RATE: 심박수
+    HR_ZONE: 심박수 영역(4.3은 4 영역의 ⅓ 지점)
+    HR_PERCENT_MAX: 심박수 % 최대
+    HR_PERCENT_RESERVE: 심박수 % 예비
+    AVG_HR: 평균 심박수
+    MAX_HR: 최대 심박수
+    LAP_HR: 랩 평균 심박수
+    LAST_LAP_HR: 지난 랩 평균 심박수
+    TIME_IN_ZONE: 현재 심박수 영역 시간
+    BEATS_PER_UNIT: km 또는 마일당 심박 횟수
+    CADENCE: 케이던스
+    AVG_CADENCE: 평균 케이던스
+    LAP_CADENCE: 랩 평균 케이던스
+    MAX_CADENCE: 최대 케이던스
+    STRIDE: 보폭
+    POWER: 파워
+    POWER_3S: 파워, 3초 평균
+    POWER_10S: 파워, 10초 평균
+    POWER_30S: 파워, 30초 평균
+    AVG_POWER: 평균 파워
+    LAP_POWER: 랩 평균 파워
+    LAST_LAP_POWER: 지난 랩 평균 파워
+    MAX_POWER: 최대 파워
+    POWER_PER_KG: 체중 kg당 파워
+    CALORIES: 칼로리
+    CALORIES_PER_HOUR: 시간당 칼로리
+    TRAINING_EFFECT: 유산소 트레이닝 효과
+    BODY_BATTERY: Body Battery
+    RESPIRATION: 분당 호흡수
+    ELEVATION: 고도
+    ASCENT: 총 상승
+    DESCENT: 총 하강
+    LAP_ASCENT: 랩 상승
+    LAP_DESCENT: 랩 하강
+    GRADE: 경사도(%)
+    VERTICAL_SPEED: 시간당 상승 속도
+    MAX_ELEVATION: 최고 고도
+    DIST_TO_DEST: 코스 끝까지 거리
+    DIST_TO_NEXT: 다음 코스 지점까지 거리
+    TIME_TO_DEST: 코스 끝까지 시간
+    ETA_DEST: 도착 예정 시각
+    OFF_COURSE: 코스 이탈 거리
+    HEADING: 진행 방향
+    DIST_FROM_START: 출발점까지 직선거리
+    DIR_TO_START: 출발점 방향
+    WEATHER_TEMP: 기온(휴대폰에서)
+    CONDITIONS: 날씨(휴대폰에서)
+    WIND: 풍속과 풍향(휴대폰에서)
+    RAIN_CHANCE: 강수 확률(휴대폰에서)
+    RAIN_AHEAD: 비 예상까지 남은 시간(휴대폰에서)
+    SUN_NEXT: 다음 일출 또는 일몰
+    DAYLIGHT_LEFT: 남은 일광 시간
+    WORKOUT_STEP: 운동 단계와 반복 횟수
+    STEP_LEFT: 이 단계의 남은 시간 또는 거리
+    BATTERY: 배터리
+    GPS: GPS 신호
+  layouts:
+    TWO: 두 개
+    THREE: 세 개
+    HERO: 큰 것 하나, 작은 것 둘
+    FOUR: 네 개
+    SQUARE: 바둑판 네 칸
+    FIVE: 다섯 개
+    FIVE_TOP: 다섯 개, 위에 하나
+    SIX: 여섯 개
+    PAIRS: 두 개씩 세 줄
+    SEVEN: 일곱 개
+    SEVEN_ACROSS: 일곱 개, 가로 세 개
+    EIGHT: 여덟 개
+    NINE: 아홉 개
+    THREE_GRAPH: 세 개와 그래프
+    FOUR_GRAPH: 네 개와 그래프
+    SIX_GRAPH: 여섯 개와 그래프
+  graphs:
+    GRAPH_ELEVATION: 고도, 경사별 색상
+    GRAPH_HEART: 심박수, 영역별 색상
+    GRAPH_PACE: 페이스, 200 m 또는 ⅛마일마다 막대 하나
+    GRAPH_SPLITS: 페이스, km 또는 마일마다 막대 하나
+    GRAPH_CADENCE: 케이던스
+    GRAPH_ZONES: 심박수 영역별 시간
+  rings:
+    NOTHING: 없음
+    HEART: 심박수 영역
+    CADENCE: 케이던스
+    PACE: 목표 대비 페이스
+    SLOPE: 경사
+    DISTANCE: 거리 목표
+    TIME: 시간 목표
+    LAP: 현재 km/마일
+    STEP: 운동 단계
+    ZONES: 심박수 영역별 시간
+    CHARGE: 시계 배터리

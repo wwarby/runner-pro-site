@@ -26,7 +26,7 @@ test('every icon a page asks for is in the sprite', () => {
 });
 test('every word a page asks for is in the text file', () => {
   // Liquid leaves a missing word empty without a murmur
-  const sources = ['_layouts/default.html', 'index.html', 'setup/index.html', 'help/index.html', '404.html'];
+  const sources = ['_layouts/default.html', '_layouts/home.html', '_layouts/setup.html', '_layouts/help.html', '404.html'];
   for (const file of sources) {
     const text = source(file);
     const names = Object.fromEntries([...text.matchAll(/assign (\w+) = (?:site\.data\.i18n\[page\.lang\]|text)\.(\w+)/g)].map(m => [m[1], m[2]]));

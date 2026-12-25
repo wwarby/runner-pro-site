@@ -1,4 +1,5 @@
-# Every word on the site. {names} are filled in by the pages.
+# Every word on the site. {names} are filled in by the pages. The other languages are translated from this: after changing
+# it, see Languages in the README. The fields', layouts', graphs' and rings' names come from _data/catalogue.json.
 common:
   app: Runner Pro
   skip: Skip to the content
@@ -13,9 +14,11 @@ common:
     help: Help
     setup: Design your screens
     setup_short: Design
+    language: Language
   coming: Coming soon to the Connect IQ Store
   sharing_picture: A Garmin watch showing pace, distance, time, heart rate and cadence, beside the words Your run. Your screens.
   footer_label: Footer
+  languages_label: Languages
   footer_by: by
   footer_walker: Walker Pro, for walkers
   footer_garmin: Runner Pro isn’t made or endorsed by Garmin. Garmin, Connect IQ, fēnix, Forerunner, epix, Venu and Body Battery are trademarks of Garmin Ltd. or its subsidiaries.
@@ -51,10 +54,10 @@ home:
     h2: See how it’s going without reading a thing.
     text: Rings, bars and colour do the work out of the corner of your eye.
     cards:
-      - { show: rings, hue: "#2fd665", title: Rings round the edge, text: "Heart rate zones, pace, cadence, distance or workout steps around the rim. Or split it in two, one on each side." }
-      - { show: boxes, hue: "#ff3b3b", title: Whole boxes that light up, text: "The box behind a number turns the colour of your zone, so you know from the corner of your eye." }
-      - { show: screens, hue: "#7cc4ff", title: Screens that change themselves, text: "On a timer, at the end of a lap or when the road tilts up. No buttons to press mid-run." }
-      - { show: sun, hue: "#ffdd33", title: Dark or daylight, text: "Black on white for bright sun, white on black for the rest, and colours that stay apart if you’re colour-blind." }
+      - { title: Rings round the edge, text: "Heart rate zones, pace, cadence, distance or workout steps around the rim. Or split it in two, one on each side." }
+      - { title: Whole boxes that light up, text: "The box behind a number turns the colour of your zone, so you know from the corner of your eye." }
+      - { title: Screens that change themselves, text: "On a timer, at the end of a lap or when the road tilts up. No buttons to press mid-run." }
+      - { title: Dark or daylight, text: "Black on white for bright sun, white on black for the rest, and colours that stay apart if you’re colour-blind." }
   colour:
     h2: Colour that means something.
     text: Heart rate, pace, cadence, power, slope and more colour themselves. Move the slider, and choose how loud it should be.
@@ -90,12 +93,12 @@ home:
     eyebrow: Details
     h2: Small things, done properly.
     cards:
-      - { hue: "#7cc4ff", icon: "M4 7h16M4 12h10M4 17h6", title: Nothing ever touches, text: "Text, icons and rings keep their distance in every layout. When a number gets long, the word or gauge makes way." }
-      - { hue: "#2f86ff", icon: "M3 12h4l3-8 4 16 3-8h4", title: Steady pace, text: "Average pace, heart rate and cadence over as many seconds as you like, so the numbers stop jumping about." }
-      - { hue: "#ff3b3b", icon: "M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z", title: Your own zones, text: "Heart rate colours use the zones already on your watch. Change any limit if you’d rather." }
-      - { hue: "#2fd665", icon: "M5 21V4M5 4h13l-3 4 3 4H5", title: Laps that line up, text: "Press lap at a marker and Runner Pro can move the distance to the nearest km or mile." }
-      - { hue: "#ffdd33", icon: "M4 12h16M4 8v8M20 8v8M9 10v4M15 10v4", title: Finish times, text: "See when you’d finish 5K, 10K, a half and more at the pace you’re running." }
-      - { hue: "#c77dff", icon: "M8 6 3 12l5 6M16 6l5 6-5 6", title: Codes that keep working, text: "A setup code opens in every version of Runner Pro, older or newer, so you can save and share them." }
+      - { title: Nothing ever touches, text: "Text, icons and rings keep their distance in every layout. When a number gets long, the word or gauge makes way." }
+      - { title: Steady pace, text: "Average pace, heart rate and cadence over as many seconds as you like, so the numbers stop jumping about." }
+      - { title: Your own zones, text: "Heart rate colours use the zones already on your watch. Change any limit if you’d rather." }
+      - { title: Laps that line up, text: "Press lap at a marker and Runner Pro can move the distance to the nearest km or mile." }
+      - { title: Finish times, text: "See when you’d finish 5K, 10K, a half and more at the pace you’re running." }
+      - { title: Codes that keep working, text: "A setup code opens in every version of Runner Pro, older or newer, so you can save and share them." }
   faq:
     eyebrow: Questions
     h2: Good to know.

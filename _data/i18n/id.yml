@@ -1,0 +1,618 @@
+# Bahasa Indonesia, from en.yml: see Languages in the README
+common:
+  app: Runner Pro
+  skip: Langsung ke isi
+  menu_label: Utama
+  menu_open: Menu
+  brand: Runner
+  brand_pro: Pro
+  nav:
+    more: Fitur
+    fields: Bidang
+    layouts: Tata letak
+    help: Bantuan
+    setup: Desain layarmu
+    setup_short: Desain
+    language: Bahasa
+  coming: Segera hadir di Connect IQ Store
+  sharing_picture: Jam Garmin yang menampilkan pace, jarak, waktu, detak jantung, dan kadensi, di samping tulisan “Your run. Your screens.”
+  footer_label: Footer
+  languages_label: Bahasa
+  footer_by: oleh
+  footer_walker: Walker Pro, untuk pejalan kaki
+  footer_garmin: Runner Pro tidak dibuat atau didukung oleh Garmin. Garmin, Connect IQ, fēnix, Forerunner, epix, Venu, dan Body Battery adalah merek dagang Garmin Ltd. atau anak perusahaannya.
+home:
+  title: "Runner Pro: bidang data jam Garmin untuk pelari"
+  description: Satu bidang data Garmin untuk layar lari apa pun. 94 bidang, 16 tata letak, grafik langsung, cincin, dan zona warna. Desain di browser, salin ke jam.
+  eyebrow: Bidang data Garmin · Untuk semua jenis lari
+  h1: Larimu.
+  h1_glow: Layarmu.
+  intro: Runner Pro mengubah satu bidang data Garmin jadi layar lari apa pun yang bisa kamu bayangkan. Angka besar dan jelas yang berganti warna sendiri, grafik yang tumbuh selagi kamu berlari, dan hingga enam layar yang berganti sendiri.
+  start: Desain layarmu
+  picture: Pelari dengan lampu kepala di punggungan bukit saat fajar, dengan perbukitan biru berkabut di kejauhan
+  facts:
+    fields: bidang
+    layouts: tata letak
+    screens: layar dalam satu
+    watches: jam Garmin
+  pitch:
+    eyebrow: Tanpa ribet di menu jam
+    h2: Desain layarmu di browser.
+    text: Layar pengaturan Garmin tidak dibuat untuk ini. Di sini, cukup ketuk angka yang mau diubah dan hasilnya langsung terlihat di gambar jam tanganmu sendiri.
+    cta: Buka editor
+  steps:
+    - title: Mulai dari templat
+      text: Pilih jenis larinya, lalu yang paling cocok dengan gayamu.
+    - title: Ketuk angka untuk mengubahnya
+      text: Bidang apa saja, di posisi mana saja, hingga enam layar.
+    - title: Tempel kodemu di ponsel
+      text: Seluruh desainmu jadi satu teks pendek. Runner Pro membacanya, dan layarnya muncul di jammu.
+  templates:
+    eyebrow: Templat
+    h2: Hari ini lari apa?
+    text: "{templates} desain siap pakai, dari dua angka raksasa sampai tampilkan semuanya. Pakai apa adanya, atau buka dan ubah sesukamu."
+  more:
+    eyebrow: Lebih dari sekadar angka
+    h2: Tahu kondisi larimu tanpa membaca apa pun.
+    text: Cincin, bilah, dan warna bisa kamu tangkap cukup dari sudut mata.
+    cards:
+      - title: Cincin di tepi layar
+        text: Zona detak jantung, pace, kadensi, jarak, atau tahap latihan di sekeliling tepi. Atau bagi dua, satu di tiap sisi.
+      - title: Kotak penuh yang menyala
+        text: Kotak di balik angka berubah sesuai warna zonamu, jadi cukup lirik sekilas.
+      - title: Layar yang berganti sendiri
+        text: Berdasarkan timer, di akhir lap, atau saat jalan mulai menanjak. Tak perlu pencet tombol di tengah lari.
+      - title: Gelap atau terang
+        text: Hitam di atas putih untuk terik matahari, putih di atas hitam untuk selebihnya, plus warna yang tetap bisa dibedakan jika kamu buta warna.
+  colour:
+    h2: Warna yang punya arti.
+    text: Detak jantung, pace, kadensi, daya, kemiringan, dan lainnya berwarna otomatis. Geser penggesernya, dan atur seberapa mencolok warnanya.
+    label: Detak jantung
+    ways:
+      gauge: Pengukur kecil
+      number: Angka berwarna
+      box: Kotak penuh
+      "off": Tanpa warna
+  graphs:
+    eyebrow: Grafik
+    h2: Enam grafik, digambar selagi kamu berlari.
+    text: Semuanya mulai dari garis start dan tumbuh seiring larimu, diwarnai sesuai usahamu.
+    names:
+      GRAPH_ELEVATION: Elevasi
+      GRAPH_HEART: Detak jantung
+      GRAPH_SPLITS: Split
+      GRAPH_PACE: Pace
+      GRAPH_CADENCE: Kadensi
+      GRAPH_ZONES: Waktu di zona
+    each:
+      GRAPH_ELEVATION: Tanjakan yang sudah dilewati, diwarnai sesuai kecuramannya
+      GRAPH_HEART: Detak jantungmu, diwarnai sesuai zona
+      GRAPH_SPLITS: Satu batang untuk tiap km atau mil, makin tinggi makin cepat
+      GRAPH_PACE: Pace per penggalan pendek, untuk interval dan sentakan
+      GRAPH_CADENCE: Tiap pembacaan jadi satu titik, dengan warna kadensi Garmin
+      GRAPH_ZONES: Menit di tiap zona detak jantung
+  scrub:
+    eyebrow: Coba sendiri
+    h2: Geser sepanjang satu sesi lari.
+    text: Ini lari rekaan, dihitung seperti cara jammu menghitungnya. Grafik tumbuh, cincin terisi, dan angka berganti warna saat memang penting.
+    label: Momen dalam lari
+    value: "{distance} dalam {time}"
+  fields:
+    eyebrow: Bidang
+    h2: Semua angka yang diinginkan pelari.
+    text: Masing-masing punya ikon sendiri, dan bisa ditaruh di posisi mana saja.
+  layouts:
+    eyebrow: Tata letak
+    h2: Dari dua angka raksasa sampai sembilan.
+    text: Ukurannya dihitung dalam milimeter untuk jammu sendiri, jadi angkanya sebesar mungkin. Ketuk salah satu untuk mulai dari situ.
+  details:
+    eyebrow: Detail
+    h2: Hal kecil, digarap dengan benar.
+    cards:
+      - title: Tak ada yang saling menempel
+        text: Teks, ikon, dan cincin selalu berjarak di setiap tata letak. Saat angkanya memanjang, kata atau pengukur memberi ruang.
+      - title: Pace yang stabil
+        text: Rata-ratakan pace, detak jantung, dan kadensi dalam sebanyak detik yang kamu mau, supaya angkanya tidak loncat-loncat.
+      - title: Zonamu sendiri
+        text: Warna detak jantung memakai zona yang sudah ada di jammu. Kalau mau, ubah batas mana pun.
+      - title: Lap yang pas
+        text: Tekan lap di penanda, dan Runner Pro bisa menggeser jarak ke km atau mil terdekat.
+      - title: Waktu finis
+        text: Lihat kapan kamu akan finis 5K, 10K, half marathon, dan lainnya dengan pace-mu sekarang.
+      - title: Kode yang tetap berfungsi
+        text: Kode pengaturan bisa dibuka di semua versi Runner Pro, lama maupun baru, jadi bisa kamu simpan dan bagikan.
+  faq:
+    eyebrow: Pertanyaan
+    h2: Perlu kamu tahu.
+    items:
+      - q: Sudah bisa dipakai sekarang?
+        a: Editornya sudah bisa. Runner Pro sendiri segera hadir di Connect IQ Store. Kode yang kamu buat sekarang akan berfungsi begitu aplikasinya tersedia.
+      - q: Bagaimana satu bidang data bisa menampilkan satu layar penuh?
+        a: Kamu menambahkan layar dengan tata letak satu bidang dari Garmin, lalu memasukkan Runner Pro ke situ. Semuanya digambar di dalam ruang itu.
+      - q: Kilometer atau mil?
+        a: Dua-duanya bisa. Runner Pro mengikuti satuan di jammu, atau kamu pilih sendiri.
+      - q: Perlu akun?
+        a: Tidak, dan tidak ada iklan. Desainmu hanya tersimpan di browser dan di kode yang kamu salin.
+  watches_q: Bisa dipakai di jam apa saja?
+  watches_a: 86 jam Garmin, dari fēnix 6 Pro dan Forerunner 255 sampai model terbaru.
+  end:
+    h2: Siapkan versimu sebelum rilis.
+    text: Editornya sudah bisa dipakai. Susun layarmu sekarang dan simpan kodenya.
+help:
+  title: "Bantuan Runner Pro: data lari Garmin untuk pelari"
+  description: Cara menambahkan bidang data Runner Pro ke lari di jam Garmin, menempelkan kode pengaturan, berganti layar, serta jawaban atas pertanyaan umum.
+  h1: Bantuan
+  intro: Cara memasang Runner Pro di jammu dan membuat tampilannya sesuai keinginanmu.
+  coming: Runner Pro segera hadir di Connect IQ Store. Kamu sudah bisa mendesain layarmu sekarang, dan langkah di bawah ini untuk dipakai begitu aplikasinya tersedia.
+  code_h2: Pasang desainmu di jam
+  code_steps:
+    - Desain layarmu, lalu tekan “Salin kode”.
+    - Di ponsel, buka aplikasi Connect IQ Store dan pilih Perangkat Saya, lalu Runner Pro, lalu Pengaturan.
+    - Tempel kodenya di kotak “Setup code” menggantikan yang lama, lalu simpan.
+    - Layar barumu muncul saat kamu membuka aktivitas lari berikutnya. Kalau kamu mendesain di komputer, pakai “Kirim ke ponsel” untuk membuka halaman yang sama di sana.
+  add_h2: Tambahkan ke aktivitas lari
+  add_steps:
+    - Di jam, buka pengaturan aktivitas Lari dan pilih Layar Data.
+    - Tambahkan layar baru, atau ubah yang ada, lalu pilih tata letak satu bidang.
+    - Untuk bidang itu, pilih Connect IQ, lalu Runner Pro.
+    - Tekan start dan lari. Pakai tata letak satu bidang supaya Runner Pro mendapat seluruh layar.
+  add_note: Nama menu-menu ini bisa sedikit berbeda di tiap jam.
+  faq_h2: Pertanyaan
+  faq:
+    - q: Bagaimana cara melihat layar lainnya?
+      a: Layar berganti sendiri, tiap 10 detik kecuali kamu pilih waktu lain. Kamu juga bisa memilih layar yang tampil saat lap selesai atau saat menanjak. Di sebagian jam layar sentuh, sekali ketuk menampilkan layar berikutnya.
+    - q: Apakah kodeku akan tetap berfungsi?
+      a: Ya. Kode bisa dibuka di semua versi Runner Pro dan situs ini, lama maupun baru. Kalau aplikasi lama menemukan sesuatu yang tidak dikenalnya, sisanya tetap ditampilkan dan kamu diberi tahu ada pembaruan.
+    - q: Dari mana zona detak jantungnya?
+      a: Dari jammu. Pratinjau di sini memakai zona rekaan. Kalau kamu menentukan batas sendiri di editor, batas itu yang dipakai.
+    - q: Pace dibandingkan dengan apa?
+      a: Dengan rata-ratamu sejauh ini, atau dengan target pace kalau kamu menentukannya. Daya juga begitu.
+    - q: Kenapa ada bidang yang menampilkan dua strip?
+      a: Jam tidak punya pembacaan untuk itu. Daya butuh jam atau sensor yang mengukurnya, cuaca berasal dari ponselmu, dan bidang rute butuh rute.
+    - q: Kenapa ada kata atau pengukur yang hilang?
+      a: Angka diutamakan. Kalau layar terlalu penuh, Runner Pro menghilangkan pengukur kecil, lalu mengganti kata dengan ikon, supaya angkanya tetap terbaca.
+    - q: Jamku berlayar kotak. Apakah bisa?
+      a: Bisa, di Venu Sq 2 dan Venu X1. Pratinjau di sini hanya menggambar jam bulat, dan di jammu cincinnya menjadi pita di bagian atas.
+    - q: Apa yang kamu tahu tentang aku?
+      a: Tidak ada. Editornya berjalan di browsermu dan desainmu hanya disimpan di sana.
+setup:
+  title: Desain layar lari Garmin untuk pelari | Runner Pro
+  app_name: Editor Runner Pro
+  description: Desain layar data lari untuk jam Garmin, gratis di browser. Mulai dari templat, ketuk jam untuk mengubahnya, lalu salin kode pengaturanmu.
+  h1: Desain layarmu
+  intro: Ketuk angka mana pun di jam untuk mengubahnya. Kalau sudah pas, tempel kodemu di pengaturan Runner Pro di ponsel.
+  coming: Aplikasinya segera hadir. Simpan kodemu untuk nanti.
+  noscript: Editor ini memerlukan JavaScript.
+  groups_label: Jenis lari
+  templates_label: Templat
+  screens_label: Layarmu
+  panel_label: Pengaturan
+  groups:
+    everyday: Harian
+    easy: Lari santai
+    long: Lari jauh
+    progression: Progresif
+    tempo: Tempo
+    intervals: Interval
+    hills: Bukit dan trail
+    treadmill: Treadmill
+    form: Teknik dan daya
+  templates:
+    everyday: Harian
+    everyday-simple: Simpel saja
+    everyday-seven: Tujuh sekilas
+    everyday-sun: Terik matahari
+    everyday-weather: Pantau cuaca
+    everyday-everything: Tampilkan semua
+    easy-simple: Simpel saja
+    easy-zone: Jaga zona
+    easy-time: Waktu saja
+    long-simple: Simpel saja
+    long-pace: Fokus pace
+    long-heart: Fokus jantung
+    long-finish: Kapan finisnya?
+    long-dark: Pulang sebelum gelap
+    long-everything: Tampilkan semua
+    progression-simple: Simpel saja
+    progression-splits: Makin cepat
+    tempo-hold: Tahan pace
+    tempo-power: Pace dan daya
+    tempo-rings: Cincin jantung dan pace
+    intervals-workout: Ikuti latihan
+    intervals-simple: Simpel saja
+    intervals-track: Lap di lintasan
+    intervals-walk: Lari dan jalan
+    hills-climb: Layar tanjakan
+    hills-route: Ikuti rute
+    hills-everything: Tampilkan semua
+    treadmill-simple: Simpel saja
+    treadmill-pass: Usir bosan
+    form-cadence: Kadensi
+    form-power: Lari pakai daya
+  runs:
+    easy: Lari santai
+    steady: Lari stabil
+    fast: Lari cepat
+    treadmill: Treadmill
+    hills: Lari berbukit
+  steps:
+    template: Mulai dari templat
+    watch: Jam tanganmu
+    layout: Tata letak
+    fields: Bidang
+    look: Gaya
+    look_sub: Bawaan untuk semua bidang
+    ring: Cincin dan bilah
+    ring_sub: Lihat kondisi larimu dalam sekilas
+    change: Beberapa layar
+    change_sub: Kapan berganti, dan urutannya
+    fine: Sempurnakan
+    fine_sub: Satuan, penghalusan, latar putih
+  device_note: Lebar layarnya {mm} mm.
+  places:
+    top: Atas
+    bottom: Bawah
+    middle: Tengah
+    row: Baris {number}
+    graph: Grafik
+    left: kiri
+    centre: tengah
+    right: kanan
+    both: "{down}, {across}"
+  one_screen: Satu layar
+  own_short: Punya gaya sendiri
+  field_of: "{number} dari {count} · {where}"
+  tab_field: Bidang
+  tab_style: Gaya
+  popular: Populer
+  previous: Bidang sebelumnya
+  next: Bidang berikutnya
+  use_code: Pakai kode ini
+  default_is: Bawaannya {value}.
+  screen: Layar {number}
+  screens:
+    other: "{count} layar"
+  add_screen: Tambah layar
+  play: Putar
+  stop: Stop
+  shake: Guncang
+  still: Diamkan
+  actual: Ukuran asli
+  enlarged: Ukuran besar
+  undo: Urungkan
+  size_help: Tempelkan jammu ke layar dan geser sampai kedua tampilannya sama besar. Lebar yang ini {mm} mm.
+  sample: Contoh lari
+  read: Tinggi angka utama terkecil di jam ini {mm} mm, {verdict}.
+  verdicts:
+    any: mudah dibaca di pace berapa pun
+    most: cukup untuk kebanyakan sesi lari
+    easy: lebih cocok untuk lari santai
+    hard: sulit dibaca sambil bergerak
+  dropped: Sebagian kata atau pengukur disembunyikan agar angkanya tetap besar.
+  change_place: Ubah {name}
+  change_own: Ubah {name}, yang punya gaya sendiri
+  graph_shows: Grafik ini menampilkan
+  numbers_only: Angka saja
+  with_graph: Dengan grafik
+  graph_hint: Elevasi, detak jantung, pace, split, kadensi, atau waktu di zona.
+  defaults_all:
+    other: Pilihanmu di sini dipakai semua bidang di semua layar (total {count}). Untuk membedakan satu bidang, ketuk bidang itu di jam.
+  own_fields:
+    other: "{count} bidang punya gaya sendiri dan tidak akan berubah"
+  on_screen: "{name}, layar {number}"
+  match:
+    other: Kembalikan semuanya ke bawaan
+  looks:
+    colour: Warna
+    words: Kata
+    bold: Tegas
+    icons: Ikon
+    daylight: Terang
+    plain: Polos
+  look_notes:
+    colour: Ikon, kata, dan pengukur
+    words: Tanpa ikon
+    bold: Seluruh kotak berubah warna
+    icons: Angka lebih besar
+    daylight: Gelap di atas putih
+    plain: Garis putih, tanpa warna
+  beside_each: Di samping tiap angka
+  shows:
+    both: Keduanya
+    icon: Ikon
+    word: Kata
+    none: Kosong
+  shows_default:
+    both: ikon dan kata
+    icon: ikon
+    word: kata
+    none: kosong
+  auto_as: Warna otomatis tampil sebagai
+  autos:
+    gauge: Pengukur
+    number: Angka
+    box: Kotak penuh
+    "off": Mati
+  autos_default:
+    gauge: pengukur
+    number: angka
+    box: kotak penuh
+    "off": mati
+  lines_h: Garis antarbagian
+  lines:
+    none: Tanpa
+    grey: Abu-abu
+    white: Putih
+    blue: Biru
+  lines_light:
+    none: Tanpa
+    grey: Abu-abu
+    white: Hitam
+    blue: Biru
+  lines_hint: Garis tidak digambar di tempat yang berimpit dengan kotak berwarna.
+  fine_tune: Sempurnakan
+  width_h: Tebal garis
+  widths:
+    thin: Tipis
+    medium: Sedang
+    thick: Tebal
+  light: Latar putih
+  light_note: Untuk terik matahari
+  icon_colours: Ikon berwarna
+  icon_colours_note: Matikan agar ikon satu warna
+  show_units: Tampilkan satuan
+  show_units_note: km, m, dan W setelah angka
+  safe: Warna ramah buta warna
+  safe_note: Merah dan hijau diganti warna yang mudah dibedakan
+  units_h: Satuan jarak dan pace
+  units:
+    watch: Ikuti jam
+    km: Kilometer
+    miles: Mil
+  smoothing_h: Penghalusan
+  smooth:
+    pace: Pace
+    heart: Detak jantung
+    cadence: Kadensi
+  smooth_none: Mati
+  smooth_seconds: "{count} detik"
+  correct: Tombol lap mengoreksi jarak
+  correct_note: Menggeser jarak ke km atau mil terdekat saat kamu menekan lap di penanda
+  ring_h: Cincin di tepi
+  ring_kinds:
+    none: Tanpa
+    one: Satu cincin
+    two: Dua paruh
+  ring_shows: Cincin menampilkan
+  ring_left: Paruh kiri menampilkan
+  ring_right: Paruh kanan menampilkan
+  thick: Cincin tebal
+  thick_note: Lebih mudah dilihat, makan sedikit tempat
+  thick_no: Tetap tipis pada delapan atau sembilan bidang, agar semuanya muat
+  bar_h: Bilah di tengah layar
+  goals_h: Target
+  goal_distance: Jarak, km
+  goal_time: Waktu, menit
+  goal_pace: Target pace per km atau mil, sesuai yang dipakai jammu
+  goal_pace_empty: Rata-ratamu
+  goal_power: Target daya dalam watt
+  every_h: Ganti ke layar berikutnya tiap
+  never: Tidak pernah
+  seconds: "{count} dtk"
+  tap: Ketuk untuk ganti
+  tap_note: Di layar sentuh yang meneruskan ketukan ke bidang data
+  jump_lap: Lompat saat lap selesai, selama 10 detik
+  jump_climb: Lompat saat menanjak
+  jump_none: Jangan lompat
+  stop_averages: Rata-rata saat berhenti
+  stop_note: Pace, detak jantung, kadensi, dan daya menampilkan rata-rata sampai kamu bergerak lagi
+  earlier: Majukan
+  later: Mundurkan
+  copy_screen: Gandakan
+  remove: Hapus
+  follows: Bidang ini mengikuti bawaan untuk semua bidang.
+  has_own: Bidang ini punya gaya sendiri.
+  reset: Kembalikan ke bawaan
+  change_defaults: Ubah bawaan
+  draw: Grafik
+  find: Cari di {count} bidang
+  find_label: Cari bidang
+  find_none: Tidak ada bidang yang cocok
+  beside_it: Di sampingnya
+  default: Bawaan
+  colour_h: Warna
+  automatic: Otomatis
+  more_colours: Warna lainnya
+  colour_name: Warna {number}
+  colour_as: Tampilkan warna sebagai
+  graph_colour: Warna
+  colour_limits: Atur batas warna
+  colour_from: "{colour} mulai"
+  limits_note: Berlaku untuk semua bidang dengan aturan warna ini.
+  limits_reset: Kembalikan batasnya
+  colours:
+    white: Putih
+    grey: Abu-abu
+    blue: Biru
+    green: Hijau
+    yellow: Kuning
+    orange: Oranye
+    red: Merah
+    deepred: Merah tua
+    purple: Ungu
+  rules:
+    heart: Detak per menit. Sebelum kamu mengubahnya, jam memakai zona detak jantungmu sendiri.
+    cadence: Langkah per menit, sesuai rentang kadensi yang dipublikasikan Garmin.
+    pace: Detik lebih lambat (+) atau lebih cepat (−) dari target pace-mu, atau dari rata-ratamu kalau belum ada target.
+    power: Persen di atas (+) atau di bawah (−) target daya, atau rata-ratamu kalau belum ada target.
+    slope: Persen, mendekati warna tanjakan Garmin.
+    effect: Skala Garmin dari 0 sampai 5.
+    body: Dari 100.
+    charge: Persen.
+    warmth: Derajat Celsius.
+    rain: Persen.
+    daylight: Menit sampai matahari terbenam.
+  code_h: Kode pengaturanmu
+  code_length: "{count} dari {most} karakter"
+  copy: Salin kode
+  copied: Tersalin
+  copy_failed: Gagal menyalin. Pilih kodenya lalu salin.
+  phone: Kirim ke ponsel
+  phone_h: Membuatnya di komputer?
+  phone_text: Arahkan kamera ponselmu ke sini. Desain yang sama terbuka di sana, siap disalin.
+  copy_link: Salin tautan
+  open_h: Buka kode pengaturan
+  open_text: Tempel kode atau tautan untuk melanjutkan dari situ. Ini bisa diurungkan.
+  open_label: Kode pengaturan atau tautan
+  open_do: Buka
+  open_bad: Itu bukan kode pengaturan yang utuh. Salin lagi, mulai dari RP sampai akhir.
+  open_newer: Kode ini dibuat oleh versi halaman yang lebih baru, dan sebagian isinya tidak bisa ditampilkan di sini. Muat ulang halaman untuk mendapat versi terbaru.
+  open_done: Desain dibuka.
+  close: Tutup
+  how_help: Semua langkahnya, dengan bantuan
+names:
+  groups:
+    Time and laps: Waktu dan lap
+    Distance: Jarak
+    Pace and speed: Pace dan kecepatan
+    Goals and finish times: Target dan waktu finis
+    Heart rate: Detak jantung
+    Cadence and stride: Kadensi dan langkah
+    Power: Daya
+    Effort: Usaha
+    Hills: Tanjakan
+    Navigation: Navigasi
+    Weather: Cuaca
+    Workout: Latihan
+    Watch: Jam tangan
+  fields:
+    CLOCK: Jam sekarang
+    TIMER: Timer
+    ELAPSED: Waktu berlalu (termasuk jeda)
+    MOVING_TIME: Waktu bergerak
+    STOPPED_TIME: Waktu berhenti
+    LAP_COUNT: Nomor lap
+    LAP_TIME: Waktu lap
+    LAST_LAP_TIME: Waktu lap terakhir
+    DISTANCE: Jarak
+    LAP_DISTANCE: Jarak lap
+    LAST_LAP_DISTANCE: Jarak lap terakhir
+    PACE: Pace
+    AVG_PACE: Pace rata-rata
+    LAP_PACE: Pace lap
+    LAST_LAP_PACE: Pace lap terakhir
+    ROLLING_PACE: Pace km atau mil terakhir
+    MOVING_PACE: Pace rata-rata saat bergerak
+    BEST_PACE: Pace terbaik
+    GRADE_PACE: Pace disesuaikan kemiringan
+    LAP_GRADE_PACE: Pace lap disesuaikan kemiringan
+    SPEED: Kecepatan
+    AVG_SPEED: Kecepatan rata-rata
+    LAP_SPEED: Kecepatan lap
+    MAX_SPEED: Kecepatan maks
+    TO_GO: Sisa jarak ke target jarak
+    AHEAD_TIME: Unggul atau tertinggal waktu dari target pace
+    AHEAD_DISTANCE: Unggul atau tertinggal jarak dari target pace
+    FINISH_5K: Waktu 5K
+    FINISH_5M: Waktu 5 mil
+    FINISH_10K: Waktu 10K
+    FINISH_15K: Waktu 15K
+    FINISH_10M: Waktu 10 mil
+    FINISH_HALF: Waktu half marathon
+    FINISH_30K: Waktu 30K
+    FINISH_MARATHON: Waktu marathon
+    FINISH_50K: Waktu 50K
+    FINISH_50M: Waktu 50 mil
+    FINISH_100K: Waktu 100K
+    HEART_RATE: Detak jantung
+    HR_ZONE: Zona detak jantung (4.3 berarti sepertiga jalan di zona 4)
+    HR_PERCENT_MAX: Detak jantung, % dari maksimum
+    HR_PERCENT_RESERVE: Detak jantung, % dari cadangan
+    AVG_HR: Detak jantung rata-rata
+    MAX_HR: Detak jantung maks
+    LAP_HR: Detak jantung rata-rata lap
+    LAST_LAP_HR: Detak jantung rata-rata lap terakhir
+    TIME_IN_ZONE: Waktu di zona detak jantung ini
+    BEATS_PER_UNIT: Detak jantung per km atau mil
+    CADENCE: Kadensi
+    AVG_CADENCE: Kadensi rata-rata
+    LAP_CADENCE: Kadensi rata-rata lap
+    MAX_CADENCE: Kadensi maks
+    STRIDE: Panjang langkah
+    POWER: Daya
+    POWER_3S: Daya, rata-rata 3 detik
+    POWER_10S: Daya, rata-rata 10 detik
+    POWER_30S: Daya, rata-rata 30 detik
+    AVG_POWER: Daya rata-rata
+    LAP_POWER: Daya rata-rata lap
+    LAST_LAP_POWER: Daya rata-rata lap terakhir
+    MAX_POWER: Daya maks
+    POWER_PER_KG: Daya per kg berat badanmu
+    CALORIES: Kalori
+    CALORIES_PER_HOUR: Kalori per jam
+    TRAINING_EFFECT: Training Effect aerobik
+    BODY_BATTERY: Body Battery
+    RESPIRATION: Napas per menit
+    ELEVATION: Elevasi
+    ASCENT: Total naik
+    DESCENT: Total turun
+    LAP_ASCENT: Naik per lap
+    LAP_DESCENT: Turun per lap
+    GRADE: Kemiringan (%)
+    VERTICAL_SPEED: Kecepatan mendaki, per jam
+    MAX_ELEVATION: Titik tertinggi
+    DIST_TO_DEST: Jarak ke akhir rute
+    DIST_TO_NEXT: Jarak ke titik rute berikutnya
+    TIME_TO_DEST: Waktu ke akhir rute
+    ETA_DEST: Perkiraan jam tiba di akhir rute
+    OFF_COURSE: Jarak keluar rute
+    HEADING: Arah
+    DIST_FROM_START: Jarak kembali ke start, garis lurus
+    DIR_TO_START: Arah ke start
+    WEATHER_TEMP: Suhu (dari ponsel)
+    CONDITIONS: Cuaca (dari ponsel)
+    WIND: Kecepatan dan arah angin (dari ponsel)
+    RAIN_CHANCE: Peluang hujan (dari ponsel)
+    RAIN_AHEAD: Jam sampai kemungkinan hujan (dari ponsel)
+    SUN_NEXT: Matahari terbit atau terbenam berikutnya
+    DAYLIGHT_LEFT: Sisa siang
+    WORKOUT_STEP: Tahap latihan dan ulangan
+    STEP_LEFT: Sisa waktu atau jarak di tahap ini
+    BATTERY: Baterai
+    GPS: Sinyal GPS
+  layouts:
+    TWO: Dua
+    THREE: Tiga
+    HERO: Satu besar, dua kecil
+    FOUR: Empat
+    SQUARE: Empat kotak
+    FIVE: Lima
+    FIVE_TOP: Lima, satu di atas
+    SIX: Enam
+    PAIRS: Tiga pasang
+    SEVEN: Tujuh
+    SEVEN_ACROSS: Tujuh, tiga sejajar
+    EIGHT: Delapan
+    NINE: Sembilan
+    THREE_GRAPH: Tiga dan grafik
+    FOUR_GRAPH: Empat dan grafik
+    SIX_GRAPH: Enam dan grafik
+  graphs:
+    GRAPH_ELEVATION: Elevasi, diwarnai sesuai kemiringan
+    GRAPH_HEART: Detak jantung, diwarnai sesuai zona
+    GRAPH_PACE: Pace, satu batang tiap 200 m atau seperdelapan mil
+    GRAPH_SPLITS: Pace, satu batang tiap km atau mil
+    GRAPH_CADENCE: Kadensi
+    GRAPH_ZONES: Waktu di tiap zona detak jantung
+  rings:
+    NOTHING: Kosong
+    HEART: Zona detak jantung
+    CADENCE: Kadensi
+    PACE: Pace vs target
+    SLOPE: Kemiringan
+    DISTANCE: Target jarak
+    TIME: Target waktu
+    LAP: Km atau mil ini
+    STEP: Tahap latihan
+    ZONES: Waktu di tiap zona detak jantung
+    CHARGE: Baterai jam

@@ -12,3 +12,14 @@ if (!matchMedia('(prefers-reduced-motion:reduce)').matches) {
   const below = [...document.querySelectorAll('[data-reveal]')].filter(e => e.getBoundingClientRect().top > innerHeight);
   for (const e of below) { e.classList.add('reveal'); seen.observe(e); }
 }
+
+// A language picked here is kept, and what follows the address goes along
+const keep = e => { try { localStorage.setItem('lang', e.dataset.language); } catch { /* storage is off: this page changes all the same */ } };
+for (const languages of document.querySelectorAll('[data-languages]')) languages.addEventListener('change', () => {
+  const [chosen] = languages.selectedOptions;
+  keep(chosen);
+  location.assign(chosen.value + location.search + location.hash);
+});
+for (const type of ['click', 'auxclick']) document.querySelector('.languages').addEventListener(type, event => { const link = event.target.closest('a'); if (link) keep(link); });
+// Coming back with the back button, the menu says what this page is in
+addEventListener('pageshow', () => { for (const option of document.querySelectorAll('[data-languages] option[selected]')) option.selected = true; });

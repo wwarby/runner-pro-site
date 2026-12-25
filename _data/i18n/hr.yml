@@ -1,0 +1,626 @@
+# Hrvatski, from en.yml: see Languages in the README
+common:
+  app: Runner Pro
+  skip: Preskoči na sadržaj
+  menu_label: Glavni
+  menu_open: Izbornik
+  brand: Runner
+  brand_pro: Pro
+  nav:
+    more: Značajke
+    fields: Polja
+    layouts: Rasporedi
+    help: Pomoć
+    setup: Uredi svoje zaslone
+    setup_short: Uredi
+    language: Jezik
+  coming: Uskoro u trgovini Connect IQ Store
+  sharing_picture: Garmin sat koji prikazuje tempo, udaljenost, vrijeme, puls i kadencu, uz riječi „Your run. Your screens.”
+  footer_label: Podnožje
+  languages_label: Jezici
+  footer_by: "autor:"
+  footer_walker: Walker Pro, za šetače
+  footer_garmin: Garmin nije izradio Runner Pro niti ga preporučuje. Garmin, Connect IQ, fēnix, Forerunner, epix, Venu i Body Battery zaštitni su znakovi tvrtke Garmin Ltd. ili njezinih podružnica.
+home:
+  title: "Runner Pro: podatkovno polje za trkače na Garmin satu"
+  description: Jedno Garmin polje, bilo koji zaslon za trčanje. 94 polja, 16 rasporeda, živi grafovi, prstenovi i zone u boji. Uredi ih u pregledniku i prebaci na sat.
+  eyebrow: Garmin podatkovno polje · Za svako trčanje
+  h1: Tvoje trčanje.
+  h1_glow: Tvoji zasloni.
+  intro: Runner Pro pretvara jedno Garmin podatkovno polje u bilo koji zaslon za trčanje koji možeš zamisliti. Veliki, jasni brojevi koji sami mijenjaju boju, grafovi koji rastu dok trčiš i do šest zaslona koji se sami izmjenjuju.
+  start: Uredi svoje zaslone
+  picture: Trkač s čeonom svjetiljkom na grebenu u praskozorje, a iza njega plavičasta brda u izmaglici
+  facts:
+    fields: polja
+    layouts: rasporeda
+    screens: zaslona u jednom
+    watches: Garmin satova
+  pitch:
+    eyebrow: Bez petljanja po izbornicima sata
+    h2: Uredi zaslone u pregledniku.
+    text: Garminovi izbornici s postavkama nisu napravljeni za ovo. Ovdje dodirneš broj koji želiš promijeniti i odmah ga vidiš na crtežu vlastitog sata.
+    cta: Otvori uređivač
+  steps:
+    - title: Kreni od predloška
+      text: Odaberi vrstu trčanja, a zatim predložak koji ti najbolje odgovara.
+    - title: Dodirni broj i promijeni ga
+      text: Bilo koje polje, na bilo kojem mjestu, na čak šest zaslona.
+    - title: Zalijepi kôd na mobitelu
+      text: Cijeli dizajn stane u jedan kratak tekst. Runner Pro ga pročita i zasloni su na tvom satu.
+  templates:
+    eyebrow: Predlošci
+    h2: Kakvo te trčanje danas čeka?
+    text: "Gotovih predložaka: {templates}, od dva ogromna broja do „daj mi sve”. Koristi ih takve kakvi jesu ili otvori bilo koji i promijeni što god želiš."
+  more:
+    eyebrow: Više od brojeva
+    h2: Vidi kako ti ide, a da ništa ne čitaš.
+    text: Prstenovi, trake i boje sve ti kažu dok ih gledaš tek krajičkom oka.
+    cards:
+      - title: Prstenovi uz rub
+        text: Zone pulsa, tempo, kadenca, udaljenost ili koraci treninga uz rub zaslona. Ili ga podijeli na dva dijela, po jedan sa svake strane.
+      - title: Cijela polja koja zasvijetle
+        text: Pozadina iza broja poprimi boju tvoje zone, pa je dovoljno samo baciti oko.
+      - title: Zasloni koji se sami mijenjaju
+        text: Po vremenu, na kraju kruga ili kad cesta krene uzbrdo. Bez pritiskanja tipki usred trčanja.
+      - title: Tamno ili svijetlo
+        text: Crno na bijelom za jako sunce, bijelo na crnom za sve ostalo i boje koje se lako razlikuju i uz daltonizam.
+  colour:
+    h2: Boja koja nešto znači.
+    text: Puls, tempo, kadenca, snaga, nagib i drugi podaci sami mijenjaju boju. Pomakni klizač i odaberi koliko boja treba biti upadljiva.
+    label: Puls
+    ways:
+      gauge: Mali mjerač
+      number: Obojen broj
+      box: Cijelo polje
+      "off": Bez boje
+  graphs:
+    eyebrow: Grafovi
+    h2: Šest grafova koji nastaju dok trčiš.
+    text: Svaki počinje na startu i raste s tvojim trčanjem, obojen prema naporu.
+    names:
+      GRAPH_ELEVATION: Visina
+      GRAPH_HEART: Puls
+      GRAPH_SPLITS: Prolazna vremena
+      GRAPH_PACE: Tempo
+      GRAPH_CADENCE: Kadenca
+      GRAPH_ZONES: Vrijeme u zonama
+    each:
+      GRAPH_ELEVATION: Dosadašnja brda, obojena prema strmini
+      GRAPH_HEART: Tvoj puls, obojen po zonama
+      GRAPH_SPLITS: Stupac za svaki kilometar ili milju, viši što si brži
+      GRAPH_PACE: Tempo na kratkim dionicama, za intervale i ubrzanja
+      GRAPH_CADENCE: Svako očitanje kao točka, u Garminovim bojama kadence
+      GRAPH_ZONES: Minute u svakoj zoni pulsa
+  scrub:
+    eyebrow: Isprobaj
+    h2: Prođi kroz trčanje povlačenjem.
+    text: Ovo je izmišljeno trčanje, izračunato onako kako bi to napravio tvoj sat. Grafovi rastu, prstenovi se pune, a brojevi mijenjaju boju kad je to važno.
+    label: Trenutak trčanja
+    value: "{distance} za {time}"
+  fields:
+    eyebrow: Polja
+    h2: Svaki broj koji trkač može poželjeti.
+    text: Svako ima svoju ikonu i svako možeš staviti na bilo koje mjesto.
+  layouts:
+    eyebrow: Rasporedi
+    h2: Od dva ogromna broja do devet.
+    text: Veličine se računaju u milimetrima za baš tvoj sat, pa su brojevi najveći mogući. Dodirni raspored i kreni od njega.
+  details:
+    eyebrow: Detalji
+    h2: Sitnice, napravljene kako treba.
+    cards:
+      - title: Ništa se ne dodiruje
+        text: Tekst, ikone i prstenovi drže razmak u svakom rasporedu. Kad broj postane dugačak, natpis ili mjerač mu naprave mjesta.
+      - title: Miran tempo
+        text: Prosjek tempa, pulsa i kadence kroz koliko god sekundi želiš, pa brojevi više ne skaču.
+      - title: Tvoje zone
+        text: Boje pulsa koriste zone koje već imaš na satu. Ako ti je draže, promijeni bilo koju granicu.
+      - title: Krugovi koji se poklapaju
+        text: Pritisni tipku za krug kod oznake i Runner Pro može udaljenost pomaknuti na najbliži kilometar ili milju.
+      - title: Vremena na cilju
+        text: Pogledaj predviđena vremena za 5K, 10K, polumaraton i dulje utrke uz tempo kojim upravo trčiš.
+      - title: Kodovi koji i dalje rade
+        text: Kôd postavki otvara se u svakoj verziji aplikacije Runner Pro, starijoj ili novijoj, pa ga možeš spremiti i podijeliti.
+  faq:
+    eyebrow: Pitanja
+    h2: Dobro je znati.
+    items:
+      - q: Mogu li ga već koristiti?
+        a: Uređivač možeš. Sam Runner Pro uskoro stiže u trgovinu Connect IQ Store. Kodovi koje sada napraviš radit će kad stigne.
+      - q: Kako jedno podatkovno polje prikazuje cijeli zaslon?
+        a: Dodaš zaslon s Garminovim rasporedom s jednim poljem i u njega staviš Runner Pro. On sve crta unutar tog prostora.
+      - q: Kilometri ili milje?
+        a: Oboje. Runner Pro prati jedinice tvog sata, a možeš ih odabrati i ručno.
+      - q: Treba li mi račun?
+        a: Ne, a nema ni oglasa. Tvoji dizajni ostaju u tvom pregledniku i u kodovima koje kopiraš.
+  watches_q: Na kojim satovima radi?
+  watches_a: Na 86 Garmin satova, od modela fēnix 6 Pro i Forerunner 255 do najnovijih.
+  end:
+    h2: Prilagodi ga sebi i prije nego što izađe.
+    text: Uređivač već radi. Složi svoje zaslone i sačuvaj kôd.
+help:
+  title: "Runner Pro pomoć: Garmin podatkovno polje za trkače"
+  description: Kako dodati podatkovno polje Runner Pro trčanju na Garmin satu, zalijepiti kôd postavki i mijenjati zaslone, uz odgovore na česta pitanja.
+  h1: Pomoć
+  intro: Kako staviti Runner Pro na sat i složiti ga baš onako kako želiš.
+  coming: Runner Pro uskoro stiže u trgovinu Connect IQ Store. Zaslone možeš urediti već sada, a koraci u nastavku vrijede kad aplikacija stigne.
+  code_h2: Prebaci svoj dizajn na sat
+  code_steps:
+    - Uredi zaslone i pritisni Kopiraj kôd.
+    - Na mobitelu otvori aplikaciju Connect IQ Store i odaberi Moj uređaj, zatim Runner Pro pa Postavke.
+    - Zalijepi kôd u okvir „Setup code” umjesto starog i spremi.
+    - Novi zasloni čekaju te kad sljedeći put otvoriš trčanje. Ako uređuješ na računalu, opcija Pošalji na mobitel otvorit će istu stranicu na mobitelu.
+  add_h2: Dodaj ga u trčanje
+  add_steps:
+    - Na satu otvori postavke aktivnosti Trčanje i odaberi Podatkovni zasloni.
+    - Dodaj novi zaslon ili uredi postojeći i odaberi raspored s jednim poljem.
+    - Za to polje odaberi Connect IQ, zatim Runner Pro.
+    - Pritisni start i trči. Koristi raspored s jednim poljem kako bi Runner Pro dobio cijeli zaslon.
+  add_note: Nazivi tih izbornika malo se razlikuju od sata do sata.
+  faq_h2: Pitanja
+  faq:
+    - q: Kako vidjeti ostale zaslone?
+      a: Sami se izmjenjuju, svakih 10 sekundi ako ne odabereš drukčije. Možeš odabrati i zaslon koji se prikazuje na kraju kruga ili dok se penješ. Na nekim satovima sa zaslonom na dodir dodir otvara sljedeći.
+    - q: Hoće li moj kôd i dalje raditi?
+      a: Da. Kôd se otvara u svakoj verziji aplikacije Runner Pro i ove stranice, starijoj ili novijoj. Ako starija aplikacija naiđe na nešto što ne poznaje, prikaže sve ostalo i javi ti da postoji ažuriranje.
+    - q: Odakle dolaze zone pulsa?
+      a: S tvog sata. Pregled na ovoj stranici koristi izmišljene zone. Ako u uređivaču postaviš vlastite granice, koriste se one.
+    - q: S čime se uspoređuje tempo?
+      a: S tvojim dosadašnjim prosjekom ili s ciljnim tempom ako ga postaviš. Snaga radi na isti način.
+    - q: Zašto polje prikazuje dvije crtice?
+      a: Sat za njega nema očitanje. Za snagu treba sat ili senzor koji je mjeri, vrijeme dolazi s mobitela, a polja za trasu trebaju trasu.
+    - q: Zašto je nestao natpis ili mjerač?
+      a: Brojevi su na prvom mjestu. Kad je zaslon prepun, Runner Pro makne mali mjerač, a zatim natpis zamijeni ikonom kako bi brojevi ostali čitljivi.
+    - q: Moj sat ima četvrtasti zaslon. Radi li na njemu?
+      a: Da, na modelima Venu Sq 2 i Venu X1. Pregled ovdje crta samo okrugle satove, a na tvom prsten postaje traka uz gornji rub.
+    - q: Što znaš o meni?
+      a: Ništa. Uređivač radi u tvom pregledniku i tvoje se postavke spremaju samo ondje.
+setup:
+  title: Uredi Garmin zaslone za trkače | Runner Pro
+  app_name: Runner Pro uređivač
+  description: Uredi zaslone za trčanje na Garmin satu, besplatno i u pregledniku. Kreni od predloška, dodirni sat da nešto promijeniš pa kopiraj kôd postavki.
+  h1: Uredi svoje zaslone
+  intro: Dodirni bilo koji broj na satu da ga promijeniš. Kad sve izgleda kako treba, zalijepi kôd u postavke aplikacije Runner Pro na mobitelu.
+  coming: Aplikacija uskoro stiže. Sačuvaj kôd za tada.
+  noscript: Uređivaču treba JavaScript.
+  groups_label: Vrsta trčanja
+  templates_label: Predlošci
+  screens_label: Tvoji zasloni
+  panel_label: Postavke
+  groups:
+    everyday: Svaki dan
+    easy: Lagano
+    long: Dugo
+    progression: Progresija
+    tempo: Tempo
+    intervals: Intervali
+    hills: Brda i trail
+    treadmill: Traka
+    form: Tehnika i snaga
+  templates:
+    everyday: Svaki dan
+    everyday-simple: Jednostavno
+    everyday-seven: Sedam na prvi pogled
+    everyday-sun: Jako sunce
+    everyday-weather: Pazi na nebo
+    everyday-everything: Daj mi sve
+    easy-simple: Jednostavno
+    easy-zone: Ostani u zoni
+    easy-time: Samo vrijeme
+    long-simple: Jednostavno
+    long-pace: Fokus na tempo
+    long-heart: Fokus na puls
+    long-finish: Kad ću završiti?
+    long-dark: Kući prije mraka
+    long-everything: Daj mi sve
+    progression-simple: Jednostavno
+    progression-splits: Svaki put brže
+    tempo-hold: Drži tempo
+    tempo-power: Tempo i snaga
+    tempo-rings: Prstenovi pulsa i tempa
+    intervals-workout: Prati trening
+    intervals-simple: Jednostavno
+    intervals-track: Krugovi na stazi
+    intervals-walk: Trči i hodaj
+    hills-climb: Zaslon za uspon
+    hills-route: Prati trasu
+    hills-everything: Daj mi sve
+    treadmill-simple: Jednostavno
+    treadmill-pass: Da brže prođe
+    form-cadence: Kadenca
+    form-power: Trčanje po snazi
+  runs:
+    easy: Lagano
+    steady: Ravnomjerno
+    fast: Brzo
+    treadmill: Traka
+    hills: Brdovito
+  steps:
+    template: Kreni od predloška
+    watch: Tvoj sat
+    layout: Raspored
+    fields: Polja
+    look: Izgled
+    look_sub: Zadane postavke za sva polja
+    ring: Prsten i traka
+    ring_sub: Na prvi pogled vidi kako ti ide
+    change: Više zaslona
+    change_sub: Kada se mijenjaju i kojim redom
+    fine: Fino podešavanje
+    fine_sub: Jedinice, izglađivanje, bijela pozadina
+  device_note: Promjer zaslona je {mm} mm.
+  places:
+    top: Gore
+    bottom: Dolje
+    middle: Sredina
+    row: "{number}. red"
+    graph: Graf
+    left: lijevo
+    centre: u sredini
+    right: desno
+    both: "{down}, {across}"
+  one_screen: Jedan zaslon
+  own_short: Ima vlastiti stil
+  field_of: "{number} od {count} · {where}"
+  tab_field: Polje
+  tab_style: Stil
+  popular: Popularno
+  previous: Prethodno polje
+  next: Sljedeće polje
+  use_code: Koristi ovaj kôd
+  default_is: "Zadano je: {value}."
+  screen: Zaslon {number}
+  screens:
+    other: "{count} zaslona"
+    one: "{count} zaslon"
+    few: "{count} zaslona"
+  add_screen: Dodaj zaslon
+  play: Pokreni
+  stop: Zaustavi
+  shake: Protresi
+  still: Umiri
+  actual: Stvarna veličina
+  enlarged: Uvećano
+  undo: Poništi
+  size_help: Prisloni sat uz ekran i povlači dok se dva zaslona ne poklope. Promjer ovoga je {mm} mm.
+  sample: Probno trčanje
+  read: Najmanji glavni broj na ovom satu visok je {mm} mm, {verdict}.
+  verdicts:
+    any: lako čitljiv pri svakom tempu
+    most: sasvim dobar za većinu trčanja
+    easy: bolji za lagano trčanje
+    hard: teško čitljiv u pokretu
+  dropped: Neki natpisi ili mjerači izostavljeni su kako bi brojevi ostali veliki.
+  change_place: "Promijeni: {name}"
+  change_own: "Promijeni: {name} (ima vlastiti stil)"
+  graph_shows: Ovaj graf prikazuje
+  numbers_only: Samo brojevi
+  with_graph: S grafom
+  graph_hint: Visina, puls, tempo, prolazna vremena, kadenca ili vrijeme u zonama.
+  defaults_all:
+    other: Ono što ovdje odabereš vrijedi za sva polja na svih {count} zaslona. Ako želiš da jedno polje bude drukčije, dodirni ga na satu.
+    one: "Ono što ovdje odabereš vrijedi za sva polja na svakom zaslonu (ukupno: {count}). Ako želiš da jedno polje bude drukčije, dodirni ga na satu."
+    few: Ono što ovdje odabereš vrijedi za sva polja na sva {count} zaslona. Ako želiš da jedno polje bude drukčije, dodirni ga na satu.
+  own_fields:
+    other: "{count} polja ima vlastiti stil i neće se promijeniti"
+    one: "{count} polje ima vlastiti stil i neće se promijeniti"
+    few: "{count} polja imaju vlastiti stil i neće se promijeniti"
+  on_screen: "{name}, zaslon {number}"
+  match:
+    other: Vrati sve na zadano
+    one: Vrati sve na zadano
+    few: Vrati sve na zadano
+  looks:
+    colour: U boji
+    words: Natpisi
+    bold: Upadljivo
+    icons: Ikone
+    daylight: Po danu
+    plain: Obično
+  look_notes:
+    colour: Ikone, natpisi i mjerači
+    words: Bez ikona
+    bold: Cijela polja mijenjaju boju
+    icons: Veći brojevi
+    daylight: Tamno na bijelom
+    plain: Bijele crte, bez boja
+  beside_each: Uz svaki broj
+  shows:
+    both: Oboje
+    icon: Ikona
+    word: Natpis
+    none: Ništa
+  shows_default:
+    both: ikona i natpis
+    icon: ikona
+    word: natpis
+    none: ništa
+  auto_as: Automatska boja prikazuje se kao
+  autos:
+    gauge: Mjerač
+    number: Broj
+    box: Cijelo polje
+    "off": Isključeno
+  autos_default:
+    gauge: mjerač
+    number: broj
+    box: cijelo polje
+    "off": isključeno
+  lines_h: Crte između dijelova
+  lines:
+    none: Bez crta
+    grey: Sive
+    white: Bijele
+    blue: Plave
+  lines_light:
+    none: Bez crta
+    grey: Sive
+    white: Crne
+    blue: Plave
+  lines_hint: Crta se izostavlja ondje gdje bi išla uz obojeno polje.
+  fine_tune: Fino podešavanje
+  width_h: Debljina crta
+  widths:
+    thin: Tanke
+    medium: Srednje
+    thick: Debele
+  light: Bijela pozadina
+  light_note: Za jako sunce
+  icon_colours: Ikone u boji
+  icon_colours_note: Isključi za jednobojne ikone
+  show_units: Prikaži jedinice
+  show_units_note: km, m i W iza broja
+  safe: Boje prilagođene daltonistima
+  safe_note: Umjesto crvene i zelene, boje koje se lako razlikuju
+  units_h: Udaljenost i tempo u
+  units:
+    watch: Kao na satu
+    km: Kilometri
+    miles: Milje
+  smoothing_h: Izglađivanje
+  smooth:
+    pace: Tempo
+    heart: Puls
+    cadence: Kadenca
+  smooth_none: Isključeno
+  smooth_seconds: "{count} s"
+  correct: Tipka za krug ispravlja udaljenost
+  correct_note: Kad pritisneš krug kod oznake, udaljenost skoči na najbliži kilometar ili milju
+  ring_h: Prsten uz rub
+  ring_kinds:
+    none: Bez prstena
+    one: Jedan prsten
+    two: Dvije polovice
+  ring_shows: Prsten prikazuje
+  ring_left: Lijeva polovica prikazuje
+  ring_right: Desna polovica prikazuje
+  thick: Debeli prsten
+  thick_note: Bolje se vidi, zauzima malo mjesta
+  thick_no: S osam ili devet polja ostaje tanak, da za njih bude mjesta
+  bar_h: Traka preko sredine
+  goals_h: Ciljevi
+  goal_distance: Udaljenost, km
+  goal_time: Vrijeme, minute
+  goal_pace: Ciljni tempo po kilometru ili milji, ovisno o tome što koristi tvoj sat
+  goal_pace_empty: Tvoj prosjek
+  goal_power: Ciljna snaga u vatima
+  every_h: Prijeđi na sljedeći zaslon svakih
+  never: Nikad
+  seconds: "{count} s"
+  tap: Mijenjaj dodirom
+  tap_note: Na zaslonima na dodir koji dodire prosljeđuju podatkovnim poljima
+  jump_lap: Skoči na zaslon na kraju kruga, na 10 sekundi
+  jump_climb: Skoči na zaslon dok se penješ
+  jump_none: Bez skoka
+  stop_averages: Prosjeci kad staneš
+  stop_note: Tempo, puls, kadenca i snaga prikazuju prosjek dok opet ne kreneš
+  earlier: Pomakni naprijed
+  later: Pomakni natrag
+  copy_screen: Kopiraj ga
+  remove: Ukloni ga
+  follows: Ovo polje slijedi zadane postavke za sva polja.
+  has_own: Ovo polje ima vlastiti stil.
+  reset: Vrati na zadano
+  change_defaults: Promijeni zadano
+  draw: Graf
+  find: Pretraži sva polja ({count})
+  find_label: Pretraži polja
+  find_none: Nijedno polje ne odgovara pretrazi
+  beside_it: Uz broj
+  default: Zadano
+  colour_h: Boja
+  automatic: Automatski
+  more_colours: Više boja
+  colour_name: Boja {number}
+  colour_as: Prikaži boju kao
+  graph_colour: Boje
+  colour_limits: Prilagodi boje
+  colour_from: "{colour} od"
+  limits_note: Vrijedi za sva polja s ovim pravilom boja.
+  limits_reset: Vrati granice
+  colours:
+    white: Bijela
+    grey: Siva
+    blue: Plava
+    green: Zelena
+    yellow: Žuta
+    orange: Narančasta
+    red: Crvena
+    deepred: Tamnocrvena
+    purple: Ljubičasta
+  rules:
+    heart: Otkucaji u minuti. Dok ovo ne promijeniš, sat koristi tvoje zone pulsa.
+    cadence: Koraci u minuti, u rasponima kadence koje objavljuje Garmin.
+    pace: Sekunde sporije (+) ili brže (−) od ciljnog tempa ili od tvog prosjeka ako cilj nije postavljen.
+    power: Postotak iznad (+) ili ispod (−) ciljne snage ili tvog prosjeka ako cilj nije postavljen.
+    slope: Postotak, blizu Garminovih boja za uspone.
+    effect: Garminova ljestvica od 0 do 5.
+    body: Od 100.
+    charge: Postotak.
+    warmth: Stupnjevi Celzija.
+    rain: Postotak.
+    daylight: Minute do zalaska sunca.
+  code_h: Tvoj kôd postavki
+  code_length: "Znakova: {count} od {most}"
+  copy: Kopiraj kôd
+  copied: Kopirano
+  copy_failed: Kopiranje nije uspjelo. Označi kôd i kopiraj ga.
+  phone: Pošalji na mobitel
+  phone_h: Uređivano na računalu?
+  phone_text: Usmjeri kameru mobitela ovamo. Ondje se otvara isti dizajn, spreman za kopiranje.
+  copy_link: Kopiraj poveznicu
+  open_h: Otvori kôd postavki
+  open_text: Zalijepi kôd ili poveznicu i nastavi od te točke. Ovo možeš poništiti.
+  open_label: Kôd postavki ili poveznica
+  open_do: Otvori
+  open_bad: To nije cijeli kôd postavki. Kopiraj ga ponovno, od RP do kraja.
+  open_newer: Ovaj kôd napravljen je u novijoj verziji ove stranice i dio se ovdje ne može prikazati. Ponovno učitaj stranicu da dobiješ najnoviju verziju.
+  open_done: Zasloni su otvoreni.
+  close: Zatvori
+  how_help: Svi koraci, uz pomoć
+names:
+  groups:
+    Time and laps: Vrijeme i krugovi
+    Distance: Udaljenost
+    Pace and speed: Tempo i brzina
+    Goals and finish times: Ciljevi i predviđanja
+    Heart rate: Puls
+    Cadence and stride: Kadenca i korak
+    Power: Snaga
+    Effort: Napor
+    Hills: Brda
+    Navigation: Navigacija
+    Weather: Prognoza
+    Workout: Trening
+    Watch: Sat
+  fields:
+    CLOCK: Doba dana
+    TIMER: Štoperica
+    ELAPSED: Proteklo vrijeme (s pauzama)
+    MOVING_TIME: Vrijeme kretanja
+    STOPPED_TIME: Vrijeme stajanja
+    LAP_COUNT: Broj kruga
+    LAP_TIME: Vrijeme kruga
+    LAST_LAP_TIME: Vrijeme zadnjeg kruga
+    DISTANCE: Udaljenost
+    LAP_DISTANCE: Udaljenost kruga
+    LAST_LAP_DISTANCE: Udaljenost zadnjeg kruga
+    PACE: Tempo
+    AVG_PACE: Prosječni tempo
+    LAP_PACE: Tempo kruga
+    LAST_LAP_PACE: Tempo zadnjeg kruga
+    ROLLING_PACE: Tempo zadnjeg km ili milje
+    MOVING_PACE: Prosječni tempo u kretanju
+    BEST_PACE: Najbolji tempo
+    GRADE_PACE: Tempo prilagođen nagibu
+    LAP_GRADE_PACE: Tempo kruga prilagođen nagibu
+    SPEED: Brzina
+    AVG_SPEED: Prosječna brzina
+    LAP_SPEED: Brzina kruga
+    MAX_SPEED: Najveća brzina
+    TO_GO: Preostalo do ciljne udaljenosti
+    AHEAD_TIME: Vremenska prednost ili zaostatak za ciljnim tempom
+    AHEAD_DISTANCE: Prednost ili zaostatak u udaljenosti za ciljnim tempom
+    FINISH_5K: Vrijeme na 5K
+    FINISH_5M: Vrijeme na 5 milja
+    FINISH_10K: Vrijeme na 10K
+    FINISH_15K: Vrijeme na 15K
+    FINISH_10M: Vrijeme na 10 milja
+    FINISH_HALF: Vrijeme polumaratona
+    FINISH_30K: Vrijeme na 30K
+    FINISH_MARATHON: Vrijeme maratona
+    FINISH_50K: Vrijeme na 50K
+    FINISH_50M: Vrijeme na 50 milja
+    FINISH_100K: Vrijeme na 100K
+    HEART_RATE: Puls
+    HR_ZONE: Zona pulsa (4.3 je trećina puta kroz zonu 4)
+    HR_PERCENT_MAX: Puls, % maksimuma
+    HR_PERCENT_RESERVE: Puls, % rezerve
+    AVG_HR: Prosječni puls
+    MAX_HR: Najveći puls
+    LAP_HR: Prosječni puls kruga
+    LAST_LAP_HR: Prosječni puls zadnjeg kruga
+    TIME_IN_ZONE: Vrijeme u ovoj zoni pulsa
+    BEATS_PER_UNIT: Otkucaji srca po km ili milji
+    CADENCE: Kadenca
+    AVG_CADENCE: Prosječna kadenca
+    LAP_CADENCE: Prosječna kadenca kruga
+    MAX_CADENCE: Najveća kadenca
+    STRIDE: Duljina koraka
+    POWER: Snaga
+    POWER_3S: Snaga, prosjek 3 sekunde
+    POWER_10S: Snaga, prosjek 10 sekundi
+    POWER_30S: Snaga, prosjek 30 sekundi
+    AVG_POWER: Prosječna snaga
+    LAP_POWER: Prosječna snaga kruga
+    LAST_LAP_POWER: Prosječna snaga zadnjeg kruga
+    MAX_POWER: Najveća snaga
+    POWER_PER_KG: Snaga po kg tvoje težine
+    CALORIES: Kalorije
+    CALORIES_PER_HOUR: Kalorije na sat
+    TRAINING_EFFECT: Aerobni Training Effect
+    BODY_BATTERY: Body Battery
+    RESPIRATION: Udisaji u minuti
+    ELEVATION: Nadmorska visina
+    ASCENT: Ukupni uspon
+    DESCENT: Ukupni spust
+    LAP_ASCENT: Uspon kruga
+    LAP_DESCENT: Spust kruga
+    GRADE: Nagib (%)
+    VERTICAL_SPEED: Brzina penjanja, po satu
+    MAX_ELEVATION: Najviša točka
+    DIST_TO_DEST: Udaljenost do kraja trase
+    DIST_TO_NEXT: Udaljenost do sljedeće točke trase
+    TIME_TO_DEST: Vrijeme do kraja trase
+    ETA_DEST: Doba dana dolaska na kraj
+    OFF_COURSE: Udaljenost od trase
+    HEADING: Smjer
+    DIST_FROM_START: Zračna udaljenost do starta
+    DIR_TO_START: Smjer prema startu
+    WEATHER_TEMP: Temperatura (s mobitela)
+    CONDITIONS: Vremenski uvjeti (s mobitela)
+    WIND: Brzina i smjer vjetra (s mobitela)
+    RAIN_CHANCE: Vjerojatnost kiše (s mobitela)
+    RAIN_AHEAD: Sati do vjerojatne kiše (s mobitela)
+    SUN_NEXT: Sljedeći izlazak ili zalazak sunca
+    DAYLIGHT_LEFT: Preostalo dnevno svjetlo
+    WORKOUT_STEP: Korak treninga i ponavljanje
+    STEP_LEFT: Preostalo vrijeme ili udaljenost u koraku
+    BATTERY: Baterija
+    GPS: GPS signal
+  layouts:
+    TWO: Dva
+    THREE: Tri
+    HERO: Jedan velik, dva mala
+    FOUR: Četiri
+    SQUARE: Četiri u kvadratu
+    FIVE: Pet
+    FIVE_TOP: Pet, jedan gore
+    SIX: Šest
+    PAIRS: Tri para
+    SEVEN: Sedam
+    SEVEN_ACROSS: Sedam, tri u redu
+    EIGHT: Osam
+    NINE: Devet
+    THREE_GRAPH: Tri i graf
+    FOUR_GRAPH: Četiri i graf
+    SIX_GRAPH: Šest i graf
+  graphs:
+    GRAPH_ELEVATION: Visina, obojena prema nagibu
+    GRAPH_HEART: Puls, obojen po zonama
+    GRAPH_PACE: Tempo, stupac svakih 200 m ili osminu milje
+    GRAPH_SPLITS: Tempo, stupac za svaki km ili milju
+    GRAPH_CADENCE: Kadenca
+    GRAPH_ZONES: Vrijeme u svakoj zoni pulsa
+  rings:
+    NOTHING: Ništa
+    HEART: Zone pulsa
+    CADENCE: Kadenca
+    PACE: Tempo u odnosu na cilj
+    SLOPE: Nagib
+    DISTANCE: Ciljna udaljenost
+    TIME: Ciljno vrijeme
+    LAP: Ovaj km ili milja
+    STEP: Korak treninga
+    ZONES: Vrijeme u svakoj zoni pulsa
+    CHARGE: Baterija sata

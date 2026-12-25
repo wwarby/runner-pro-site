@@ -1,0 +1,622 @@
+# Magyar, from en.yml: see Languages in the README
+common:
+  app: Runner Pro
+  skip: Ugrás a tartalomra
+  menu_label: Fő menü
+  menu_open: Menü
+  brand: Runner
+  brand_pro: Pro
+  nav:
+    more: Funkciók
+    fields: Mezők
+    layouts: Elrendezés
+    help: Súgó
+    setup: Tervezd meg a képernyőid
+    setup_short: Tervező
+    language: Nyelv
+  coming: Hamarosan a Connect IQ Store-ban
+  sharing_picture: "Egy Garmin óra, rajta tempó, táv, idő, pulzus és kadencia, mellette a felirat: „Your run. Your screens.”"
+  footer_label: Lábléc
+  languages_label: Nyelvek
+  footer_by: "Készítette:"
+  footer_walker: Walker Pro, gyaloglóknak
+  footer_garmin: A Runner Pro nem a Garmin terméke, és a Garmin nem is hagyta jóvá. A Garmin, a Connect IQ, a fēnix, a Forerunner, az epix, a Venu és a Body Battery a Garmin Ltd. vagy leányvállalatai védjegyei.
+home:
+  title: "Runner Pro: adatmező Garmin órákra futóknak"
+  description: Egy Garmin adatmező, bármilyen futóképernyő. 94 mező, 16 elrendezés, élő grafikonok, gyűrűk és zónaszínek. Tervezd meg böngészőben, és vidd az órádra.
+  eyebrow: Garmin adatmező · Minden futáshoz
+  h1: A te futásod.
+  h1_glow: A te képernyőid.
+  intro: A Runner Pro egyetlen Garmin adatmezőből bármilyen futóképernyőt csinál, amit csak elképzelsz. Nagy, tiszta számok, amelyek maguktól színeződnek, veled együtt növő grafikonok, és akár hat képernyő, amelyek maguktól váltanak.
+  start: Tervezd meg a képernyőid
+  picture: Fejlámpás futó egy hegygerincen pirkadatkor, mögötte párás, kék dombok
+  facts:
+    fields: mező
+    layouts: elrendezés
+    screens: képernyő egyben
+    watches: Garmin óra
+  pitch:
+    eyebrow: Nincs bíbelődés az óra menüivel
+    h2: Tervezd meg a képernyőid a böngészőben.
+    text: A Garmin beállítási képernyőit nem erre találták ki. Itt rákoppintasz a módosítandó számra, és rögtön látod az eredményt a saját órád rajzán.
+    cta: Tervező megnyitása
+  steps:
+    - title: Indulj egy sablonból
+      text: Válaszd ki, milyen futás, aztán azt, amelyik a leginkább rád vall.
+    - title: Koppints egy számra, és cseréld le
+      text: Bármelyik mező, bármelyik helyre, akár hat képernyőn.
+    - title: Illeszd be a kódot a telefonodon
+      text: Az egész terv egyetlen rövid szöveg. A Runner Pro beolvassa, és a képernyők már ott is vannak az órádon.
+  templates:
+    eyebrow: Sablonok
+    h2: Milyen futás lesz ma?
+    text: "{templates} kész összeállítás, a két óriási számtól a „Mindent bele” sablonig. Használd úgy, ahogy van, vagy nyisd meg, és alakíts át bármit."
+  more:
+    eyebrow: Több, mint számok
+    h2: Lásd, hogy megy, olvasás nélkül.
+    text: A gyűrűk, sávok és színek úgy szólnak, hogy elég a szemed sarkából odapillantani.
+    cards:
+      - title: Gyűrű a kijelző szélén
+        text: Pulzuszónák, tempó, kadencia, táv vagy edzéslépés körben a peremen. Vagy oszd ketté, egy-egy mindkét oldalra.
+      - title: Teljes mezők, amelyek felvillannak
+        text: A szám mögötti mező felveszi a zónád színét, így a szemed sarkából is tudod, hol tartasz.
+      - title: Maguktól váltó képernyők
+        text: Időzítve, a kör végén, vagy amikor emelkedni kezd az út. Futás közben semmit sem kell nyomkodnod.
+      - title: Sötét vagy nappali
+        text: Fehér alapon fekete az erős napsütéshez, feketén fehér minden máshoz, és olyan színek, amelyek színtévesztőknek is jól elkülönülnek.
+  colour:
+    h2: Szín, ami jelent valamit.
+    text: A pulzus, a tempó, a kadencia, a teljesítmény, a meredekség és még sok más magától színeződik. Húzd a csúszkát, és döntsd el, mennyire legyen harsány.
+    label: Pulzus
+    ways:
+      gauge: Kis skála
+      number: Színes szám
+      box: Teljes mező
+      "off": Szín nélkül
+  graphs:
+    eyebrow: Grafikonok
+    h2: Hat grafikon, futás közben rajzolva.
+    text: Mindegyik a rajtvonalnál indul, együtt nő a futásoddal, és az erőfeszítés szerint színeződik.
+    names:
+      GRAPH_ELEVATION: Magasság
+      GRAPH_HEART: Pulzus
+      GRAPH_SPLITS: Részidők
+      GRAPH_PACE: Tempó
+      GRAPH_CADENCE: Kadencia
+      GRAPH_ZONES: Idő a zónákban
+    each:
+      GRAPH_ELEVATION: Az eddigi emelkedők, meredekség szerint színezve
+      GRAPH_HEART: A pulzusod, zónánként színezve
+      GRAPH_SPLITS: "Egy oszlop minden km-re vagy mérföldre: minél gyorsabb, annál magasabb"
+      GRAPH_PACE: Tempó rövid szakaszokra, intervallumokhoz és iramváltásokhoz
+      GRAPH_CADENCE: Minden mérés egy pont, a Garmin kadenciaszíneivel
+      GRAPH_ZONES: Percek az egyes pulzuszónákban
+  scrub:
+    eyebrow: Próbáld ki
+    h2: Tekerj végig egy futáson.
+    text: Ez egy kitalált futás, úgy kiszámolva, ahogy az órád tenné. A grafikonok nőnek, a gyűrűk telnek, a számok pedig színt váltanak, amikor számít.
+    label: A futás pillanata
+    value: "{distance}, idő: {time}"
+  fields:
+    eyebrow: Mezők
+    h2: Minden szám, amit egy futó csak kívánhat.
+    text: Mindegyiknek saját ikonja van, és bármelyik bármelyik helyre kerülhet.
+  layouts:
+    eyebrow: Elrendezések
+    h2: Két óriási számtól kilencig.
+    text: A méreteket milliméterben, a saját órádhoz számoljuk, így a számok a lehető legnagyobbak. Koppints egyre, és indulj abból.
+  details:
+    eyebrow: Részletek
+    h2: Apróságok, rendesen megcsinálva.
+    cards:
+      - title: Semmi sem ér össze
+        text: A szöveg, az ikonok és a gyűrűk minden elrendezésben tartják a távolságot. Ha egy szám hosszúra nyúlik, a szó vagy a skála helyet ad neki.
+      - title: Nyugodt tempókijelzés
+        text: Átlagolt tempó, pulzus és kadencia annyi másodpercen át, amennyin csak szeretnéd, hogy ne ugráljanak a számok.
+      - title: A saját zónáid
+        text: A pulzusszínek az órádon már beállított zónákat követik. Ha szeretnéd, bármelyik határt átírhatod.
+      - title: Körök, amelyek stimmelnek
+        text: Nyomd meg a körgombot egy táblánál, és a Runner Pro a legközelebbi km-hez vagy mérföldhöz tudja igazítani a távot.
+      - title: Várható célidők
+        text: Lásd, mikor érnél célba 5K, 10K, félmaraton vagy még hosszabb távon a mostani tempóddal.
+      - title: Kódok, amelyek nem avulnak el
+        text: A beállítókód a Runner Pro minden régebbi és újabb verziójában megnyílik, így elmentheted és meg is oszthatod.
+  faq:
+    eyebrow: Kérdések
+    h2: Jó tudni.
+    items:
+      - q: Már most használhatom?
+        a: A tervezőt igen. Maga a Runner Pro hamarosan érkezik a Connect IQ Store-ba. A most készített kódok akkor is működni fognak.
+      - q: Hogyan mutat egy adatmező egy egész képernyőt?
+        a: Hozzáadsz egy képernyőt a Garmin egymezős elrendezésével, és ebbe teszed a Runner Pro mezőt. Ezen a területen belül mindent az rajzol ki.
+      - q: Kilométer vagy mérföld?
+        a: Bármelyik. A Runner Pro az órád mértékegységeit követi, de te is választhatsz.
+      - q: Kell hozzá fiók?
+        a: Nem, és hirdetés sincs. A terveid csak a böngésződben és az általad másolt kódokban maradnak meg.
+  watches_q: Mely órákon működik?
+  watches_a: 86 Garmin órán, a fēnix 6 Prótól és a Forerunner 255-től a legújabb modellekig.
+  end:
+    h2: Szabd magadra még a megjelenés előtt.
+    text: A tervező már működik. Rakd össze a képernyőidet most, és őrizd meg a kódot.
+help:
+  title: "Runner Pro súgó: Garmin adatmező beállítása futóknak"
+  description: Így add hozzá a Runner Pro adatmezőt a futáshoz a Garmin órádon, illeszd be a beállítókódot, válts képernyőt, és itt vannak a gyakori kérdések is.
+  h1: Súgó
+  intro: Hogyan kerül a Runner Pro az órádra, és hogyan lesz olyan, amilyennek szeretnéd.
+  coming: A Runner Pro hamarosan érkezik a Connect IQ Store-ba. A képernyőidet már most megtervezheted, az alábbi lépések pedig a megjelenés utánra szólnak.
+  code_h2: Tedd a tervedet az órára
+  code_steps:
+    - Tervezd meg a képernyőidet, és nyomd meg a Kód másolása gombot.
+    - A telefonodon nyisd meg a Connect IQ Store appot, és válaszd a Saját eszköz, majd a Runner Pro, végül a Beállítások menüpontot.
+    - Illeszd be a kódot a „Setup code” mezőbe a régi helyére, és mentsd el.
+    - Az új képernyők a következő futásnál már ott lesznek. Ha számítógépen terveztél, a Küldés telefonra gombbal ugyanezt az oldalt megnyithatod ott is.
+  add_h2: Add hozzá a futáshoz
+  add_steps:
+    - Az órán nyisd meg a Futás tevékenység beállításait, és válaszd az Adatképernyők menüpontot.
+    - Adj hozzá egy új képernyőt, vagy módosíts egy meglévőt, és válaszd az egymezős elrendezést.
+    - Ehhez a mezőhöz válaszd a Connect IQ, majd a Runner Pro lehetőséget.
+    - Nyomd meg a start gombot, és fuss. Az egymezős elrendezést használd, hogy a Runner Pro az egész képernyőt megkapja.
+  add_note: Ezeknek a menüknek a neve óránként kicsit eltérhet.
+  faq_h2: Kérdések
+  faq:
+    - q: Hogyan látom a többi képernyőmet?
+      a: Maguktól váltanak, 10 másodpercenként, hacsak nem választasz más időt. Azt is beállíthatod, melyik képernyő jelenjen meg a kör végén vagy emelkedőn. Néhány érintőképernyős órán koppintásra jön a következő.
+    - q: Később is működni fog a kódom?
+      a: Igen. A kód a Runner Pro és a weboldal bármelyik régebbi vagy újabb verziójában megnyílik. Ha egy régebbi app olyasmit talál, amit nem ismer, minden mást megjelenít, és szól, hogy van frissítés.
+    - q: Honnan jönnek a pulzuszónák?
+      a: Az órádról. Az itteni előnézet kitalált zónákat használ. Ha a tervezőben saját határokat adsz meg, akkor azok érvényesek.
+    - q: Mihez viszonyítja a tempót?
+      a: Az eddigi átlagodhoz, vagy ha megadtál céltempót, akkor ahhoz. A teljesítménynél ugyanígy működik.
+    - q: Miért mutat egy mező két vonalat?
+      a: Az órának nincs hozzá mért adata. A teljesítményhez olyan óra vagy érzékelő kell, amely méri, az időjárás a telefonodról jön, az útvonalas mezőkhöz pedig útvonal szükséges.
+    - q: Miért tűnt el egy szó vagy skála?
+      a: A számok az elsők. Ha túlzsúfolt a képernyő, a Runner Pro elhagyja a kis skálát, majd a szót ikonra cseréli, hogy a számok olvashatók maradjanak.
+    - q: Szögletes kijelzős órám van. Működik rajta?
+      a: Igen, a Venu Sq 2 és a Venu X1 órákon. Az itteni előnézet csak kerek órákat rajzol, a tiéden pedig a gyűrű helyett egy csík jelenik meg felül.
+    - q: Mit tudsz rólam?
+      a: Semmit. A tervező a böngésződben fut, és az összeállításaid csak ott tárolódnak.
+setup:
+  title: Garmin futóképernyők tervezése futóknak | Runner Pro
+  app_name: Runner Pro tervező
+  description: Tervezz futóképernyőket Garmin órádra ingyen, a böngészőben. Indulj sablonból, koppints az órára a módosításhoz, majd másold ki a beállítókódodat.
+  h1: Tervezd meg a képernyőid
+  intro: Koppints az órán bármelyik számra a módosításhoz. Ha tetszik, illeszd be a kódot a telefonodon a Runner Pro beállításaiba.
+  coming: Az app hamarosan érkezik. Addig őrizd meg a kódodat.
+  noscript: A tervezőhöz JavaScript szükséges.
+  groups_label: Futás típusa
+  templates_label: Sablonok
+  screens_label: A képernyőid
+  panel_label: Beállítások
+  groups:
+    everyday: Hétköznapi
+    easy: Laza futás
+    long: Hosszú futás
+    progression: Fokozó
+    tempo: Tempófutás
+    intervals: Intervallum
+    hills: Domb és terep
+    treadmill: Futópad
+    form: Technika és watt
+  templates:
+    everyday: Hétköznapi
+    everyday-simple: Egyszerűen
+    everyday-seven: Hét egy pillantásra
+    everyday-sun: Erős napsütés
+    everyday-weather: Figyelj az égre
+    everyday-everything: Mindent bele
+    easy-simple: Egyszerűen
+    easy-zone: Maradj a zónában
+    easy-time: Csak az idő
+    long-simple: Egyszerűen
+    long-pace: Tempóra figyelve
+    long-heart: Pulzusra figyelve
+    long-finish: Mikor érek célba?
+    long-dark: Haza sötétedés előtt
+    long-everything: Mindent bele
+    progression-simple: Egyszerűen
+    progression-splits: Mindig gyorsabban
+    tempo-hold: Tartsd a tempót
+    tempo-power: Tempó és watt
+    tempo-rings: Pulzus- és tempógyűrű
+    intervals-workout: Edzésterv szerint
+    intervals-simple: Egyszerűen
+    intervals-track: Pályakörök
+    intervals-walk: Futás és séta
+    hills-climb: Emelkedőképernyő
+    hills-route: Útvonalkövetés
+    hills-everything: Mindent bele
+    treadmill-simple: Egyszerűen
+    treadmill-pass: Időtöltés
+    form-cadence: Kadencia
+    form-power: Futás watt alapján
+  runs:
+    easy: Laza futás
+    steady: Egyenletes
+    fast: Gyors futás
+    treadmill: Futópad
+    hills: Dombos futás
+  steps:
+    template: Indulj egy sablonból
+    watch: Az órád
+    layout: Elrendezés
+    fields: Mezők
+    look: Megjelenés
+    look_sub: Alapértékek minden mezőhöz
+    ring: Gyűrű és sáv
+    ring_sub: Egy pillantás, és látod, hogy megy a futás
+    change: Több képernyő
+    change_sub: Mikor váltsanak, és milyen sorrendben
+    fine: Finomhangolás
+    fine_sub: Mértékegységek, simítás, fehér háttér
+  device_note: A kijelző átmérője {mm} mm.
+  places:
+    top: Felül
+    bottom: Alul
+    middle: Középen
+    row: "{number}. sor"
+    graph: Grafikon
+    left: balra
+    centre: középen
+    right: jobbra
+    both: "{down}, {across}"
+  one_screen: Egy képernyő
+  own_short: Saját stílusú
+  field_of: "{number} / {count} · {where}"
+  tab_field: Mező
+  tab_style: Stílus
+  popular: Népszerű
+  previous: Előző mező
+  next: Következő mező
+  use_code: Kód használata
+  default_is: "Alapértelmezés: {value}."
+  screen: "{number}. képernyő"
+  screens:
+    other: "{count} képernyő"
+    one: "{count} képernyő"
+  add_screen: Új képernyő
+  play: Lejátszás
+  stop: Állj
+  shake: Rázás
+  still: Nyugton
+  actual: Valós méret
+  enlarged: Nagyított
+  undo: Visszavonás
+  size_help: Tartsd az órádat a monitorhoz, és húzd addig, amíg a két kijelző egyforma nem lesz. Ennek az átmérője {mm} mm.
+  sample: Mintafutás
+  read: A legkisebb fő szám ezen az órán {mm} mm magas, {verdict}.
+  verdicts:
+    any: bármilyen tempónál jól olvasható
+    most: a legtöbb futáshoz megfelel
+    easy: inkább laza futáshoz való
+    hard: mozgás közben nehezen olvasható
+  dropped: Néhány szó vagy skála kimarad, hogy a számok nagyok maradjanak.
+  change_place: "Módosítás: {name}"
+  change_own: "Módosítás: {name} (saját stílusa van)"
+  graph_shows: A grafikon ezt mutatja
+  numbers_only: Csak számok
+  with_graph: Grafikonnal
+  graph_hint: Magasság, pulzus, tempó, részidők, kadencia vagy idő a zónákban.
+  defaults_all:
+    other: Amit itt választasz, az mind a(z) {count} képernyő minden mezőjére érvényes. Ha egy mezőt másképp szeretnél, koppints rá az órán.
+    one: Amit itt választasz, azt a képernyőd összes mezője használja. Ha egy mezőt másképp szeretnél, koppints rá az órán.
+  own_fields:
+    other: "{count} mezőnek saját stílusa van, ezek nem változnak"
+    one: 1 mezőnek saját stílusa van, ez nem változik
+  on_screen: "{name}, {number}. képernyő"
+  match:
+    other: Mind vissza az alapértékekre
+    one: Vissza az alapértékekre
+  looks:
+    colour: Színes
+    words: Szavak
+    bold: Harsány
+    icons: Ikonok
+    daylight: Nappali
+    plain: Letisztult
+  look_notes:
+    colour: Ikonok, szavak és skálák
+    words: Ikonok nélkül
+    bold: Teljes mezők váltanak színt
+    icons: Nagyobb számok
+    daylight: Sötét a fehéren
+    plain: Fehér vonalak, szín nélkül
+  beside_each: A számok mellett
+  shows:
+    both: Mindkettő
+    icon: Ikon
+    word: Szó
+    none: Semmi
+  shows_default:
+    both: ikon és szó
+    icon: ikon
+    word: szó
+    none: semmi
+  auto_as: Az automatikus szín megjelenése
+  autos:
+    gauge: Skála
+    number: Szám
+    box: Teljes mező
+    "off": Ki
+  autos_default:
+    gauge: skála
+    number: szám
+    box: teljes mező
+    "off": kikapcsolva
+  lines_h: Elválasztó vonalak
+  lines:
+    none: Nincs
+    grey: Szürke
+    white: Fehér
+    blue: Kék
+  lines_light:
+    none: Nincs
+    grey: Szürke
+    white: Fekete
+    blue: Kék
+  lines_hint: Ahol a vonal egy színes mező mentén futna, ott kimarad.
+  fine_tune: Finomhangolás
+  width_h: Vonalvastagság
+  widths:
+    thin: Vékony
+    medium: Közepes
+    thick: Vastag
+  light: Fehér háttér
+  light_note: Erős napsütéshez
+  icon_colours: Színes ikonok
+  icon_colours_note: Kapcsold ki az egyszínű ikonokhoz
+  show_units: Mértékegységek
+  show_units_note: km, m és W a szám után
+  safe: Színtévesztőbarát színek
+  safe_note: A piros és a zöld helyett jól elkülönülő színek
+  units_h: Táv és tempó egysége
+  units:
+    watch: Mint az óra
+    km: Kilométer
+    miles: Mérföld
+  smoothing_h: Simítás
+  smooth:
+    pace: Tempó
+    heart: Pulzus
+    cadence: Kadencia
+  smooth_none: Ki
+  smooth_seconds: "{count} másodperc"
+  correct: A körgomb pontosítja a távot
+  correct_note: Ha egy táblánál megnyomod a körgombot, a táv a legközelebbi km-re vagy mérföldre igazodik
+  ring_h: Gyűrű a kijelző szélén
+  ring_kinds:
+    none: Nincs
+    one: Egy gyűrű
+    two: Két félkör
+  ring_shows: A gyűrű ezt mutatja
+  ring_left: A bal fele ezt mutatja
+  ring_right: A jobb fele ezt mutatja
+  thick: Vastag gyűrű
+  thick_note: Jobban látszik, de egy kis helyet elvesz
+  thick_no: Nyolc vagy kilenc mezőnél vékony marad, hogy elférjenek
+  bar_h: Sáv középen
+  goals_h: Célok
+  goal_distance: Táv, km
+  goal_time: Idő, perc
+  goal_pace: Céltempó km-enként vagy mérföldenként, ahogy az órád számol
+  goal_pace_empty: Az átlagod
+  goal_power: Célteljesítmény wattban
+  every_h: Váltás a következő képernyőre
+  never: Soha
+  seconds: "{count} mp"
+  tap: Koppintásra vált
+  tap_note: Azokon az érintőképernyős órákon, amelyek átadják a koppintást az adatmezőnek
+  jump_lap: Ugrás a kör végén, 10 másodpercre
+  jump_climb: Ugrás emelkedőn
+  jump_none: Nincs ugrás
+  stop_averages: Átlagok, ha megállsz
+  stop_note: A tempó, a pulzus, a kadencia és a teljesítmény az átlagot mutatja, amíg újra el nem indulsz
+  earlier: Előrébb
+  later: Hátrébb
+  copy_screen: Másolat
+  remove: Törlés
+  follows: Ez a mező az összes mező alapértékeit követi.
+  has_own: Ennek a mezőnek saját stílusa van.
+  reset: Alapértékek visszaállítása
+  change_defaults: Alapértékek módosítása
+  draw: Grafikon
+  find: Keresés mind a(z) {count} mező között
+  find_label: Mezők keresése
+  find_none: Nincs ilyen mező
+  beside_it: Mellette
+  default: Alapérték
+  colour_h: Szín
+  automatic: Automatikus
+  more_colours: További színek
+  colour_name: "{number}. szín"
+  colour_as: A szín megjelenítése
+  graph_colour: Színek
+  colour_limits: Színek finomhangolása
+  colour_from: "{colour} ettől:"
+  limits_note: Ezek minden olyan mezőre érvényesek, amely ezt a színszabályt használja.
+  limits_reset: Eredeti határok
+  colours:
+    white: Fehér
+    grey: Szürke
+    blue: Kék
+    green: Zöld
+    yellow: Sárga
+    orange: Narancs
+    red: Piros
+    deepred: Sötétvörös
+    purple: Lila
+  rules:
+    heart: Ütés percenként. Amíg nem módosítod, az óra a saját pulzuszónáidat használja.
+    cadence: Lépés percenként, a Garmin által közzétett kadenciasávok szerint.
+    pace: Hány másodperccel lassabb (+) vagy gyorsabb (−) a céltempónál, vagy ha nem adtál meg ilyet, az átlagodnál.
+    power: Hány százalékkal van a célteljesítmény fölött (+) vagy alatt (−), vagy ha nem adtál meg ilyet, az átlagodhoz képest.
+    slope: Százalék, a Garmin emelkedőszíneihez közel.
+    effect: A Garmin skálája 0-tól 5-ig.
+    body: A 100-ból.
+    charge: Százalék.
+    warmth: Celsius-fok.
+    rain: Százalék.
+    daylight: Percek napnyugtáig.
+  code_h: A beállítókódod
+  code_length: "{count} / {most} karakter"
+  copy: Kód másolása
+  copied: Kimásolva
+  copy_failed: Nem sikerült a másolás. Jelöld ki a kódot, és másold ki.
+  phone: Küldés telefonra
+  phone_h: Számítógépen készítetted?
+  phone_text: Irányítsd rá a telefonod kameráját. Ugyanez a terv nyílik meg ott, másolásra készen.
+  copy_link: Link másolása
+  open_h: Beállítókód megnyitása
+  open_text: Illessz be egy kódot vagy linket, és folytasd onnan. Ezt vissza is vonhatod.
+  open_label: Beállítókód vagy link
+  open_do: Megnyitás
+  open_bad: Ez nem egy teljes beállítókód. Másold ki újra, az RP-től a végéig.
+  open_newer: Ez a kód az oldal egy újabb verziójával készült, és egy része itt nem jeleníthető meg. Töltsd újra az oldalt a legfrissebb verzióért.
+  open_done: Összeállítás megnyitva.
+  close: Bezárás
+  how_help: Minden lépés, segítséggel
+names:
+  groups:
+    Time and laps: Idő és körök
+    Distance: Táv
+    Pace and speed: Tempó és sebesség
+    Goals and finish times: Célok és célidők
+    Heart rate: Pulzus
+    Cadence and stride: Kadencia és lépés
+    Power: Teljesítmény
+    Effort: Terhelés
+    Hills: Emelkedők
+    Navigation: Navigáció
+    Weather: Időjárás
+    Workout: Edzés
+    Watch: Óra
+  fields:
+    CLOCK: Pontos idő
+    TIMER: Időmérő
+    ELAPSED: Eltelt idő (szünetekkel)
+    MOVING_TIME: Mozgásidő
+    STOPPED_TIME: Állásidő
+    LAP_COUNT: Kör száma
+    LAP_TIME: Köridő
+    LAST_LAP_TIME: Előző köridő
+    DISTANCE: Táv
+    LAP_DISTANCE: Körtáv
+    LAST_LAP_DISTANCE: Előző körtáv
+    PACE: Tempó
+    AVG_PACE: Átlagos tempó
+    LAP_PACE: Kör tempója
+    LAST_LAP_PACE: Előző kör tempója
+    ROLLING_PACE: Utolsó km vagy mérföld tempója
+    MOVING_PACE: Átlagos tempó mozgásban
+    BEST_PACE: Legjobb tempó
+    GRADE_PACE: Emelkedéssel korrigált tempó
+    LAP_GRADE_PACE: Kör korrigált tempója (GAP)
+    SPEED: Sebesség
+    AVG_SPEED: Átlagsebesség
+    LAP_SPEED: Kör sebessége
+    MAX_SPEED: Max. sebesség
+    TO_GO: Hátralévő táv a távcélig
+    AHEAD_TIME: Időelőny vagy -hátrány a céltempóhoz képest
+    AHEAD_DISTANCE: Távelőny vagy -hátrány a céltempóhoz képest
+    FINISH_5K: 5K célidő
+    FINISH_5M: 5 mérföldes célidő
+    FINISH_10K: 10K célidő
+    FINISH_15K: 15K célidő
+    FINISH_10M: 10 mérföldes célidő
+    FINISH_HALF: Félmaratoni célidő
+    FINISH_30K: 30K célidő
+    FINISH_MARATHON: Maratoni célidő
+    FINISH_50K: 50K célidő
+    FINISH_50M: 50 mérföldes célidő
+    FINISH_100K: 100K célidő
+    HEART_RATE: Pulzus
+    HR_ZONE: Pulzuszóna (a 4.3 a 4. zóna harmadánál jár)
+    HR_PERCENT_MAX: Pulzus, a maximum %-a
+    HR_PERCENT_RESERVE: Pulzus, a tartalék %-a
+    AVG_HR: Átlagos pulzus
+    MAX_HR: Max. pulzus
+    LAP_HR: Kör átlagpulzusa
+    LAST_LAP_HR: Előző kör átlagpulzusa
+    TIME_IN_ZONE: Idő ebben a pulzuszónában
+    BEATS_PER_UNIT: Szívverés km-enként vagy mérföldenként
+    CADENCE: Kadencia
+    AVG_CADENCE: Átlagos kadencia
+    LAP_CADENCE: Kör átlagos kadenciája
+    MAX_CADENCE: Max. kadencia
+    STRIDE: Lépéshossz
+    POWER: Teljesítmény
+    POWER_3S: Teljesítmény, 3 mp átlag
+    POWER_10S: Teljesítmény, 10 mp átlag
+    POWER_30S: Teljesítmény, 30 mp átlag
+    AVG_POWER: Átlagos teljesítmény
+    LAP_POWER: Kör átlagteljesítménye
+    LAST_LAP_POWER: Előző kör átlagteljesítménye
+    MAX_POWER: Max. teljesítmény
+    POWER_PER_KG: Teljesítmény testsúlykilogrammonként
+    CALORIES: Kalória
+    CALORIES_PER_HOUR: Kalória óránként
+    TRAINING_EFFECT: Aerob Training Effect
+    BODY_BATTERY: Body Battery
+    RESPIRATION: Légvétel percenként
+    ELEVATION: Magasság
+    ASCENT: Teljes emelkedés
+    DESCENT: Teljes ereszkedés
+    LAP_ASCENT: Kör emelkedése
+    LAP_DESCENT: Kör ereszkedése
+    GRADE: Meredekség (%)
+    VERTICAL_SPEED: Emelkedési sebesség, óránként
+    MAX_ELEVATION: Legmagasabb pont
+    DIST_TO_DEST: Távolság az útvonal végéig
+    DIST_TO_NEXT: Távolság a következő útvonalpontig
+    TIME_TO_DEST: Idő az útvonal végéig
+    ETA_DEST: Érkezés időpontja a végponthoz
+    OFF_COURSE: Eltérés az útvonaltól
+    HEADING: Irány
+    DIST_FROM_START: Távolság a rajtig, légvonalban
+    DIR_TO_START: A rajt iránya
+    WEATHER_TEMP: Hőmérséklet (telefonról)
+    CONDITIONS: Időjárás (telefonról)
+    WIND: Szélsebesség és -irány (telefonról)
+    RAIN_CHANCE: Eső esélye (telefonról)
+    RAIN_AHEAD: Órák a várható esőig (telefonról)
+    SUN_NEXT: Következő napkelte vagy napnyugta
+    DAYLIGHT_LEFT: Hátralévő nappali fény
+    WORKOUT_STEP: Edzéslépés és ismétlés
+    STEP_LEFT: A lépésből hátralévő idő vagy táv
+    BATTERY: Akkumulátor
+    GPS: GPS-jel
+  layouts:
+    TWO: Kettő
+    THREE: Három
+    HERO: Egy nagy, két kicsi
+    FOUR: Négy
+    SQUARE: Négy, rácsban
+    FIVE: Öt
+    FIVE_TOP: Öt, egy felül
+    SIX: Hat
+    PAIRS: Három pár
+    SEVEN: Hét
+    SEVEN_ACROSS: Hét, három egy sorban
+    EIGHT: Nyolc
+    NINE: Kilenc
+    THREE_GRAPH: Három és grafikon
+    FOUR_GRAPH: Négy és grafikon
+    SIX_GRAPH: Hat és grafikon
+  graphs:
+    GRAPH_ELEVATION: Magasság, meredekség szerint színezve
+    GRAPH_HEART: Pulzus, zónánként színezve
+    GRAPH_PACE: Tempó, egy oszlop 200 m-enként vagy nyolcad mérföldenként
+    GRAPH_SPLITS: Tempó, egy oszlop km-enként vagy mérföldenként
+    GRAPH_CADENCE: Kadencia
+    GRAPH_ZONES: Idő az egyes pulzuszónákban
+  rings:
+    NOTHING: Semmi
+    HEART: Pulzuszónák
+    CADENCE: Kadencia
+    PACE: Tempó a célhoz képest
+    SLOPE: Meredekség
+    DISTANCE: Távcél
+    TIME: Időcél
+    LAP: Ez a km vagy mérföld
+    STEP: Edzéslépés
+    ZONES: Idő az egyes pulzuszónákban
+    CHARGE: Óra akkumulátora

@@ -8,7 +8,7 @@ import { chromium, defineConfig, devices, firefox, webkit } from 'playwright/tes
 // guard differently (screens, trouble, spacing, the keyboard). Screen sizes are screens.spec.js's job, so there is no
 // device per size, and what the page works out rather than draws (agrees: every code, field and saved setup) needs one
 // browser. Add a browser or device only for a fault these can't show.
-const PORT = 4173, pages = ['home', 'setup', 'help'];
+const PORT = 4173, pages = ['home', 'setup', 'help', 'languages'];
 const only = names => new RegExp(`/(${names.join('|')})\\.spec\\.js$`);
 const all = [
   { name: 'chrome', use: devices['Desktop Chrome'], testMatch: only([...pages, 'screens', 'trouble', 'access', 'agrees', 'everything', 'spacing', 'speed']) },

@@ -1,0 +1,622 @@
+# Português, from en.yml: see Languages in the README
+common:
+  app: Runner Pro
+  skip: Pular para o conteúdo
+  menu_label: Principal
+  menu_open: Menu
+  brand: Runner
+  brand_pro: Pro
+  nav:
+    more: Recursos
+    fields: Campos
+    layouts: Layouts
+    help: Ajuda
+    setup: Monte suas telas
+    setup_short: Montar
+    language: Idioma
+  coming: Em breve na Connect IQ Store
+  sharing_picture: Um relógio Garmin mostrando ritmo, distância, tempo, frequência cardíaca e cadência, ao lado das palavras “Your run. Your screens.”
+  footer_label: Rodapé
+  languages_label: Idiomas
+  footer_by: por
+  footer_walker: Walker Pro, para quem caminha
+  footer_garmin: O Runner Pro não é feito nem endossado pela Garmin. Garmin, Connect IQ, fēnix, Forerunner, epix, Venu e Body Battery são marcas comerciais da Garmin Ltd. ou de suas subsidiárias.
+home:
+  title: "Runner Pro: campo de dados de corrida para relógios Garmin"
+  description: Um campo de dados Garmin, qualquer tela de corrida. 94 campos, 16 layouts, gráficos ao vivo, anéis e cores por zona. Monte no navegador e leve ao relógio.
+  eyebrow: Campo de dados Garmin · Todo tipo de corrida
+  h1: Sua corrida.
+  h1_glow: Suas telas.
+  intro: O Runner Pro transforma um campo de dados Garmin em qualquer tela de corrida que você imaginar. Números grandes e claros que mudam de cor sozinhos, gráficos que crescem enquanto você corre e até seis telas que se alternam por conta própria.
+  start: Monte suas telas
+  picture: Um corredor com lanterna de cabeça numa crista ao amanhecer, com morros azulados e cobertos de névoa ao fundo
+  facts:
+    fields: campos
+    layouts: layouts
+    screens: telas em um
+    watches: relógios Garmin
+  pitch:
+    eyebrow: Chega de menus complicados no relógio
+    h2: Monte suas telas no navegador.
+    text: As telas de configuração da Garmin não foram feitas para isso. Aqui você toca no número que quer mudar e já vê o resultado num desenho do seu próprio relógio.
+    cta: Abrir o editor
+  steps:
+    - title: Comece de um modelo
+      text: Escolha o tipo de corrida e depois o modelo que mais tem a sua cara.
+    - title: Toque num número para mudar
+      text: Qualquer campo, em qualquer posição, em até seis telas.
+    - title: Cole o código no celular
+      text: O design inteiro é um texto curtinho. O Runner Pro lê o código e as telas aparecem no seu relógio.
+  templates:
+    eyebrow: Modelos
+    h2: Qual é a corrida de hoje?
+    text: "{templates} configurações prontas, de dois números enormes até “quero tudo”. Use uma como está ou abra e mude o que quiser."
+  more:
+    eyebrow: Mais que números
+    h2: Saiba como está indo sem precisar ler nada.
+    text: Anéis, barras e cores fazem o trabalho, e você percebe tudo de canto de olho.
+    cards:
+      - title: Anéis na borda
+        text: Zonas de frequência cardíaca, ritmo, cadência, distância ou etapas do treino em volta da tela. Ou divida em dois, um de cada lado.
+      - title: Caixas inteiras que acendem
+        text: A caixa atrás do número ganha a cor da sua zona, e você percebe de canto de olho.
+      - title: Telas que mudam sozinhas
+        text: Por tempo, no fim de uma volta ou quando o caminho começa a subir. Sem apertar botão no meio da corrida.
+      - title: Escuro ou claro
+        text: Preto no branco para sol forte, branco no preto para o resto, e cores que continuam distintas se você for daltônico.
+  colour:
+    h2: Cores que dizem alguma coisa.
+    text: Frequência cardíaca, ritmo, cadência, potência, inclinação e outros ganham cor sozinhos. Mova o controle e escolha quanto a cor deve chamar atenção.
+    label: Frequência cardíaca
+    ways:
+      gauge: Medidor
+      number: Número colorido
+      box: Caixa inteira
+      "off": Sem cor
+  graphs:
+    eyebrow: Gráficos
+    h2: Seis gráficos, desenhados enquanto você corre.
+    text: Cada um começa na largada e cresce com a sua corrida, colorido conforme o esforço.
+    names:
+      GRAPH_ELEVATION: Altitude
+      GRAPH_HEART: Frequência cardíaca
+      GRAPH_SPLITS: Parciais
+      GRAPH_PACE: Ritmo
+      GRAPH_CADENCE: Cadência
+      GRAPH_ZONES: Tempo nas zonas
+    each:
+      GRAPH_ELEVATION: Os morros até aqui, coloridos conforme a inclinação
+      GRAPH_HEART: Sua frequência cardíaca, colorida por zona
+      GRAPH_SPLITS: Uma barra por km ou milha, mais alta quanto mais rápido
+      GRAPH_PACE: Ritmo em trechos curtos, para tiros e acelerações
+      GRAPH_CADENCE: Cada leitura vira um ponto, nas cores de cadência da Garmin
+      GRAPH_ZONES: Minutos em cada zona de frequência cardíaca
+  scrub:
+    eyebrow: Experimente
+    h2: Passeie por uma corrida.
+    text: Esta é uma corrida inventada, calculada como o seu relógio faria. Os gráficos crescem, os anéis se enchem e os números mudam de cor quando importa.
+    label: Momento da corrida
+    value: "{distance} em {time}"
+  fields:
+    eyebrow: Campos
+    h2: Todo número que um corredor pode querer.
+    text: Cada um tem seu ícone e pode ir em qualquer posição.
+  layouts:
+    eyebrow: Layouts
+    h2: De dois números enormes até nove.
+    text: Os tamanhos são calculados em milímetros para o seu relógio, para os números ficarem o maior possível. Toque em um para começar por ele.
+  details:
+    eyebrow: Detalhes
+    h2: Pequenas coisas, bem feitas.
+    cards:
+      - title: Nada se encosta
+        text: Textos, ícones e anéis mantêm distância em todos os layouts. Quando um número fica comprido, o nome ou o medidor dá lugar.
+      - title: Ritmo estável
+        text: Média de ritmo, frequência cardíaca e cadência em quantos segundos quiser, para os números pararem de pular.
+      - title: Suas próprias zonas
+        text: As cores de frequência cardíaca usam as zonas que já estão no seu relógio. Se preferir, mude qualquer limite.
+      - title: Voltas que batem
+        text: Aperte o botão de volta num marcador e o Runner Pro pode ajustar a distância para o km ou a milha mais próximo.
+      - title: Tempos de chegada
+        text: Veja em quanto tempo você terminaria 5K, 10K, uma meia e outras provas no ritmo atual.
+      - title: Códigos que continuam valendo
+        text: Um código de configuração abre em todas as versões do Runner Pro, antigas ou novas, então você pode guardar e compartilhar.
+  faq:
+    eyebrow: Perguntas
+    h2: Bom saber.
+    items:
+      - q: Já posso usar?
+        a: O editor, sim. O Runner Pro em si chega em breve à Connect IQ Store. Os códigos que você criar agora vão funcionar quando ele chegar.
+      - q: Como um campo de dados mostra uma tela inteira?
+        a: Você adiciona uma tela com o layout de um campo da Garmin e coloca o Runner Pro nela. Ele desenha tudo dentro desse espaço.
+      - q: Quilômetros ou milhas?
+        a: Os dois. O Runner Pro segue as unidades do relógio, ou você mesmo escolhe.
+      - q: Precisa de conta?
+        a: Não, e não há anúncios. Seus designs ficam no navegador e nos códigos que você copiar.
+  watches_q: Em quais relógios funciona?
+  watches_a: Em 86 relógios Garmin, do fēnix 6 Pro e do Forerunner 255 aos modelos mais recentes.
+  end:
+    h2: Deixe com a sua cara antes do lançamento.
+    text: O editor já funciona. Monte suas telas agora e guarde o código.
+help:
+  title: "Ajuda Runner Pro: campo de dados de corrida no Garmin"
+  description: Como adicionar o campo de dados Runner Pro à corrida no relógio Garmin, colar o código de configuração, trocar de tela e respostas a dúvidas comuns.
+  h1: Ajuda
+  intro: Como colocar o Runner Pro no relógio e deixar tudo do jeito que você quer.
+  coming: O Runner Pro chega em breve à Connect IQ Store. Você já pode montar suas telas, e os passos abaixo são para quando ele chegar.
+  code_h2: Coloque seu design no relógio
+  code_steps:
+    - Monte suas telas e toque em Copiar código.
+    - No celular, abra o app Connect IQ Store e escolha Meu dispositivo, depois Runner Pro e então Configurações.
+    - Cole o código na caixa “Setup code”, no lugar do antigo, e salve.
+    - As telas novas aparecem na próxima vez que você abrir uma corrida. Se montou no computador, use Enviar ao celular para abrir a mesma página lá.
+  add_h2: Adicione à sua corrida
+  add_steps:
+    - No relógio, abra as configurações da atividade Corrida e escolha Telas de dados.
+    - Adicione uma tela nova, ou edite uma, e escolha o layout de um campo.
+    - Nesse campo, escolha Connect IQ e depois Runner Pro.
+    - Aperte iniciar e corra. Use o layout de um campo para o Runner Pro ocupar a tela toda.
+  add_note: Os nomes desses menus variam um pouco de um relógio para outro.
+  faq_h2: Perguntas
+  faq:
+    - q: Como vejo as outras telas?
+      a: Elas mudam sozinhas, a cada 10 segundos, a menos que você escolha outro tempo. Também dá para escolher uma tela para aparecer no fim de uma volta ou durante uma subida. Em alguns relógios com tela sensível ao toque, um toque mostra a próxima.
+    - q: Meu código vai continuar funcionando?
+      a: Sim. Um código abre em todas as versões do Runner Pro e deste site, antigas ou novas. Se uma versão antiga do app encontrar algo que não conhece, ela mostra todo o resto e avisa que há uma atualização.
+    - q: De onde vêm as zonas de frequência cardíaca?
+      a: Do seu relógio. A prévia daqui usa zonas inventadas. Se você definir seus próprios limites no editor, eles passam a valer.
+    - q: O ritmo é comparado com o quê?
+      a: Com a sua média até o momento, ou com um ritmo-alvo, se você definir um. Com a potência é igual.
+    - q: Por que um campo mostra dois traços?
+      a: O relógio não tem leitura para ele. A potência precisa de um relógio ou sensor que a meça, o clima vem do celular e os campos de percurso precisam de um percurso.
+    - q: Por que um nome ou medidor sumiu?
+      a: Os números vêm primeiro. Quando a tela está cheia demais, o Runner Pro tira o medidor e depois troca o nome por um ícone, para os números continuarem legíveis.
+    - q: Meu relógio tem tela quadrada. Funciona?
+      a: Sim, no Venu Sq 2 e no Venu X1. A prévia daqui só desenha relógios redondos, e no seu o anel vira uma faixa no topo.
+    - q: O que vocês sabem sobre mim?
+      a: Nada. O editor roda no seu navegador e suas configurações ficam salvas só nele.
+setup:
+  title: Monte suas telas de corrida Garmin | Runner Pro
+  app_name: Editor Runner Pro
+  description: Monte telas de dados de corrida para o seu relógio Garmin, de graça no navegador. Comece de um modelo, toque para mudar e copie o código de configuração.
+  h1: Monte suas telas
+  intro: Toque em qualquer número no relógio para mudar. Quando ficar do seu jeito, cole o código nas configurações do Runner Pro no celular.
+  coming: O app chega em breve. Guarde seu código para quando ele sair.
+  noscript: O editor precisa de JavaScript.
+  groups_label: Tipo de corrida
+  templates_label: Modelos
+  screens_label: Suas telas
+  panel_label: Configurações
+  groups:
+    everyday: Dia a dia
+    easy: Corrida leve
+    long: Longão
+    progression: Progressivo
+    tempo: Ritmo forte
+    intervals: Intervalado
+    hills: Morros e trilhas
+    treadmill: Esteira
+    form: Técnica e potência
+  templates:
+    everyday: Dia a dia
+    everyday-simple: O básico
+    everyday-seven: Sete num olhar
+    everyday-sun: Sol forte
+    everyday-weather: De olho no tempo
+    everyday-everything: Quero tudo
+    easy-simple: O básico
+    easy-zone: Fique na zona
+    easy-time: Só o tempo
+    long-simple: O básico
+    long-pace: Foco no ritmo
+    long-heart: Foco no coração
+    long-finish: Quando eu chego?
+    long-dark: Antes de escurecer
+    long-everything: Quero tudo
+    progression-simple: O básico
+    progression-splits: Cada vez mais rápido
+    tempo-hold: Segure o ritmo
+    tempo-power: Ritmo e potência
+    tempo-rings: Anéis de FC e ritmo
+    intervals-workout: Siga o treino
+    intervals-simple: O básico
+    intervals-track: Voltas na pista
+    intervals-walk: Correr e caminhar
+    hills-climb: Tela de subida
+    hills-route: Siga um percurso
+    hills-everything: Quero tudo
+    treadmill-simple: O básico
+    treadmill-pass: Passe o tempo
+    form-cadence: Cadência
+    form-power: Correr por potência
+  runs:
+    easy: Leve
+    steady: Moderada
+    fast: Rápida
+    treadmill: Esteira
+    hills: Com morros
+  steps:
+    template: Comece de um modelo
+    watch: Seu relógio
+    layout: Layout
+    fields: Campos
+    look: Visual
+    look_sub: O padrão de todos os campos
+    ring: Anel e barra
+    ring_sub: Veja num relance como vai a corrida
+    change: Várias telas
+    change_sub: Quando trocar e em que ordem
+    fine: Ajustes finos
+    fine_sub: Unidades, suavização, fundo branco
+  device_note: A tela tem {mm} mm de largura.
+  places:
+    top: Topo
+    bottom: Base
+    middle: Meio
+    row: Linha {number}
+    graph: Gráfico
+    left: esquerda
+    centre: centro
+    right: direita
+    both: "{down}, {across}"
+  one_screen: Uma tela
+  own_short: Tem estilo próprio
+  field_of: "{number} de {count} · {where}"
+  tab_field: Campo
+  tab_style: Estilo
+  popular: Populares
+  previous: Campo anterior
+  next: Próximo campo
+  use_code: Usar este código
+  default_is: O padrão é {value}.
+  screen: Tela {number}
+  screens:
+    one: "{count} tela"
+    other: "{count} telas"
+  add_screen: Nova tela
+  play: Iniciar
+  stop: Parar
+  shake: Balançar
+  still: Segurar firme
+  actual: Tamanho real
+  enlarged: Ampliado
+  undo: Desfazer
+  size_help: Encoste o relógio na tela e arraste até os dois mostradores coincidirem. Este tem {mm} mm de largura.
+  sample: Corrida de exemplo
+  read: O menor número principal tem {mm} mm de altura neste relógio, {verdict}.
+  verdicts:
+    any: fácil de ler em qualquer ritmo
+    most: bom para a maioria das corridas
+    easy: melhor para corridas leves
+    hard: difícil de ler em movimento
+  dropped: Alguns nomes ou medidores ficam de fora para os números continuarem grandes.
+  change_place: Mudar “{name}”
+  change_own: Mudar “{name}”, que tem estilo próprio
+  graph_shows: Este gráfico mostra
+  numbers_only: Só números
+  with_graph: Com gráfico
+  graph_hint: Altitude, frequência cardíaca, ritmo, parciais, cadência ou tempo nas zonas.
+  defaults_all:
+    one: O que você escolher aqui vale para todos os campos de {count} tela. Para deixar um campo diferente, toque nele no relógio.
+    other: O que você escolher aqui vale para todos os campos das {count} telas. Para deixar um campo diferente, toque nele no relógio.
+  own_fields:
+    one: "{count} campo tem estilo próprio e não vai mudar"
+    other: "{count} campos têm estilo próprio e não vão mudar"
+  on_screen: "{name}, tela {number}"
+  match:
+    one: Voltar ao padrão
+    other: Voltar todos ao padrão
+  looks:
+    colour: Cores
+    words: Nomes
+    bold: Forte
+    icons: Ícones
+    daylight: Claro
+    plain: Simples
+  look_notes:
+    colour: Ícones, nomes e medidores
+    words: Sem ícones
+    bold: Caixas inteiras mudam de cor
+    icons: Números maiores
+    daylight: Escuro no branco
+    plain: Linhas brancas, sem cor
+  beside_each: Ao lado de cada número
+  shows:
+    both: Ambos
+    icon: Ícone
+    word: Nome
+    none: Nada
+  shows_default:
+    both: ícone e nome
+    icon: ícone
+    word: nome
+    none: nada
+  auto_as: A cor automática aparece como
+  autos:
+    gauge: Medidor
+    number: Número
+    box: Caixa toda
+    "off": Sem cor
+  autos_default:
+    gauge: medidor
+    number: número
+    box: caixa toda
+    "off": sem cor
+  lines_h: Linhas entre as seções
+  lines:
+    none: Nenhuma
+    grey: Cinza
+    white: Brancas
+    blue: Azuis
+  lines_light:
+    none: Nenhuma
+    grey: Cinza
+    white: Pretas
+    blue: Azuis
+  lines_hint: A linha some onde passaria rente a uma caixa colorida.
+  fine_tune: Ajustes finos
+  width_h: Espessura das linhas
+  widths:
+    thin: Fina
+    medium: Média
+    thick: Grossa
+  light: Fundo branco
+  light_note: Para sol forte
+  icon_colours: Ícones coloridos
+  icon_colours_note: Desative para ícones de uma cor só
+  show_units: Mostrar unidades
+  show_units_note: km, m e W depois do número
+  safe: Cores para daltonismo
+  safe_note: Vermelho e verde viram cores fáceis de distinguir
+  units_h: Distância e ritmo em
+  units:
+    watch: Do relógio
+    km: Quilômetros
+    miles: Milhas
+  smoothing_h: Suavização
+  smooth:
+    pace: Ritmo
+    heart: Frequência cardíaca
+    cadence: Cadência
+  smooth_none: Não
+  smooth_seconds: "{count} segundos"
+  correct: Botão de volta corrige a distância
+  correct_note: Ajusta para o km ou a milha mais próximo quando você aperta o botão de volta num marcador
+  ring_h: Anel na borda
+  ring_kinds:
+    none: Nenhum
+    one: Um anel
+    two: Duas metades
+  ring_shows: O anel mostra
+  ring_left: A metade esquerda mostra
+  ring_right: A metade direita mostra
+  thick: Anel grosso
+  thick_note: Mais fácil de ver, ocupa um pouco de espaço
+  thick_no: Fica fino com oito ou nove campos, para sobrar espaço para eles
+  bar_h: Barra no meio
+  goals_h: Metas
+  goal_distance: Distância, km
+  goal_time: Tempo, minutos
+  goal_pace: Ritmo-alvo por km ou milha, conforme o seu relógio
+  goal_pace_empty: Sua média
+  goal_power: Potência-alvo em watts
+  every_h: Passar para a próxima tela a cada
+  never: Nunca
+  seconds: "{count} s"
+  tap: Tocar para trocar
+  tap_note: Em telas sensíveis ao toque que repassam o toque aos campos de dados
+  jump_lap: Pular no fim de uma volta, por 10 segundos
+  jump_climb: Pular durante as subidas
+  jump_none: Não pular
+  stop_averages: Médias quando você para
+  stop_note: Ritmo, frequência cardíaca, cadência e potência mostram a média até você voltar a se mover
+  earlier: Mover para antes
+  later: Mover para depois
+  copy_screen: Duplicar
+  remove: Remover
+  follows: Este campo segue o padrão de todos os campos.
+  has_own: Este campo tem estilo próprio.
+  reset: Voltar ao padrão
+  change_defaults: Mudar o padrão
+  draw: Gráfico
+  find: Buscar nos {count} campos
+  find_label: Buscar campos
+  find_none: Nenhum campo encontrado
+  beside_it: Ao lado
+  default: Padrão
+  colour_h: Cor
+  automatic: Automática
+  more_colours: Mais cores
+  colour_name: Cor {number}
+  colour_as: Mostrar a cor como
+  graph_colour: Cores
+  colour_limits: Ajustar as cores
+  colour_from: "{colour} a partir de"
+  limits_note: Valem para todos os campos com esta regra de cores.
+  limits_reset: Restaurar os limites
+  colours:
+    white: Branco
+    grey: Cinza
+    blue: Azul
+    green: Verde
+    yellow: Amarelo
+    orange: Laranja
+    red: Vermelho
+    deepred: Vermelho-escuro
+    purple: Roxo
+  rules:
+    heart: Batimentos por minuto. Até você mudar estes valores, o relógio usa as suas zonas de frequência cardíaca.
+    cadence: Passos por minuto, nas faixas de cadência publicadas pela Garmin.
+    pace: Segundos mais lento (+) ou mais rápido (−) que o seu ritmo-alvo, ou que a sua média se você não definiu um.
+    power: Porcentagem acima (+) ou abaixo (−) da sua potência-alvo, ou da sua média se você não definiu uma.
+    slope: Porcentagem, parecida com as cores de subida da Garmin.
+    effect: Escala da Garmin de 0 a 5.
+    body: De um total de 100.
+    charge: Porcentagem.
+    warmth: Graus Celsius.
+    rain: Porcentagem.
+    daylight: Minutos até o pôr do sol.
+  code_h: Seu código de configuração
+  code_length: "{count} de {most} caracteres"
+  copy: Copiar código
+  copied: Copiado
+  copy_failed: Não foi possível copiar. Selecione o código e copie.
+  phone: Enviar ao celular
+  phone_h: Montou no computador?
+  phone_text: Aponte a câmera do celular para cá. O mesmo design abre lá, pronto para copiar.
+  copy_link: Copiar link
+  open_h: Abrir um código de configuração
+  open_text: Cole um código ou um link para continuar a partir dele. Dá para desfazer.
+  open_label: Código de configuração ou link
+  open_do: Abrir
+  open_bad: Esse não é um código de configuração completo. Copie de novo, do RP até o fim.
+  open_newer: Este código foi criado por uma versão mais nova desta página, e parte dele não pode ser mostrada aqui. Recarregue a página para ter a versão mais recente.
+  open_done: Configuração aberta.
+  close: Fechar
+  how_help: Todos os passos, com ajuda
+names:
+  groups:
+    Time and laps: Tempo e voltas
+    Distance: Distância
+    Pace and speed: Ritmo e velocidade
+    Goals and finish times: Metas e chegada
+    Heart rate: Frequência cardíaca
+    Cadence and stride: Cadência e passada
+    Power: Potência
+    Effort: Esforço
+    Hills: Subidas
+    Navigation: Navegação
+    Weather: Clima
+    Workout: Treino
+    Watch: Relógio
+  fields:
+    CLOCK: Hora do dia
+    TIMER: Cronômetro
+    ELAPSED: Tempo decorrido (com pausas)
+    MOVING_TIME: Tempo em movimento
+    STOPPED_TIME: Tempo parado
+    LAP_COUNT: Número da volta
+    LAP_TIME: Tempo da volta
+    LAST_LAP_TIME: Tempo da última volta
+    DISTANCE: Distância
+    LAP_DISTANCE: Distância da volta
+    LAST_LAP_DISTANCE: Distância da última volta
+    PACE: Ritmo
+    AVG_PACE: Ritmo médio
+    LAP_PACE: Ritmo da volta
+    LAST_LAP_PACE: Ritmo da última volta
+    ROLLING_PACE: Ritmo do último km ou milha
+    MOVING_PACE: Ritmo médio em movimento
+    BEST_PACE: Melhor ritmo
+    GRADE_PACE: Ritmo ajustado pela inclinação
+    LAP_GRADE_PACE: Ritmo ajustado da volta
+    SPEED: Velocidade
+    AVG_SPEED: Velocidade média
+    LAP_SPEED: Velocidade da volta
+    MAX_SPEED: Velocidade máxima
+    TO_GO: Distância que falta para a meta
+    AHEAD_TIME: Tempo à frente ou atrás do ritmo-alvo
+    AHEAD_DISTANCE: Distância à frente ou atrás do ritmo-alvo
+    FINISH_5K: Tempo de 5K
+    FINISH_5M: Tempo de 5 milhas
+    FINISH_10K: Tempo de 10K
+    FINISH_15K: Tempo de 15K
+    FINISH_10M: Tempo de 10 milhas
+    FINISH_HALF: Tempo de meia maratona
+    FINISH_30K: Tempo de 30K
+    FINISH_MARATHON: Tempo de maratona
+    FINISH_50K: Tempo de 50K
+    FINISH_50M: Tempo de 50 milhas
+    FINISH_100K: Tempo de 100K
+    HEART_RATE: Frequência cardíaca
+    HR_ZONE: Zona de frequência cardíaca (4.3 é um terço da zona 4)
+    HR_PERCENT_MAX: Frequência cardíaca, % do máximo
+    HR_PERCENT_RESERVE: Frequência cardíaca, % da reserva
+    AVG_HR: Frequência cardíaca média
+    MAX_HR: Frequência cardíaca máxima
+    LAP_HR: FC média da volta
+    LAST_LAP_HR: FC média da última volta
+    TIME_IN_ZONE: Tempo nesta zona cardíaca
+    BEATS_PER_UNIT: Batimentos por km ou milha
+    CADENCE: Cadência
+    AVG_CADENCE: Cadência média
+    LAP_CADENCE: Cadência média da volta
+    MAX_CADENCE: Cadência máxima
+    STRIDE: Comprimento da passada
+    POWER: Potência
+    POWER_3S: Potência, média de 3 segundos
+    POWER_10S: Potência, média de 10 segundos
+    POWER_30S: Potência, média de 30 segundos
+    AVG_POWER: Potência média
+    LAP_POWER: Potência média da volta
+    LAST_LAP_POWER: Potência média da última volta
+    MAX_POWER: Potência máxima
+    POWER_PER_KG: Potência por kg do seu peso
+    CALORIES: Calorias
+    CALORIES_PER_HOUR: Calorias por hora
+    TRAINING_EFFECT: Training Effect aeróbico
+    BODY_BATTERY: Body Battery
+    RESPIRATION: Respirações por minuto
+    ELEVATION: Altitude
+    ASCENT: Subida total
+    DESCENT: Descida total
+    LAP_ASCENT: Subida da volta
+    LAP_DESCENT: Descida da volta
+    GRADE: Inclinação (%)
+    VERTICAL_SPEED: Velocidade de subida, por hora
+    MAX_ELEVATION: Ponto mais alto
+    DIST_TO_DEST: Distância até o fim do percurso
+    DIST_TO_NEXT: Distância até o próximo ponto do percurso
+    TIME_TO_DEST: Tempo até o fim do percurso
+    ETA_DEST: Hora em que você chega ao fim
+    OFF_COURSE: Distância fora do percurso
+    HEADING: Direção
+    DIST_FROM_START: Distância até o início, em linha reta
+    DIR_TO_START: Direção do início
+    WEATHER_TEMP: Temperatura (do celular)
+    CONDITIONS: Clima (do celular)
+    WIND: Velocidade e direção do vento (do celular)
+    RAIN_CHANCE: Chance de chuva (do celular)
+    RAIN_AHEAD: Horas até a chuva ser provável (do celular)
+    SUN_NEXT: Próximo nascer ou pôr do sol
+    DAYLIGHT_LEFT: Luz do dia restante
+    WORKOUT_STEP: Etapa do treino e repetição
+    STEP_LEFT: Tempo ou distância que falta na etapa
+    BATTERY: Bateria
+    GPS: Sinal de GPS
+  layouts:
+    TWO: Dois
+    THREE: Três
+    HERO: Um grande, dois pequenos
+    FOUR: Quatro
+    SQUARE: Quatro em quadrado
+    FIVE: Cinco
+    FIVE_TOP: Cinco, um no topo
+    SIX: Seis
+    PAIRS: Três pares
+    SEVEN: Sete
+    SEVEN_ACROSS: Sete, três lado a lado
+    EIGHT: Oito
+    NINE: Nove
+    THREE_GRAPH: Três e um gráfico
+    FOUR_GRAPH: Quatro e um gráfico
+    SIX_GRAPH: Seis e um gráfico
+  graphs:
+    GRAPH_ELEVATION: Altitude, colorida pela inclinação
+    GRAPH_HEART: Frequência cardíaca, colorida por zona
+    GRAPH_PACE: Ritmo, uma barra a cada 200 m ou um oitavo de milha
+    GRAPH_SPLITS: Ritmo, uma barra por km ou milha
+    GRAPH_CADENCE: Cadência
+    GRAPH_ZONES: Tempo em cada zona cardíaca
+  rings:
+    NOTHING: Nada
+    HEART: Zonas de frequência cardíaca
+    CADENCE: Cadência
+    PACE: Ritmo em relação ao alvo
+    SLOPE: Inclinação
+    DISTANCE: Meta de distância
+    TIME: Meta de tempo
+    LAP: Este km ou milha
+    STEP: Etapa do treino
+    ZONES: Tempo em cada zona cardíaca
+    CHARGE: Bateria do relógio

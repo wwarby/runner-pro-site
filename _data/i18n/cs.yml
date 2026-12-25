@@ -1,0 +1,626 @@
+# Čeština, from en.yml: see Languages in the README
+common:
+  app: Runner Pro
+  skip: Přejít na obsah
+  menu_label: Hlavní
+  menu_open: Menu
+  brand: Runner
+  brand_pro: Pro
+  nav:
+    more: Funkce
+    fields: Pole
+    layouts: Rozvržení
+    help: Nápověda
+    setup: Navrhni si obrazovky
+    setup_short: Návrh
+    language: Jazyk
+  coming: Už brzy v Connect IQ Store
+  sharing_picture: Hodinky Garmin ukazují tempo, vzdálenost, čas, tep a kadenci, vedle nich je nápis „Your run. Your screens.“
+  footer_label: Zápatí
+  languages_label: Jazyky
+  footer_by: od
+  footer_walker: Walker Pro pro chodce
+  footer_garmin: Runner Pro není produktem společnosti Garmin ani jí není schválen. Garmin, Connect IQ, fēnix, Forerunner, epix, Venu a Body Battery jsou ochranné známky společnosti Garmin Ltd. nebo jejích dceřiných společností.
+home:
+  title: "Runner Pro: datové pole pro běžce na hodinky Garmin"
+  description: Jedno datové pole Garmin, jakákoli běžecká obrazovka. 94 polí, 16 rozvržení, živé grafy, kruhy a barevné zóny. Navrhni v prohlížeči a přenes do hodinek.
+  eyebrow: Datové pole Garmin · Na každý běh
+  h1: Tvůj běh.
+  h1_glow: Tvoje obrazovky.
+  intro: Runner Pro promění jedno datové pole Garmin v jakoukoli běžeckou obrazovku, která tě napadne. Velká, jasná čísla, která si sama mění barvu, grafy, které rostou během běhu, a až šest obrazovek, které se samy střídají.
+  start: Navrhni si obrazovky
+  picture: Běžec s čelovkou na hřebeni za prvního světla, v pozadí mlžné modré kopce
+  facts:
+    fields: polí
+    layouts: rozvržení
+    screens: obrazovek v jednom
+    watches: hodinek Garmin
+  pitch:
+    eyebrow: Bez piplání v menu hodinek
+    h2: Navrhni si obrazovky v prohlížeči.
+    text: Nastavení od Garminu na tohle není stavěné. Tady klepneš na číslo, které chceš změnit, a hned vidíš výsledek na nákresu svých hodinek.
+    cta: Otevřít editor
+  steps:
+    - title: Začni šablonou
+      text: Vyber druh běhu a potom šablonu, která ti sedí nejvíc.
+    - title: Klepni na číslo a změň ho
+      text: Jakékoli pole na jakémkoli místě, až na šesti obrazovkách.
+    - title: Vlož kód v telefonu
+      text: Celý návrh je jeden krátký kousek textu. Runner Pro ho přečte a obrazovky máš v hodinkách.
+  templates:
+    eyebrow: Šablony
+    h2: Co dneska běžíš?
+    text: "{templates} hotových sestav, od dvou obřích čísel až po „Chci všechno“. Použij je tak, jak jsou, nebo je otevři a cokoli změň."
+  more:
+    eyebrow: Víc než čísla
+    h2: Jak ti to jde, poznáš i bez čtení.
+    text: Kruhy, pruhy a barvy to za tebe ohlídají, stačí mrknout koutkem oka.
+    cards:
+      - title: Kruhy po okraji
+        text: Tepové zóny, tempo, kadence, vzdálenost nebo kroky tréninku po obvodu. Nebo kruh rozděl napůl, na každé straně jeden údaj.
+      - title: Celá políčka se rozsvítí
+        text: Políčko za číslem dostane barvu tvé zóny, takže to poznáš koutkem oka.
+      - title: Obrazovky se střídají samy
+        text: Podle časovače, na konci okruhu nebo když se cesta zvedne. Za běhu nemusíš nic mačkat.
+      - title: Tmavý i denní vzhled
+        text: Černá na bílé do ostrého slunce, bílá na černé na všechno ostatní a barvy, které rozlišíš i při barvosleposti.
+  colour:
+    h2: Barvy, které něco říkají.
+    text: Tep, tempo, kadence, výkon, sklon a další údaje se barví samy. Posuň jezdcem a zvol, jak výrazné to má být.
+    label: Tep
+    ways:
+      gauge: Malý ukazatel
+      number: Barevné číslo
+      box: Celé políčko
+      "off": Bez barvy
+  graphs:
+    eyebrow: Grafy
+    h2: Šest grafů, které se kreslí za běhu.
+    text: Každý začíná na startu, roste s tvým během a barví se podle námahy.
+    names:
+      GRAPH_ELEVATION: Nadmořská výška
+      GRAPH_HEART: Tep
+      GRAPH_SPLITS: Mezičasy
+      GRAPH_PACE: Tempo
+      GRAPH_CADENCE: Kadence
+      GRAPH_ZONES: Čas v zónách
+    each:
+      GRAPH_ELEVATION: Dosavadní kopce, obarvené podle strmosti
+      GRAPH_HEART: Tvůj tep, obarvený podle zón
+      GRAPH_SPLITS: Sloupec za každý km nebo míli, čím rychlejší, tím vyšší
+      GRAPH_PACE: Tempo po krátkých úsecích, na intervaly a zrychlení
+      GRAPH_CADENCE: Každá hodnota jako tečka v barvách kadence od Garminu
+      GRAPH_ZONES: Minuty v každé tepové zóně
+  scrub:
+    eyebrow: Vyzkoušej si to
+    h2: Projeď si běh prstem.
+    text: Tohle je vymyšlený běh, spočítaný stejně, jako by to udělaly tvoje hodinky. Grafy rostou, kruhy se plní a čísla mění barvu, když na tom záleží.
+    label: Okamžik běhu
+    value: "{distance} za {time}"
+  fields:
+    eyebrow: Pole
+    h2: Každé číslo, které může běžec chtít.
+    text: Každé má vlastní ikonu a kterékoli můžeš dát na jakékoli místo.
+  layouts:
+    eyebrow: Rozvržení
+    h2: Od dvou obřích čísel po devět.
+    text: Velikosti se počítají v milimetrech pro tvoje hodinky, takže čísla jsou co největší. Klepni na některé rozvržení a začni s ním.
+  details:
+    eyebrow: Detaily
+    h2: Maličkosti dotažené do konce.
+    cards:
+      - title: Nic se nikdy nedotýká
+        text: Text, ikony a kruhy si v každém rozvržení drží odstup. Když se číslo prodlouží, popisek nebo ukazatel mu uhne.
+      - title: Klidné tempo
+        text: Průměr tempa, tepu a kadence za tolik sekund, kolik chceš, takže čísla přestanou poskakovat.
+      - title: Tvoje vlastní zóny
+        text: Barvy tepu vycházejí ze zón, které už máš v hodinkách. Kteroukoli hranici si ale můžeš změnit.
+      - title: Okruhy, které sedí
+        text: Stiskni tlačítko okruhu u značky a Runner Pro může posunout vzdálenost na nejbližší km nebo míli.
+      - title: Časy v cíli
+        text: Uvidíš, za kolik při současném tempu doběhneš 5K, 10K, půlmaraton i delší tratě.
+      - title: Kódy, které fungují dál
+        text: Kód nastavení se otevře v každé verzi Runner Pro, starší i novější, takže si ho můžeš uložit i sdílet.
+  faq:
+    eyebrow: Otázky
+    h2: Dobré vědět.
+    items:
+      - q: Můžu to už používat?
+        a: Editor ano. Samotný Runner Pro bude už brzy v Connect IQ Store. Kódy, které si vytvoříš teď, v něm budou fungovat.
+      - q: Jak jedno datové pole ukáže celou obrazovku?
+        a: Přidáš obrazovku s rozvržením s jedním polem od firmy Garmin a vložíš do ní Runner Pro. Ten v tom prostoru vykreslí všechno.
+      - q: Kilometry, nebo míle?
+        a: Obojí. Runner Pro se řídí jednotkami v hodinkách, nebo si je zvolíš po svém.
+      - q: Potřebuju účet?
+        a: Ne, a žádné reklamy. Tvoje návrhy zůstávají v prohlížeči a v kódech, které si zkopíruješ.
+  watches_q: Na kterých hodinkách to funguje?
+  watches_a: Na 86 modelech hodinek Garmin, od fēnix 6 Pro a Forerunner 255 po ty nejnovější.
+  end:
+    h2: Přizpůsob si ho ještě před vydáním.
+    text: Editor už funguje. Postav si obrazovky hned teď a kód si schovej.
+help:
+  title: "Runner Pro nápověda: datové pole pro běžce na Garmin"
+  description: Jak přidat datové pole Runner Pro k běhu na hodinkách Garmin, vložit kód nastavení a střídat obrazovky. Plus odpovědi na časté otázky.
+  h1: Nápověda
+  intro: Jak dostat Runner Pro do hodinek a nastavit si ho podle sebe.
+  coming: Runner Pro bude už brzy v Connect IQ Store. Obrazovky si můžeš navrhnout hned a postup níže se ti bude hodit, až vyjde.
+  code_h2: Přenes návrh do hodinek
+  code_steps:
+    - Navrhni si obrazovky a stiskni Kopírovat kód.
+    - V telefonu otevři aplikaci Connect IQ Store a zvol Moje zařízení, pak Runner Pro a pak Nastavení.
+    - Vlož kód do pole „Setup code“ místo toho starého a ulož.
+    - Nové obrazovky uvidíš, až příště otevřeš běh. Pokud navrhuješ na počítači, použij Poslat do telefonu a stejnou stránku otevřeš tam.
+  add_h2: Přidej si ho k běhu
+  add_steps:
+    - V hodinkách otevři nastavení aktivity Běh a zvol Datové obrazovky.
+    - Přidej novou obrazovku, nebo uprav stávající, a vyber rozvržení s jedním polem.
+    - Do toho pole zvol Connect IQ a pak Runner Pro.
+    - Stiskni start a běž. Použij rozvržení s jedním polem, aby měl Runner Pro celou obrazovku.
+  add_note: Názvy těchto nabídek se na různých hodinkách trochu liší.
+  faq_h2: Otázky
+  faq:
+    - q: Jak zobrazím ostatní obrazovky?
+      a: Střídají se samy, každých 10 sekund, pokud si nezvolíš jiný čas. Můžeš si taky vybrat obrazovku, která se ukáže na konci okruhu nebo při stoupání. Na některých dotykových hodinkách klepnutím přepneš na další.
+    - q: Bude můj kód fungovat i dál?
+      a: Ano. Kód se otevře v každé verzi Runner Pro i tohoto webu, starší i novější. Když starší aplikace narazí na něco, co nezná, ukáže všechno ostatní a upozorní tě na aktualizaci.
+    - q: Odkud se berou tepové zóny?
+      a: Z tvých hodinek. Náhled tady používá vymyšlené zóny. Když si v editoru nastavíš vlastní hranice, použijí se místo nich.
+    - q: S čím se porovnává tempo?
+      a: S tvým dosavadním průměrem, nebo s cílovým tempem, pokud si ho nastavíš. U výkonu to funguje stejně.
+    - q: Proč pole ukazuje dvě pomlčky?
+      a: Hodinky pro něj nemají žádný údaj. Na výkon potřebuješ hodinky nebo senzor, který ho měří, počasí přichází z telefonu a pole o trase potřebují trasu.
+    - q: Proč zmizel popisek nebo ukazatel?
+      a: Čísla mají přednost. Když je na obrazovce moc plno, Runner Pro vypustí malý ukazatel a potom vymění popisek za ikonu, aby čísla zůstala čitelná.
+    - q: Moje hodinky mají hranatý displej. Bude to fungovat?
+      a: Ano, na Venu Sq 2 a Venu X1. Náhled tady kreslí jen kulaté hodinky a na tvých se z kruhu stane pruh u horního okraje.
+    - q: Co o mně víte?
+      a: Nic. Editor běží v tvém prohlížeči a sestavy se ukládají jen tam.
+setup:
+  title: Obrazovky pro běžce na hodinky Garmin | Runner Pro
+  app_name: Editor Runner Pro
+  description: Navrhni si zdarma v prohlížeči běžecké obrazovky pro hodinky Garmin. Začni šablonou, klepnutím na hodinky cokoli změň a zkopíruj kód nastavení.
+  h1: Navrhni si obrazovky
+  intro: Klepni na jakékoli číslo na hodinkách a změň ho. Až to bude ono, vlož kód do nastavení Runner Pro v telefonu.
+  coming: Aplikace už brzy vyjde. Do té doby si kód schovej.
+  noscript: Editor potřebuje JavaScript.
+  groups_label: Druh běhu
+  templates_label: Šablony
+  screens_label: Tvoje obrazovky
+  panel_label: Nastavení
+  groups:
+    everyday: Na každý den
+    easy: Volný běh
+    long: Dlouhý běh
+    progression: Stupňovaný
+    tempo: Tempo
+    intervals: Intervaly
+    hills: Kopce a trail
+    treadmill: Běžecký pás
+    form: Technika a výkon
+  templates:
+    everyday: Na každý den
+    everyday-simple: V jednoduchosti
+    everyday-seven: Sedm na očích
+    everyday-sun: Ostré slunce
+    everyday-weather: Hlídej počasí
+    everyday-everything: Chci všechno
+    easy-simple: V jednoduchosti
+    easy-zone: Drž se v zóně
+    easy-time: Jen čas
+    long-simple: V jednoduchosti
+    long-pace: Hlavně tempo
+    long-heart: Hlavně tep
+    long-finish: Kdy doběhnu?
+    long-dark: Doma před setměním
+    long-everything: Chci všechno
+    progression-simple: V jednoduchosti
+    progression-splits: Pokaždé rychleji
+    tempo-hold: Udrž tempo
+    tempo-power: Tempo a výkon
+    tempo-rings: Kruhy tepu a tempa
+    intervals-workout: Podle tréninku
+    intervals-simple: V jednoduchosti
+    intervals-track: Kola na dráze
+    intervals-walk: Běh a chůze
+    hills-climb: Do kopce
+    hills-route: Po trase
+    hills-everything: Chci všechno
+    treadmill-simple: V jednoduchosti
+    treadmill-pass: Ať to uteče
+    form-cadence: Kadence
+    form-power: Běh podle výkonu
+  runs:
+    easy: Volný běh
+    steady: Stálé tempo
+    fast: Rychlý běh
+    treadmill: Běžecký pás
+    hills: Běh v kopcích
+  steps:
+    template: Začni šablonou
+    watch: Tvoje hodinky
+    layout: Rozvržení
+    fields: Pole
+    look: Vzhled
+    look_sub: Výchozí nastavení pro všechna pole
+    ring: Kruh a pruh
+    ring_sub: Jedním pohledem uvidíš, jak ti to běží
+    change: Víc obrazovek
+    change_sub: Kdy se střídají a v jakém pořadí
+    fine: Doladění
+    fine_sub: Jednotky, vyhlazování, bílé pozadí
+  device_note: Displej má napříč {mm} mm.
+  places:
+    top: Nahoře
+    bottom: Dole
+    middle: Uprostřed
+    row: Řada {number}
+    graph: Graf
+    left: vlevo
+    centre: na středu
+    right: vpravo
+    both: "{down}, {across}"
+  one_screen: Jedna obrazovka
+  own_short: Má vlastní styl
+  field_of: "{number} z {count} · {where}"
+  tab_field: Pole
+  tab_style: Styl
+  popular: Oblíbené
+  previous: Předchozí pole
+  next: Další pole
+  use_code: Použít tento kód
+  default_is: Výchozí je {value}.
+  screen: Obrazovka {number}
+  screens:
+    other: "{count} obrazovek"
+    one: "{count} obrazovka"
+    few: "{count} obrazovky"
+  add_screen: Přidat obrazovku
+  play: Přehrát
+  stop: Zastavit
+  shake: Zatřást
+  still: Držet v klidu
+  actual: Skutečná velikost
+  enlarged: Zvětšené
+  undo: Zpět
+  size_help: Přilož hodinky k obrazovce a táhni, dokud se oba displeje nebudou shodovat. Tenhle má napříč {mm} mm.
+  sample: Ukázkový běh
+  read: Nejmenší hlavní číslo je na těchto hodinkách vysoké {mm} mm a {verdict}.
+  verdicts:
+    any: snadno se čte v jakémkoli tempu
+    most: na většinu běhů stačí
+    easy: hodí se spíš na volný běh
+    hard: za běhu se čte těžko
+  dropped: Některé popisky nebo ukazatele se vynechávají, aby čísla zůstala velká.
+  change_place: "Změnit: {name}"
+  change_own: "Změnit: {name} (má vlastní styl)"
+  graph_shows: Tento graf ukazuje
+  numbers_only: Jen čísla
+  with_graph: S grafem
+  graph_hint: Nadmořská výška, tep, tempo, mezičasy, kadence nebo čas v zónách.
+  defaults_all:
+    other: Co tady vybereš, platí pro každé pole na všech {count} obrazovkách. Chceš-li některé pole jinak, klepni na něj na hodinkách.
+    one: Co tady vybereš, platí pro každé pole na tvé obrazovce. Chceš-li některé pole jinak, klepni na něj na hodinkách.
+    few: Co tady vybereš, platí pro každé pole na všech {count} obrazovkách. Chceš-li některé pole jinak, klepni na něj na hodinkách.
+  own_fields:
+    other: "{count} polí má vlastní styl a nezmění se"
+    one: 1 pole má vlastní styl a nezmění se
+    few: "{count} pole mají vlastní styl a nezmění se"
+  on_screen: "{name}, obrazovka {number}"
+  match:
+    other: Vrátit všechna na výchozí nastavení
+    one: Vrátit na výchozí nastavení
+    few: Vrátit všechna na výchozí nastavení
+  looks:
+    colour: Barvy
+    words: Popisky
+    bold: Výrazný
+    icons: Ikony
+    daylight: Denní
+    plain: Prostý
+  look_notes:
+    colour: Ikony, popisky a ukazatele
+    words: Bez ikon
+    bold: Barví se celá políčka
+    icons: Větší čísla
+    daylight: Tmavé na bílé
+    plain: Bílé čáry, bez barev
+  beside_each: Vedle každého čísla
+  shows:
+    both: Obojí
+    icon: Ikona
+    word: Popisek
+    none: Nic
+  shows_default:
+    both: ikona a popisek
+    icon: ikona
+    word: popisek
+    none: nic
+  auto_as: Automatická barva se zobrazí jako
+  autos:
+    gauge: Ukazatel
+    number: Číslo
+    box: Celé políčko
+    "off": Vypnuto
+  autos_default:
+    gauge: ukazatel
+    number: číslo
+    box: celé políčko
+    "off": vypnuto
+  lines_h: Čáry mezi částmi
+  lines:
+    none: Žádné
+    grey: Šedé
+    white: Bílé
+    blue: Modré
+  lines_light:
+    none: Žádné
+    grey: Šedé
+    white: Černé
+    blue: Modré
+  lines_hint: Čára se vynechá tam, kde by vedla podél barevného políčka.
+  fine_tune: Doladit
+  width_h: Tloušťka čar
+  widths:
+    thin: Tenké
+    medium: Střední
+    thick: Silné
+  light: Bílé pozadí
+  light_note: Do ostrého slunce
+  icon_colours: Barevné ikony
+  icon_colours_note: Po vypnutí budou ikony jednobarevné
+  show_units: Zobrazit jednotky
+  show_units_note: km, m a W za číslem
+  safe: Barvy pro barvoslepé
+  safe_note: Červenou a zelenou nahradí barvy, které se nepletou
+  units_h: Jednotky vzdálenosti a tempa
+  units:
+    watch: Dle hodinek
+    km: Kilometry
+    miles: Míle
+  smoothing_h: Vyhlazování
+  smooth:
+    pace: Tempo
+    heart: Tep
+    cadence: Kadence
+  smooth_none: Vypnuto
+  smooth_seconds: "{count} s"
+  correct: Tlačítko okruhu opraví vzdálenost
+  correct_note: Po stisknutí tlačítka okruhu u značky ji posune na nejbližší km nebo míli
+  ring_h: Kruh po okraji
+  ring_kinds:
+    none: Žádný
+    one: Jeden kruh
+    two: Dvě poloviny
+  ring_shows: Kruh ukazuje
+  ring_left: Levá polovina ukazuje
+  ring_right: Pravá polovina ukazuje
+  thick: Silný kruh
+  thick_note: Je lépe vidět, ale zabere trochu místa
+  thick_no: Při osmi nebo devíti polích zůstane tenký, aby se vešla
+  bar_h: Pruh přes střed
+  goals_h: Cíle
+  goal_distance: Vzdálenost, km
+  goal_time: Čas, minuty
+  goal_pace: Cílové tempo na km nebo míli, podle jednotek v hodinkách
+  goal_pace_empty: Tvůj průměr
+  goal_power: Cílový výkon ve wattech
+  every_h: Střídání obrazovek
+  never: Nikdy
+  seconds: "{count} s"
+  tap: Přepínat klepnutím
+  tap_note: Na dotykových hodinkách, které klepnutí předávají datovým polím
+  jump_lap: Na konci okruhu ukázat na 10 sekund
+  jump_climb: Při stoupání ukázat
+  jump_none: Nepřepínat
+  stop_averages: Průměry při zastavení
+  stop_note: Tempo, tep, kadence a výkon ukazují průměr, dokud se zase nerozběhneš
+  earlier: Posunout dopředu
+  later: Posunout dozadu
+  copy_screen: Kopírovat
+  remove: Odstranit
+  follows: Toto pole se řídí výchozím nastavením pro všechna pole.
+  has_own: Toto pole má vlastní styl.
+  reset: Obnovit výchozí
+  change_defaults: Změnit výchozí
+  draw: Graf
+  find: Hledej ve všech {count} polích
+  find_label: Hledat pole
+  find_none: Tomu žádné pole neodpovídá
+  beside_it: Vedle čísla
+  default: Výchozí
+  colour_h: Barva
+  automatic: Automaticky
+  more_colours: Další barvy
+  colour_name: Barva {number}
+  colour_as: Barvu zobrazit jako
+  graph_colour: Barvy
+  colour_limits: Doladit barvy
+  colour_from: "{colour} od"
+  limits_note: Platí pro všechna pole s tímto pravidlem barev.
+  limits_reset: Vrátit hranice
+  colours:
+    white: Bílá
+    grey: Šedá
+    blue: Modrá
+    green: Zelená
+    yellow: Žlutá
+    orange: Oranžová
+    red: Červená
+    deepred: Tmavě červená
+    purple: Fialová
+  rules:
+    heart: Tepy za minutu. Dokud hodnoty nezměníš, hodinky používají tvoje tepové zóny.
+    cadence: Kroky za minutu v pásmech kadence, která zveřejňuje Garmin.
+    pace: O kolik sekund pomaleji (+) nebo rychleji (−) než cílové tempo, případně než tvůj průměr, pokud cíl nemáš.
+    power: O kolik procent nad (+) nebo pod (−) cílovým výkonem, případně tvým průměrem, pokud cíl nemáš.
+    slope: Procenta, blízko barvám stoupání od Garminu.
+    effect: Stupnice Garminu od 0 do 5.
+    body: Ze 100.
+    charge: Procenta.
+    warmth: Stupně Celsia.
+    rain: Procenta.
+    daylight: Minuty do západu slunce.
+  code_h: Tvůj kód nastavení
+  code_length: "{count} z {most} znaků"
+  copy: Kopírovat kód
+  copied: Zkopírováno
+  copy_failed: Kopírování se nepovedlo. Označ kód a zkopíruj ho.
+  phone: Poslat do telefonu
+  phone_h: Vzniklo to na počítači?
+  phone_text: Namiř sem foťák telefonu. Otevře se v něm stejný návrh, připravený ke zkopírování.
+  copy_link: Kopírovat odkaz
+  open_h: Otevřít kód nastavení
+  open_text: Vlož kód nebo odkaz a pokračuj v úpravách. Jde to vrátit zpět.
+  open_label: Kód nastavení nebo odkaz
+  open_do: Otevřít
+  open_bad: Tohle není celý kód nastavení. Zkopíruj ho znovu, od RP až do konce.
+  open_newer: Tento kód vznikl v novější verzi této stránky a něco z něj se tu nedá zobrazit. Obnov stránku a načte se nejnovější verze.
+  open_done: Sestava otevřena.
+  close: Zavřít
+  how_help: Celý postup v nápovědě
+names:
+  groups:
+    Time and laps: Čas a okruhy
+    Distance: Vzdálenost
+    Pace and speed: Tempo a rychlost
+    Goals and finish times: Cíle a časy v cíli
+    Heart rate: Tep
+    Cadence and stride: Kadence a krok
+    Power: Výkon
+    Effort: Námaha
+    Hills: Kopce
+    Navigation: Navigace
+    Weather: Počasí
+    Workout: Trénink
+    Watch: Hodinky
+  fields:
+    CLOCK: Denní čas
+    TIMER: Stopky
+    ELAPSED: Uplynulý čas (včetně pauz)
+    MOVING_TIME: Čas v pohybu
+    STOPPED_TIME: Čas stání
+    LAP_COUNT: Číslo okruhu
+    LAP_TIME: Čas okruhu
+    LAST_LAP_TIME: Čas posl. okruhu
+    DISTANCE: Vzdálenost
+    LAP_DISTANCE: Vzdálenost okruhu
+    LAST_LAP_DISTANCE: Vzdál. posl. okruhu
+    PACE: Tempo
+    AVG_PACE: Průměrné tempo
+    LAP_PACE: Tempo okruhu
+    LAST_LAP_PACE: Tempo posl. okruhu
+    ROLLING_PACE: Tempo za poslední km nebo míli
+    MOVING_PACE: Průměrné tempo v pohybu
+    BEST_PACE: Nejlepší tempo
+    GRADE_PACE: Tempo upravené podle sklonu
+    LAP_GRADE_PACE: Tempo okruhu dle sklonu
+    SPEED: Rychlost
+    AVG_SPEED: Průměrná rychlost
+    LAP_SPEED: Rychlost okruhu
+    MAX_SPEED: Max. rychlost
+    TO_GO: Zbývá do cílové vzdálenosti
+    AHEAD_TIME: Časový náskok nebo ztráta na cílové tempo
+    AHEAD_DISTANCE: Náskok nebo ztráta vzdálenosti na cílové tempo
+    FINISH_5K: Čas na 5K
+    FINISH_5M: Čas na 5 mil
+    FINISH_10K: Čas na 10K
+    FINISH_15K: Čas na 15K
+    FINISH_10M: Čas na 10 mil
+    FINISH_HALF: Čas půlmaratonu
+    FINISH_30K: Čas na 30K
+    FINISH_MARATHON: Čas maratonu
+    FINISH_50K: Čas na 50K
+    FINISH_50M: Čas na 50 mil
+    FINISH_100K: Čas na 100K
+    HEART_RATE: Tep
+    HR_ZONE: Tepová zóna (4.3 je třetina zóny 4)
+    HR_PERCENT_MAX: Tep, % maxima
+    HR_PERCENT_RESERVE: Tep, % rezervy
+    AVG_HR: Průměrný tep
+    MAX_HR: Max. tep
+    LAP_HR: Průměrný tep okruhu
+    LAST_LAP_HR: Průměrný tep posl. okruhu
+    TIME_IN_ZONE: Čas v této tepové zóně
+    BEATS_PER_UNIT: Údery srdce na km nebo míli
+    CADENCE: Kadence
+    AVG_CADENCE: Průměrná kadence
+    LAP_CADENCE: Průměrná kadence okruhu
+    MAX_CADENCE: Max. kadence
+    STRIDE: Délka kroku
+    POWER: Výkon
+    POWER_3S: Výkon, průměr za 3 s
+    POWER_10S: Výkon, průměr za 10 s
+    POWER_30S: Výkon, průměr za 30 s
+    AVG_POWER: Průměrný výkon
+    LAP_POWER: Průměrný výkon okruhu
+    LAST_LAP_POWER: Průměrný výkon posl. okruhu
+    MAX_POWER: Max. výkon
+    POWER_PER_KG: Výkon na kg tvé váhy
+    CALORIES: Kalorie
+    CALORIES_PER_HOUR: Kalorie za hodinu
+    TRAINING_EFFECT: Aerobní Training Effect
+    BODY_BATTERY: Body Battery
+    RESPIRATION: Dechy za minutu
+    ELEVATION: Nadmořská výška
+    ASCENT: Celkové stoupání
+    DESCENT: Celkové klesání
+    LAP_ASCENT: Stoupání okruhu
+    LAP_DESCENT: Klesání okruhu
+    GRADE: Sklon (%)
+    VERTICAL_SPEED: Rychlost stoupání za hodinu
+    MAX_ELEVATION: Nejvyšší bod
+    DIST_TO_DEST: Vzdálenost do cíle trasy
+    DIST_TO_NEXT: Vzdálenost k dalšímu bodu trasy
+    TIME_TO_DEST: Čas do cíle trasy
+    ETA_DEST: Kdy budeš v cíli
+    OFF_COURSE: Odchylka od trasy
+    HEADING: Kurz
+    DIST_FROM_START: Vzdálenost od startu vzdušnou čarou
+    DIR_TO_START: Směr ke startu
+    WEATHER_TEMP: Teplota (z telefonu)
+    CONDITIONS: Počasí (z telefonu)
+    WIND: Rychlost a směr větru (z telefonu)
+    RAIN_CHANCE: Pravděpodobnost deště (z telefonu)
+    RAIN_AHEAD: Hodiny do pravděpodobného deště (z telefonu)
+    SUN_NEXT: Příští východ nebo západ slunce
+    DAYLIGHT_LEFT: Zbývá denního světla
+    WORKOUT_STEP: Krok tréninku a opakování
+    STEP_LEFT: Zbývající čas nebo vzdálenost v kroku
+    BATTERY: Baterie
+    GPS: Signál GPS
+  layouts:
+    TWO: Dvě
+    THREE: Tři
+    HERO: Jedno velké, dvě malá
+    FOUR: Čtyři
+    SQUARE: Čtyři do čtverce
+    FIVE: Pět
+    FIVE_TOP: Pět, jedno nahoře
+    SIX: Šest
+    PAIRS: Tři dvojice
+    SEVEN: Sedm
+    SEVEN_ACROSS: Sedm, tři vedle sebe
+    EIGHT: Osm
+    NINE: Devět
+    THREE_GRAPH: Tři a graf
+    FOUR_GRAPH: Čtyři a graf
+    SIX_GRAPH: Šest a graf
+  graphs:
+    GRAPH_ELEVATION: Nadmořská výška, barvy podle sklonu
+    GRAPH_HEART: Tep, barvy podle zón
+    GRAPH_PACE: Tempo, sloupec po 200 m nebo osmině míle
+    GRAPH_SPLITS: Tempo, sloupec za každý km nebo míli
+    GRAPH_CADENCE: Kadence
+    GRAPH_ZONES: Čas v každé tepové zóně
+  rings:
+    NOTHING: Nic
+    HEART: Tepové zóny
+    CADENCE: Kadence
+    PACE: Tempo oproti cíli
+    SLOPE: Sklon
+    DISTANCE: Cílová vzdálenost
+    TIME: Cílový čas
+    LAP: Tento km nebo míle
+    STEP: Krok tréninku
+    ZONES: Čas v každé tepové zóně
+    CHARGE: Baterie hodinek

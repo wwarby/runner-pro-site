@@ -4,6 +4,8 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { dirname, extname, join, normalize } from 'node:path';
 import { test } from 'node:test';
 import { gzipSync } from 'node:zlib';
+import { parse } from 'yaml';
+import { languages, width } from '../scripts/languages.js';
 
 const SITE = join(import.meta.dirname, '../_site'), ADDRESS = 'https://runner-pro.wwarby.com';
 const files = readdirSync(SITE, { recursive: true }).filter(f => statSync(join(SITE, f)).isFile()).map(f => f.replaceAll('\\', '/'));
@@ -12,10 +14,13 @@ const pages = Object.fromEntries(files.filter(f => f.endsWith('.html')).map(f =>
 const found = Object.entries(pages).filter(([f]) => f !== '404.html');
 const plain = html => html.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 const all = (html, pattern) => [...html.matchAll(pattern)].map(m => plain(m[1]));
+// Which language a page is in, and its words
+const languageOf = f => languages.find(l => l.slug && f.startsWith(`${l.slug}/`)) ?? languages[0];
+const words = Object.fromEntries(languages.map(l => [l.code, parse(readFileSync(join(SITE, `../_data/i18n/${l.code}.yml`), 'utf8'))]));
 const meta = (html, name) => all(html, new RegExp(`<meta (?:name|property)="${name}" content="([^"]*)"`, 'g'));
 
 test('the pages are the ones we expect', () => {
-  assert.deepEqual(Object.keys(pages).sort(), ['404.html', 'help/index.html', 'index.html', 'setup/index.html']);
+  assert.deepEqual(Object.keys(pages).sort(), ['404.html', ...languages.flatMap(({ slug }) => ['', 'help/', 'setup/'].map(path => `${slug && `${slug}/`}${path}index.html`))].sort());
   assert.equal(read('CNAME').trim(), new URL(ADDRESS).hostname);
   for (const f of files) assert.ok(!/node_modules|tests\/|scripts\/|scratch|README|package/.test(f), `${f} is not for visitors`);
 });
@@ -50,8 +55,8 @@ test('everything a page will need is asked for at the start', () => {
 
 test('titles and descriptions fit what search results show, and differ', () => {
   const titles = found.map(([, html]) => all(html, /<title>([^<]*)<\/title>/g)[0]), descriptions = found.map(([, html]) => meta(html, 'description')[0]);
-  for (const title of titles) assert.ok(title.length >= 30 && title.length <= 60 && /Garmin/.test(title) && /Runner Pro/.test(title), title);
-  for (const text of descriptions) assert.ok(text.length >= 110 && text.length <= 160 && /Garmin/.test(text), `${text.length}: ${text}`);
+  for (const title of titles) assert.ok(width(title) >= 25 && width(title) <= 60 && /Garmin/.test(title) && /Runner Pro/.test(title), title);
+  for (const text of descriptions) assert.ok(width(text) >= 100 && width(text) <= 160 && /Garmin/.test(text), `${width(text)}: ${text}`);
   assert.equal(new Set(titles).size, titles.length);
   assert.equal(new Set(descriptions).size, descriptions.length);
 });
@@ -64,6 +69,14 @@ test('each page says which address is its own, and the sitemap lists them all', 
     return address;
   });
   assert.deepEqual(all(read('sitemap.xml'), /<loc>([^<]*)<\/loc>/g).sort(), own.sort());
+  // Each page names itself and every other language, in its head and in the sitemap
+  for (const [f, html] of found) {
+    const path = f.replace('index.html', '').replace(new RegExp(`^${languageOf(f).slug || '-'}/`), '');
+    const wanted = [...languages.map(l => [l.hreflang, `${ADDRESS}/${l.slug && `${l.slug}/`}${path}`]), ['x-default', `${ADDRESS}/${path}`]];
+    const links = text => [...text.matchAll(/rel="alternate" hreflang="([^"]*)" href="([^"]*)"/g)].map(m => m.slice(1));
+    assert.deepEqual(links(html), wanted, f);
+    assert.deepEqual(links(read('sitemap.xml').split('<url>').find(x => x.startsWith(`<loc>${ADDRESS}/${f.replace('index.html', '')}</loc>`))), wanted, f);
+  }
   assert.match(read('robots.txt'), new RegExp(`Sitemap: ${ADDRESS}/sitemap.xml`));
   assert.ok(!/Disallow: \S/.test(read('robots.txt')));
 });
@@ -116,14 +129,14 @@ test('pictures have words and a size, so nothing jumps', () => {
 
 test('no words are missing, left as they were typed or give away what they should not', () => {
   for (const [f, html] of Object.entries(pages)) {
-    assert.ok(!/\{\{|\{%|%\}|Liquid|lorem|TODO|undefined/i.test(html.replace(/<script[\s\S]*?<\/script>/g, '')), f);
+    assert.ok(!/\{\{|\{%|%\}|Liquid|lorem|undefined/i.test(html.replace(/<script[\s\S]*?<\/script>/g, '')) && !/\bTODO\b/.test(html), f);
     assert.ok(!/<(h[1-6]|p|a|button|title|li|span class="(?:label|name))[^>]*>\s*<\/\1>/.test(html.replace(/<(p|h\d) [^>]*id="[^"]*"[^>]*><\/\1>/g, '').replace(/<button [^>]*aria-label[^>]*><\/button>/g, '')), `${f} has an empty piece of text`);
-    assert.match(html, /<html lang="en">/);
+    assert.ok(html.includes(`<html lang="${languageOf(f).hreflang}" dir="${languageOf(f).dir}">`), f);
   }
 });
 
 test('until the app is out every page says so, and none links to a store', () => {
-  for (const [f, html] of found) { assert.match(html, /coming soon/i, f); assert.ok(!/apps\.garmin\.com/.test(html), f); }
+  for (const [f, html] of found) { const { common, help, setup } = words[languageOf(f).code]; assert.ok([common.coming, help.coming, setup.coming].some(text => plain(html).includes(text)), f); assert.ok(!/apps\.garmin\.com/.test(html), f); }
 });
 
 test('every word the scripts ask for is in the page', () => {

@@ -1,0 +1,30 @@
+# Every language the site is in, in the order of the language menu: the Connect IQ Store's, with one Portuguese.
+# code = file in _data/i18n, hreflang = what browsers and search engines call it, slug = its folder (English is at the
+# root), locale = for shared links, dir = reading direction. To add one, see Languages in the README.
+- { code: en,      hreflang: en,      slug: "",      name: English,          locale: en_GB, dir: ltr }
+- { code: id,      hreflang: id,      slug: id,      name: Bahasa Indonesia, locale: id_ID, dir: ltr }
+- { code: ms,      hreflang: ms,      slug: ms,      name: Bahasa Melayu,    locale: ms_MY, dir: ltr }
+- { code: cs,      hreflang: cs,      slug: cs,      name: Čeština,          locale: cs_CZ, dir: ltr }
+- { code: da,      hreflang: da,      slug: da,      name: Dansk,            locale: da_DK, dir: ltr }
+- { code: de,      hreflang: de,      slug: de,      name: Deutsch,          locale: de_DE, dir: ltr }
+- { code: es,      hreflang: es,      slug: es,      name: Español,          locale: es_ES, dir: ltr }
+- { code: fr,      hreflang: fr,      slug: fr,      name: Français,         locale: fr_FR, dir: ltr }
+- { code: hr,      hreflang: hr,      slug: hr,      name: Hrvatski,         locale: hr_HR, dir: ltr }
+- { code: it,      hreflang: it,      slug: it,      name: Italiano,         locale: it_IT, dir: ltr }
+- { code: hu,      hreflang: hu,      slug: hu,      name: Magyar,           locale: hu_HU, dir: ltr }
+- { code: nl,      hreflang: nl,      slug: nl,      name: Nederlands,       locale: nl_NL, dir: ltr }
+- { code: "no",    hreflang: nb,      slug: "no",    name: Norsk,            locale: nb_NO, dir: ltr }
+- { code: pl,      hreflang: pl,      slug: pl,      name: Polski,           locale: pl_PL, dir: ltr }
+- { code: pt,      hreflang: pt,      slug: pt,      name: Português,        locale: pt_BR, dir: ltr }
+- { code: sk,      hreflang: sk,      slug: sk,      name: Slovenčina,       locale: sk_SK, dir: ltr }
+- { code: sl,      hreflang: sl,      slug: sl,      name: Slovenščina,      locale: sl_SI, dir: ltr }
+- { code: fi,      hreflang: fi,      slug: fi,      name: Suomi,            locale: fi_FI, dir: ltr }
+- { code: sv,      hreflang: sv,      slug: sv,      name: Svenska,          locale: sv_SE, dir: ltr }
+- { code: el,      hreflang: el,      slug: el,      name: Ελληνικά,         locale: el_GR, dir: ltr }
+- { code: ru,      hreflang: ru,      slug: ru,      name: Русский,          locale: ru_RU, dir: ltr }
+- { code: he,      hreflang: he,      slug: he,      name: עברית,            locale: he_IL, dir: rtl }
+- { code: th,      hreflang: th,      slug: th,      name: ไทย,              locale: th_TH, dir: ltr }
+- { code: ja,      hreflang: ja,      slug: ja,      name: 日本語,            locale: ja_JP, dir: ltr }
+- { code: ko,      hreflang: ko,      slug: ko,      name: 한국어,            locale: ko_KR, dir: ltr }
+- { code: zh-Hans, hreflang: zh-Hans, slug: zh-hans, name: 简体中文,          locale: zh_CN, dir: ltr }
+- { code: zh-Hant, hreflang: zh-Hant, slug: zh-hant, name: 繁體中文,          locale: zh_TW, dir: ltr }

@@ -8,7 +8,7 @@ import icons from './icons.js';
 import watches from './watches.js';
 import { qrcode } from './qrcode.js';
 import { afterPaint, makeQueue, whenFontIsReady } from './later.js';
-import { plural, t } from './text.js';
+import { decimal, plural, simple, t } from './text.js';
 
 const $ = selector => document.querySelector(selector), copy = value => JSON.parse(JSON.stringify(value));
 const SAVED = 'runner-pro-setup', SIZE = 'runner-pro-pixels-per-mm', PAGE = document.body.dataset.address;
@@ -68,7 +68,7 @@ function drawFace() {
     describe: p => t(S.ownStyle(p) ? 'change_own' : 'change_place', { name: nameOf(p) }) });
   keepFocus($('#watch'), () => { $('#watch').innerHTML = face.svg; });
   const size = face.smallest, verdict = size >= 4.4 ? 'any' : size >= 3.25 ? 'most' : size >= 2.6 ? 'easy' : 'hard';
-  const words = t('read', { mm: size.toFixed(1), verdict: t(`verdicts.${verdict}`) }) + (face.dropped ? ` ${t('dropped')}` : '');
+  const words = t('read', { mm: decimal(size), verdict: t(`verdicts.${verdict}`) }) + (face.dropped ? ` ${t('dropped')}` : '');
   if ($('#read').textContent !== words) $('#read').textContent = words;
 }
 
@@ -135,7 +135,7 @@ function draw() {
   $('#undo').disabled = !past.length;
   $('#run').value = ui.run;
   $('#device').value = watch;
-  $('#device-note').textContent = t('device_note', { mm: mm().toFixed(1) });
+  $('#device-note').textContent = t('device_note', { mm: decimal(mm()) });
   $('#code').textContent = $('#quick-code').textContent = code;
   $('#length').textContent = t('code_length', { count: code.length, most: S.LONGEST });
   drawFace();
@@ -306,10 +306,10 @@ function limits(rule) {
 
 // Every field with what it would show at this moment of the run
 function fieldSections() {
-  const wanted = search.trim().toLowerCase(), groups = new Map(), { fields } = now();
+  const wanted = simple(search.trim()), groups = new Map(), { fields } = now();
   const option = field => button('field', field.key, `${icon(field.icon)}<span>${escape(field.name)}</span><span class="sample">${escape(fields[field.key]?.text ?? '')}</span>`, { on: false, more: 'class="option"' });
   for (const field of Object.values(S.FIELDS)) {
-    if (wanted && !`${field.name} ${field.label} ${field.group}`.toLowerCase().includes(wanted)) continue;
+    if (wanted && !simple(`${field.name} ${field.label} ${field.group}`).includes(wanted)) continue;
     groups.set(field.group, (groups.get(field.group) ?? '') + option(field));
   }
   const popular = wanted ? [] : [[t('popular'), POPULAR.map(key => option(S.FIELDS[key])).join('')]];
@@ -454,7 +454,7 @@ function drawSize() {
   const face = mm() * pixelsPerMm;
   $('#case').style.width = actual ? `min(100%, ${(face * 1.1).toFixed(1)}px)` : '';
   $('#sizer').hidden = !actual;
-  $('#size-help').textContent = t('size_help', { mm: mm().toFixed(1) });
+  $('#size-help').textContent = t('size_help', { mm: decimal(mm()) });
   $('#pixels').value = pixelsPerMm;
 }
 $('#actual').onclick = () => { actual = !actual; press('#actual', actual, actual ? 'enlarged' : 'actual'); draw(); };

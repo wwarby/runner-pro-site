@@ -1,0 +1,618 @@
+# 繁體中文, from en.yml: see Languages in the README
+common:
+  app: Runner Pro
+  skip: 跳到主要內容
+  menu_label: 主選單
+  menu_open: 選單
+  brand: Runner
+  brand_pro: Pro
+  nav:
+    more: 功能
+    fields: 欄位
+    layouts: 版面
+    help: 說明
+    setup: 設計你的畫面
+    setup_short: 設計
+    language: 語言
+  coming: 即將在 Connect IQ Store 上架
+  sharing_picture: 一支 Garmin 手錶顯示配速、距離、時間、心率和步頻，旁邊寫著「Your run. Your screens.」
+  footer_label: 頁尾
+  languages_label: 語言
+  footer_by: 作者
+  footer_walker: Walker Pro，給健走的你
+  footer_garmin: Runner Pro 並非由 Garmin 製作，也未獲 Garmin 背書。Garmin、Connect IQ、fēnix、Forerunner、epix、Venu 和 Body Battery 是 Garmin Ltd. 或其子公司的商標。
+home:
+  title: Runner Pro：Garmin 跑者的跑步資料欄位
+  description: 一個 Garmin 資料欄位，變出任何跑步畫面。94 個欄位、16 種版面、即時圖表、圓環和區間顏色。在瀏覽器裡設計，再複製到你的手錶。
+  eyebrow: Garmin 資料欄位 · 每一種跑法
+  h1: 你的跑步，
+  h1_glow: 你的畫面。
+  intro: Runner Pro 把一個 Garmin 資料欄位，變成你想得到的任何跑步畫面。又大又清楚、會自己變色的數字，邊跑邊長的圖表，還有最多六個自動切換的畫面。
+  start: 設計你的畫面
+  picture: 一位戴著頭燈的跑者在晨光中的稜線上，遠方是霧氣繚繞的藍色山巒
+  facts:
+    fields: 個欄位
+    layouts: 種版面
+    screens: 個畫面合一
+    watches: 款 Garmin 手錶
+  pitch:
+    eyebrow: 不必在手錶選單裡摸索
+    h2: 在瀏覽器裡設計你的畫面。
+    text: Garmin 的設定畫面本來就不是為這種事做的。在這裡，點一下想改的數字，就能在你那款手錶的圖樣上馬上看到結果。
+    cta: 開啟設計工具
+  steps:
+    - title: 從範本開始
+      text: 先選跑步類型，再挑最像你的那一個。
+    - title: 點數字就能改
+      text: 任何欄位、任何位置，最多六個畫面。
+    - title: 在手機上貼上設定碼
+      text: 整份設計就是一小段文字。Runner Pro 讀取後，畫面就出現在你的手錶上。
+  templates:
+    eyebrow: 範本
+    h2: 今天要怎麼跑？
+    text: "{templates} 組現成畫面，從兩個超大數字到「全部都給我」。直接使用，或打開後隨你修改。"
+  more:
+    eyebrow: 不只是數字
+    h2: 什麼都不用讀，就知道跑得如何。
+    text: 圓環、橫條和顏色幫你搞定，用眼角餘光就夠了。
+    cards:
+      - title: 沿著錶緣的圓環
+        text: 在錶緣顯示心率區間、配速、步頻、距離或訓練步驟。也可以分成兩半，一邊一個。
+      - title: 整框亮起
+        text: 數字後方的框會變成目前區間的顏色，眼角一掃就知道。
+      - title: 自動切換的畫面
+        text: 定時切換、每圈結束時切換，或路面開始上坡時切換。跑到一半不必按任何按鍵。
+      - title: 深色或日光
+        text: 大太陽下用白底黑字，其他時候用黑底白字。就算你有色盲，顏色也分得清楚。
+  colour:
+    h2: 有意義的顏色。
+    text: 心率、配速、步頻、功率、坡度等等都會自己變色。拖曳滑桿看看，再決定顏色要多醒目。
+    label: 心率
+    ways:
+      gauge: 小儀表
+      number: 彩色數字
+      box: 整框
+      "off": 不上色
+  graphs:
+    eyebrow: 圖表
+    h2: 六種圖表，邊跑邊畫。
+    text: 每一張都從起跑線開始，隨著你的腳步延伸，並依強度上色。
+    names:
+      GRAPH_ELEVATION: 海拔
+      GRAPH_HEART: 心率
+      GRAPH_SPLITS: 分段
+      GRAPH_PACE: 配速
+      GRAPH_CADENCE: 步頻
+      GRAPH_ZONES: 各區間時間
+    each:
+      GRAPH_ELEVATION: 一路跑過的起伏，依陡峭程度上色
+      GRAPH_HEART: 你的心率，依區間上色
+      GRAPH_SPLITS: 每公里或每英里一根長條，越快越高
+      GRAPH_PACE: 以短距離呈現配速，適合間歇和加速
+      GRAPH_CADENCE: 每筆讀數畫成一個點，採用 Garmin 的步頻配色
+      GRAPH_ZONES: 在各心率區間待了幾分鐘
+  scrub:
+    eyebrow: 試試看
+    h2: 拖曳看完一趟跑步。
+    text: 這是一趟虛構的跑步，計算方式和你的手錶一樣。圖表延伸、圓環填滿，數字在關鍵時刻變色。
+    label: 跑步中的時間點
+    value: "{time} 跑了 {distance}"
+  fields:
+    eyebrow: 欄位
+    h2: 跑者想看的數字，通通有。
+    text: 每一項都有專屬圖示，而且放哪裡都行。
+  layouts:
+    eyebrow: 版面
+    h2: 從兩個超大數字到九個。
+    text: 尺寸依你的手錶以公釐計算，讓數字大到不能再大。點一個版面，就從它開始。
+  details:
+    eyebrow: 細節
+    h2: 小地方，也做到位。
+    cards:
+      - title: 絕不互相碰到
+        text: 不管哪種版面，文字、圖示和圓環都保持距離。數字變長時，文字或儀表會自動讓位。
+      - title: 穩定的配速
+        text: 配速、心率和步頻可以取任意秒數的平均，數字不再跳來跳去。
+      - title: 你自己的區間
+        text: 心率顏色沿用手錶上原有的區間。想改哪個界限都可以。
+      - title: 圈數對得上
+        text: 跑到里程標示時按下計圈鍵，Runner Pro 就能把距離修正到最近的整公里或整英里。
+      - title: 完賽時間
+        text: 照目前配速跑下去，5K、10K、半馬等幾時能完賽，一看就知道。
+      - title: 一直能用的設定碼
+        text: 不論新舊版本的 Runner Pro，都能打開設定碼，所以你可以放心保存和分享。
+  faq:
+    eyebrow: 常見問題
+    h2: 先知道一下。
+    items:
+      - q: 現在就能用嗎？
+        a: 設計工具可以。Runner Pro 本身即將在 Connect IQ Store 上架。你現在做的設定碼，上架後就能用。
+      - q: 一個資料欄位怎麼能顯示整個畫面？
+        a: 用 Garmin 的單欄位版面新增一個畫面，再把 Runner Pro 放進去。那塊空間裡的內容全都由它繪製。
+      - q: 用公里還是英里？
+        a: 都可以。Runner Pro 會跟隨手錶的單位，你也可以自己選。
+      - q: 需要帳號嗎？
+        a: 不需要，也沒有廣告。你的設計只存在瀏覽器和你複製的設定碼裡。
+  watches_q: 支援哪些手錶？
+  watches_a: 86 款 Garmin 手錶，從 fēnix 6 Pro 和 Forerunner 255 到最新機型。
+  end:
+    h2: 還沒上架，就先打造你的版本。
+    text: 設計工具已經可以用了。現在就排好你的畫面，把設定碼收好。
+help:
+  title: Runner Pro 說明：設定 Garmin 跑步資料欄位
+  description: 如何在 Garmin 手錶的跑步活動中加入 Runner Pro 資料欄位、貼上設定碼、在不同畫面之間切換，以及常見問題的詳細解答。
+  h1: 說明
+  intro: 把 Runner Pro 裝上手錶，調成你想要的樣子。
+  coming: Runner Pro 即將在 Connect IQ Store 上架。你現在就能先設計畫面，下面的步驟等上架後就用得到。
+  code_h2: 把設計放到手錶上
+  code_steps:
+    - 設計好畫面，按下「複製設定碼」。
+    - 在手機上打開 Connect IQ Store 應用程式，選擇「我的裝置」，再選 Runner Pro，然後選「設定」。
+    - 把設定碼貼到「Setup code」欄位，取代舊的內容，然後儲存。
+    - 下次開啟跑步活動，新畫面就在那裡了。如果你是在電腦上設計的，可以用「傳到手機」在手機上打開同一個頁面。
+  add_h2: 加到你的跑步活動
+  add_steps:
+    - 在手錶上開啟跑步活動的設定，選擇「資料畫面」。
+    - 新增一個畫面，或編輯現有畫面，並選擇單欄位版面。
+    - 在該欄位選擇 Connect IQ，再選 Runner Pro。
+    - 按下開始鍵就開跑。請使用單欄位版面，Runner Pro 才能用到整個畫面。
+  add_note: 這些選單的名稱在不同手錶上略有差異。
+  faq_h2: 常見問題
+  faq:
+    - q: 怎麼看其他畫面？
+      a: 畫面會自動切換，預設每 10 秒一次，你也可以改成別的時間。還能指定在每圈結束時或爬坡時顯示某個畫面。部分觸控手錶點一下就會顯示下一個。
+    - q: 我的設定碼以後還能用嗎？
+      a: 可以。不論新舊版本的 Runner Pro 和本網站，都能打開設定碼。如果舊版應用程式遇到不認得的內容，會照常顯示其他部分，並告訴你有更新。
+    - q: 心率區間是從哪裡來的？
+      a: 來自你的手錶。這裡的預覽用的是虛構的區間。如果你在設計工具裡自訂了界限，就會改用你的設定。
+    - q: 配速是跟什麼比較？
+      a: 跟你目前為止的平均比較；如果設了目標配速，就跟目標比較。功率也是一樣。
+    - q: 為什麼某個欄位顯示兩條橫線？
+      a: 因為手錶沒有它的讀數。功率需要能測量功率的手錶或感測器，天氣來自手機，路線相關欄位則需要先有路線。
+    - q: 為什麼文字或儀表不見了？
+      a: 數字優先。畫面太擠時，Runner Pro 會先拿掉小儀表，再把文字換成圖示，讓數字保持清楚易讀。
+    - q: 我的手錶是方形螢幕，能用嗎？
+      a: 可以，Venu Sq 2 和 Venu X1 都能用。這裡的預覽只畫圓形錶面，在你的手錶上，圓環會變成頂端的一條色帶。
+    - q: 你知道我哪些資料？
+      a: 什麼都不知道。設計工具在你的瀏覽器裡執行，你的畫面組合也只存在那裡。
+setup:
+  title: 設計 Garmin 跑步資料畫面 | Runner Pro 跑者工具
+  app_name: Runner Pro 設計工具
+  description: 在瀏覽器裡免費設計你 Garmin 手錶上的跑步資料畫面。先從範本開始，點一下手錶圖樣就能修改，滿意後複製你的設定碼。
+  h1: 設計你的畫面
+  intro: 點手錶上的任一數字就能修改。滿意之後，在手機上把設定碼貼到 Runner Pro 的設定裡。
+  coming: 應用程式即將推出。先把設定碼收好，到時候就能用。
+  noscript: 設計工具需要 JavaScript 才能使用。
+  groups_label: 跑步類型
+  templates_label: 範本
+  screens_label: 你的畫面
+  panel_label: 設定
+  groups:
+    everyday: 日常
+    easy: 輕鬆跑
+    long: 長距離
+    progression: 漸速跑
+    tempo: 節奏跑
+    intervals: 間歇跑
+    hills: 山路與越野
+    treadmill: 跑步機
+    form: 跑姿與功率
+  templates:
+    everyday: 日常
+    everyday-simple: 簡單就好
+    everyday-seven: 七項一眼看
+    everyday-sun: 大太陽
+    everyday-weather: 留意天氣
+    everyday-everything: 全部都給我
+    easy-simple: 簡單就好
+    easy-zone: 守住區間
+    easy-time: 只看時間
+    long-simple: 簡單就好
+    long-pace: 專注配速
+    long-heart: 專注心率
+    long-finish: 何時完賽？
+    long-dark: 天黑前到家
+    long-everything: 全部都給我
+    progression-simple: 簡單就好
+    progression-splits: 越跑越快
+    tempo-hold: 穩住配速
+    tempo-power: 配速與功率
+    tempo-rings: 心率配速環
+    intervals-workout: 跟著課表跑
+    intervals-simple: 簡單就好
+    intervals-track: 田徑場分圈
+    intervals-walk: 跑走交替
+    hills-climb: 爬坡畫面
+    hills-route: 跟著路線
+    hills-everything: 全部都給我
+    treadmill-simple: 簡單就好
+    treadmill-pass: 打發時間
+    form-cadence: 步頻
+    form-power: 看功率跑
+  runs:
+    easy: 輕鬆跑
+    steady: 穩定跑
+    fast: 快速跑
+    treadmill: 跑步機
+    hills: 丘陵跑
+  steps:
+    template: 從範本開始
+    watch: 你的手錶
+    layout: 版面
+    fields: 欄位
+    look: 外觀
+    look_sub: 所有欄位的預設值
+    ring: 圓環與橫條
+    ring_sub: 一眼掌握跑步狀況
+    change: 多個畫面
+    change_sub: 何時切換，以及先後順序
+    fine: 微調
+    fine_sub: 單位、平滑、白色背景
+  device_note: 螢幕寬 {mm} mm。
+  places:
+    top: 上方
+    bottom: 下方
+    middle: 中間
+    row: 第 {number} 列
+    graph: 圖表
+    left: 左側
+    centre: 中央
+    right: 右側
+    both: "{down}，{across}"
+  one_screen: 單一畫面
+  own_short: 有自己的樣式
+  field_of: "{number}/{count} · {where}"
+  tab_field: 欄位
+  tab_style: 樣式
+  popular: 熱門
+  previous: 上一個欄位
+  next: 下一個欄位
+  use_code: 使用這組設定碼
+  default_is: 預設為{value}。
+  screen: 畫面 {number}
+  screens:
+    other: "{count} 個畫面"
+  add_screen: 新增畫面
+  play: 播放
+  stop: 停止
+  shake: 晃動
+  still: 保持不動
+  actual: 實際大小
+  enlarged: 放大顯示
+  undo: 復原
+  size_help: 把手錶貼近螢幕比對，拖曳到兩邊顯示的大小一致。這款寬 {mm} mm。
+  sample: 範例跑步
+  read: 在這款手錶上，最小的主要數字高 {mm} mm，{verdict}。
+  verdicts:
+    any: 任何配速都好讀
+    most: 大多數跑步都夠清楚
+    easy: 比較適合輕鬆跑
+    hard: 跑動中很難看清
+  dropped: 為了讓數字保持夠大，省略了部分文字或儀表。
+  change_place: 變更「{name}」
+  change_own: 變更「{name}」（有自己的樣式）
+  graph_shows: 圖表顯示
+  numbers_only: 只有數字
+  with_graph: 附圖表
+  graph_hint: 海拔、心率、配速、分段、步頻或各區間時間。
+  defaults_all:
+    other: 這裡的選擇會套用到全部 {count} 個畫面的每個欄位。想讓某個欄位不一樣，就在手錶上點它。
+  own_fields:
+    other: "{count} 個欄位有自己的樣式，不會跟著改變"
+  on_screen: "{name}，畫面 {number}"
+  match:
+    other: 全部改回預設值
+  looks:
+    colour: 彩色
+    words: 文字
+    bold: 醒目
+    icons: 圖示
+    daylight: 日光
+    plain: 素面
+  look_notes:
+    colour: 圖示、文字和儀表
+    words: 不顯示圖示
+    bold: 整框變色
+    icons: 數字更大
+    daylight: 白底深色字
+    plain: 白色線條，不上色
+  beside_each: 數字旁顯示
+  shows:
+    both: 兩者
+    icon: 圖示
+    word: 文字
+    none: 不顯示
+  shows_default:
+    both: 圖示和文字
+    icon: 圖示
+    word: 文字
+    none: 不顯示
+  auto_as: 自動顏色的呈現方式
+  autos:
+    gauge: 儀表
+    number: 數字
+    box: 整框
+    "off": 關閉
+  autos_default:
+    gauge: 儀表
+    number: 數字
+    box: 整框
+    "off": 關閉
+  lines_h: 區塊分隔線
+  lines:
+    none: 無
+    grey: 灰色
+    white: 白色
+    blue: 藍色
+  lines_light:
+    none: 無
+    grey: 灰色
+    white: 黑色
+    blue: 藍色
+  lines_hint: 線條如果會緊貼彩色框，就會省略。
+  fine_tune: 微調
+  width_h: 線條粗細
+  widths:
+    thin: 細
+    medium: 中
+    thick: 粗
+  light: 白色背景
+  light_note: 適合大太陽
+  icon_colours: 彩色圖示
+  icon_colours_note: 關閉後圖示為單一顏色
+  show_units: 顯示單位
+  show_units_note: 在數字後顯示 km、m 和 W
+  safe: 色盲友善配色
+  safe_note: 紅色和綠色改用容易分辨的顏色
+  units_h: 距離與配速單位
+  units:
+    watch: 依手錶
+    km: 公里
+    miles: 英里
+  smoothing_h: 平滑處理
+  smooth:
+    pace: 配速
+    heart: 心率
+    cadence: 步頻
+  smooth_none: 關閉
+  smooth_seconds: "{count} 秒"
+  correct: 用計圈鍵修正距離
+  correct_note: 在里程標示處按下計圈鍵時，距離會修正到最近的整公里或整英里
+  ring_h: 錶緣圓環
+  ring_kinds:
+    none: 無
+    one: 一個圓環
+    two: 左右兩半
+  ring_shows: 圓環顯示
+  ring_left: 左半顯示
+  ring_right: 右半顯示
+  thick: 加粗圓環
+  thick_note: 更容易看清，會占一點空間
+  thick_no: 有八或九個欄位時維持細環，好留空間給欄位
+  bar_h: 中間橫條
+  goals_h: 目標
+  goal_distance: 距離（公里）
+  goal_time: 時間（分鐘）
+  goal_pace: 每公里或每英里的目標配速（依手錶使用的單位）
+  goal_pace_empty: 你的平均
+  goal_power: 目標功率（瓦）
+  every_h: 切換到下一個畫面的間隔
+  never: 不切換
+  seconds: "{count} 秒"
+  tap: 點一下切換
+  tap_note: 適用於會把點按傳給資料欄位的觸控手錶
+  jump_lap: 每圈結束時跳到指定畫面，顯示 10 秒
+  jump_climb: 爬坡時跳到指定畫面
+  jump_none: 不跳轉
+  stop_averages: 停下時顯示平均值
+  stop_note: 配速、心率、步頻和功率會顯示平均值，直到你再次移動
+  earlier: 往前移
+  later: 往後移
+  copy_screen: 複製畫面
+  remove: 移除畫面
+  follows: 這個欄位沿用所有欄位的預設值。
+  has_own: 這個欄位有自己的樣式。
+  reset: 重設為預設值
+  change_defaults: 變更預設值
+  draw: 圖表
+  find: 搜尋全部 {count} 個欄位
+  find_label: 搜尋欄位
+  find_none: 找不到符合的欄位
+  beside_it: 旁邊顯示
+  default: 預設
+  colour_h: 顏色
+  automatic: 自動
+  more_colours: 更多顏色
+  colour_name: 顏色 {number}
+  colour_as: 顏色呈現方式
+  graph_colour: 配色
+  colour_limits: 微調顏色
+  colour_from: "{colour}起始於"
+  limits_note: 這些設定會套用到所有使用此顏色規則的欄位。
+  limits_reset: 還原界限
+  colours:
+    white: 白色
+    grey: 灰色
+    blue: 藍色
+    green: 綠色
+    yellow: 黃色
+    orange: 橘色
+    red: 紅色
+    deepred: 深紅色
+    purple: 紫色
+  rules:
+    heart: 每分鐘心跳數。在你變更之前，手錶會使用你自己的心率區間。
+    cadence: 每分鐘步數，依 Garmin 公布的步頻分級。
+    pace: 比目標配速慢 (+) 或快 (−) 的秒數；如果沒設目標，則與你的平均比較。
+    power: 高於 (+) 或低於 (−) 目標功率的百分比；如果沒設目標，則與你的平均比較。
+    slope: 百分比，接近 Garmin 的爬坡配色。
+    effect: Garmin 的 0 到 5 級評分。
+    body: 滿分 100。
+    charge: 百分比。
+    warmth: 攝氏度數。
+    rain: 百分比。
+    daylight: 距離日落的分鐘數。
+  code_h: 你的設定碼
+  code_length: "{count}/{most} 個字元"
+  copy: 複製設定碼
+  copied: 已複製
+  copy_failed: 無法複製。請選取設定碼後自行複製。
+  phone: 傳到手機
+  phone_h: 在電腦上做的？
+  phone_text: 用手機相機對準這裡，手機上會打開同一份設計，可以直接複製。
+  copy_link: 複製連結
+  open_h: 開啟設定碼
+  open_text: 貼上設定碼或連結，接著繼續編輯。這個動作可以復原。
+  open_label: 設定碼或連結
+  open_do: 開啟
+  open_bad: 這不是完整的設定碼。請重新複製，從 RP 一直到結尾。
+  open_newer: 這組設定碼是用較新版本的頁面製作的，部分內容在這裡無法顯示。請重新載入頁面以取得最新版本。
+  open_done: 畫面組合已開啟。
+  close: 關閉
+  how_help: 完整步驟與說明
+names:
+  groups:
+    Time and laps: 時間與圈數
+    Distance: 距離
+    Pace and speed: 配速與速度
+    Goals and finish times: 目標與完賽時間
+    Heart rate: 心率
+    Cadence and stride: 步頻與步幅
+    Power: 功率
+    Effort: 運動強度
+    Hills: 坡道
+    Navigation: 導航
+    Weather: 天氣
+    Workout: 訓練
+    Watch: 手錶
+  fields:
+    CLOCK: 目前時間
+    TIMER: 計時器
+    ELAPSED: 經過時間（含暫停）
+    MOVING_TIME: 移動時間
+    STOPPED_TIME: 停止時間
+    LAP_COUNT: 圈數
+    LAP_TIME: 單圈時間
+    LAST_LAP_TIME: 上一圈時間
+    DISTANCE: 距離
+    LAP_DISTANCE: 單圈距離
+    LAST_LAP_DISTANCE: 上一圈距離
+    PACE: 配速
+    AVG_PACE: 平均配速
+    LAP_PACE: 單圈配速
+    LAST_LAP_PACE: 上一圈配速
+    ROLLING_PACE: 最近一公里或英里配速
+    MOVING_PACE: 移動平均配速
+    BEST_PACE: 最佳配速
+    GRADE_PACE: 坡度校正配速
+    LAP_GRADE_PACE: 單圈坡度校正配速
+    SPEED: 速度
+    AVG_SPEED: 平均速度
+    LAP_SPEED: 單圈速度
+    MAX_SPEED: 最大速度
+    TO_GO: 距目標剩餘距離
+    AHEAD_TIME: 比目標配速領先或落後的時間
+    AHEAD_DISTANCE: 比目標配速領先或落後的距離
+    FINISH_5K: 5K 完賽
+    FINISH_5M: 5 英里完賽
+    FINISH_10K: 10K 完賽
+    FINISH_15K: 15K 完賽
+    FINISH_10M: 10 英里完賽
+    FINISH_HALF: 半馬完賽
+    FINISH_30K: 30K 完賽
+    FINISH_MARATHON: 全馬完賽
+    FINISH_50K: 50K 完賽
+    FINISH_50M: 50 英里完賽
+    FINISH_100K: 100K 完賽
+    HEART_RATE: 心率
+    HR_ZONE: 心率區間（4.3 表示進入第 4 區間三分之一處）
+    HR_PERCENT_MAX: 心率佔最大值 %
+    HR_PERCENT_RESERVE: 心率佔儲備 %
+    AVG_HR: 平均心率
+    MAX_HR: 最大心率
+    LAP_HR: 單圈平均心率
+    LAST_LAP_HR: 上一圈平均心率
+    TIME_IN_ZONE: 目前心率區間內時間
+    BEATS_PER_UNIT: 每公里或每英里心跳數
+    CADENCE: 步頻
+    AVG_CADENCE: 平均步頻
+    LAP_CADENCE: 單圈平均步頻
+    MAX_CADENCE: 最大步頻
+    STRIDE: 步幅
+    POWER: 功率
+    POWER_3S: 3 秒平均功率
+    POWER_10S: 10 秒平均功率
+    POWER_30S: 30 秒平均功率
+    AVG_POWER: 平均功率
+    LAP_POWER: 單圈平均功率
+    LAST_LAP_POWER: 上一圈平均功率
+    MAX_POWER: 最大功率
+    POWER_PER_KG: 每公斤體重功率
+    CALORIES: 卡路里
+    CALORIES_PER_HOUR: 每小時卡路里
+    TRAINING_EFFECT: 有氧訓練效果
+    BODY_BATTERY: Body Battery
+    RESPIRATION: 每分鐘呼吸次數
+    ELEVATION: 海拔
+    ASCENT: 總爬升
+    DESCENT: 總下降
+    LAP_ASCENT: 單圈爬升
+    LAP_DESCENT: 單圈下降
+    GRADE: 坡度 (%)
+    VERTICAL_SPEED: 每小時爬升速度
+    MAX_ELEVATION: 最高點
+    DIST_TO_DEST: 距路線終點距離
+    DIST_TO_NEXT: 距下一個路線點距離
+    TIME_TO_DEST: 到路線終點所需時間
+    ETA_DEST: 預計抵達終點的時刻
+    OFF_COURSE: 偏離路線距離
+    HEADING: 前進方向
+    DIST_FROM_START: 距起點直線距離
+    DIR_TO_START: 起點方向
+    WEATHER_TEMP: 氣溫（來自手機）
+    CONDITIONS: 天氣（來自手機）
+    WIND: 風速和風向（來自手機）
+    RAIN_CHANCE: 降雨機率（來自手機）
+    RAIN_AHEAD: 距可能下雨的小時數（來自手機）
+    SUN_NEXT: 下次日出或日落
+    DAYLIGHT_LEFT: 剩餘日照
+    WORKOUT_STEP: 訓練步驟與輪次
+    STEP_LEFT: 此步驟剩餘時間或距離
+    BATTERY: 電量
+    GPS: GPS 訊號
+  layouts:
+    TWO: 兩格
+    THREE: 三格
+    HERO: 一大兩小
+    FOUR: 四格
+    SQUARE: 田字四格
+    FIVE: 五格
+    FIVE_TOP: 五格，上方一格
+    SIX: 六格
+    PAIRS: 三組成對
+    SEVEN: 七格
+    SEVEN_ACROSS: 七格，橫排三格
+    EIGHT: 八格
+    NINE: 九格
+    THREE_GRAPH: 三格加圖表
+    FOUR_GRAPH: 四格加圖表
+    SIX_GRAPH: 六格加圖表
+  graphs:
+    GRAPH_ELEVATION: 海拔，依坡度上色
+    GRAPH_HEART: 心率，依區間上色
+    GRAPH_PACE: 配速，每 200 m 或八分之一英里一根長條
+    GRAPH_SPLITS: 配速，每公里或每英里一根長條
+    GRAPH_CADENCE: 步頻
+    GRAPH_ZONES: 各心率區間時間
+  rings:
+    NOTHING: 無
+    HEART: 心率區間
+    CADENCE: 步頻
+    PACE: 配速對比目標
+    SLOPE: 坡度
+    DISTANCE: 距離目標
+    TIME: 時間目標
+    LAP: 目前這一公里或英里
+    STEP: 訓練步驟
+    ZONES: 各心率區間時間
+    CHARGE: 手錶電量

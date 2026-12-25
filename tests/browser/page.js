@@ -28,7 +28,7 @@ export async function ready(page) {
 export async function settled(page) {
   // Not waitForFunction: it takes an async function's promise for a yes and never waits
   await expect.poll(() => page.evaluate(async () => {
-    const [{ codeOf, readCode }, { qrcode }] = await Promise.all(['setup', 'qrcode'].map(name => import(new URL(`../assets/js/${name}.js`, location.href))));
+    const [{ codeOf, readCode }, { qrcode }] = await Promise.all(['setup', 'qrcode'].map(name => import(new URL(`/assets/js/${name}.js`, location.href))));
     const code = document.querySelector('#code').textContent;
     if (codeOf(readCode(code).setup) !== code) throw new Error(`The code changes when it's opened: ${code}`);
     const qr = qrcode(0, 'L');
@@ -41,7 +41,7 @@ export async function settled(page) {
 }
 
 export const setupOn = page => page.evaluate(async () => {
-  const { readCode } = await import(new URL('../assets/js/setup.js', location.href));
+  const { readCode } = await import(new URL('/assets/js/setup.js', location.href));
   return readCode(document.querySelector('#code').textContent).setup;
 });
 

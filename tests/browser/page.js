@@ -57,3 +57,9 @@ export const spills = page => page.evaluate(() => {
   }
   return found.slice(0, 8);
 });
+
+// A new size, once the page has been drawn at it. Safari's engine can take a while to get round to that.
+export async function resize(page, width, height) {
+  await page.setViewportSize({ width, height });
+  await page.evaluate(wanted => new Promise(done => { const look = () => (innerWidth === wanted ? requestAnimationFrame(() => requestAnimationFrame(done)) : requestAnimationFrame(look)); look(); }), width);
+}

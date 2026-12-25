@@ -43,6 +43,19 @@ test('works in a tab nobody is looking at, where frames never come', async () =>
   assert.equal(ran, 1);
 });
 
+test('works once, and still when a page being looked at gets no frames', async () => {
+  let ran = 0;
+  afterPaint(() => ran++, 15);
+  await soon(40);
+  assert.equal(ran, 1);
+  globalThis.requestAnimationFrame = () => {};
+  afterPaint(() => ran++, 15);
+  await soon(5);
+  assert.equal(ran, 1);
+  await soon(40);
+  assert.equal(ran, 2);
+});
+
 test('draws once when the font is quick, twice when it is slow, and still draws when it never comes', async () => {
   let draws = 0;
   whenFontIsReady(() => draws++, 20);

@@ -1,6 +1,6 @@
 // Finding a language, keeping it, and the pages in it. German stands for the languages like it, Japanese for the ones
 // without the site's own font, Hebrew for right to left. That every word is there is languages.test.js's job.
-import { expect, ready, setupOn, spills, test } from './page.js';
+import { expect, ready, resize, setupOn, spills, test } from './page.js';
 
 const menuOf = async page => {
   if (!await page.locator('.lang--nav').isVisible()) await page.locator('.menu-toggle').click();
@@ -101,8 +101,7 @@ for (const [slug, sizes] of [['de', [[320, 568], [390, 844], [768, 1024], [1000,
       await page.goto(`${slug}/${path}`);
       if (path !== 'help/') await ready(page);
       for (const [width, height] of sizes) {
-        await page.setViewportSize({ width, height });
-        await page.waitForTimeout(80);
+        await resize(page, width, height);
         expect.soft(await spills(page), `${path} at ${width}`).toEqual([]);
         const row = await page.locator('.site-header .wrap').evaluate(e => e.scrollWidth - e.clientWidth);
         expect.soft(row, `${path} header at ${width}`).toBeLessThanOrEqual(0);

@@ -1,5 +1,11 @@
 // Work that can wait until what the person did has been shown, in pieces short enough not to hold up the next tap
-export const afterPaint = work => { if (document.hidden) setTimeout(work); else requestAnimationFrame(() => setTimeout(work)); };
+export function afterPaint(work, patience = 600) {
+  if (document.hidden) { setTimeout(work); return; }
+  // Safari can show a page and send it no frames for many seconds, so it doesn't wait for ever
+  let started = false;
+  const start = () => { if (!started) { started = true; clearTimeout(late); work(); } }, late = setTimeout(start, patience);
+  requestAnimationFrame(() => setTimeout(start));
+}
 
 // Runs a list of jobs one at a time. run() starts a new list in place of what's left of the last one, finish() does the rest at once.
 // hold() keeps what's left waiting until release().

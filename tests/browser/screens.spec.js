@@ -1,5 +1,5 @@
 // Every page at every width people have, from the smallest phone to a very wide screen, and turned on its side
-import { expect, ready, spills, test } from './page.js';
+import { expect, ready, resize, spills, test } from './page.js';
 
 const SIZES = [[320, 568], [360, 740], [390, 844], [430, 932], [540, 720], [600, 960], [760, 1000], [768, 1024], [820, 1180], [899, 900], [900, 900], [1024, 768], [1180, 820], [1239, 800], [1240, 800], [1366, 768], [1440, 900], [1920, 1080], [2560, 1440], [3840, 2160], [568, 320], [844, 390], [932, 430]];
 
@@ -10,8 +10,7 @@ for (const [name, path] of [['home', './'], ['setup', 'setup/'], ['help', 'help/
     await page.goto(path);
     if (name === 'home' || name === 'setup') await ready(page);
     for (const [width, height] of SIZES) {
-      await page.setViewportSize({ width, height });
-      await page.waitForTimeout(60);
+      await resize(page, width, height);
       expect.soft(await spills(page), `${width} by ${height}`).toEqual([]);
     }
   });
